@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-11-30T17:30:26",
+  "atualizado_em": "2026-11-30T17:45:21",
   "kpis": {
-    "total_andamento": 7677,
-    "entradas_hoje": 7,
+    "total_andamento": 7929,
+    "entradas_hoje": 259,
     "saidas_hoje": 8,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 295,
+    "entradas_mes": 547,
     "saidas_mes": 213,
     "entradas_mes_anterior": 325,
     "saidas_mes_anterior": 232,
-    "valor_causa_total": 1843084624.81,
-    "saldo_mes": 82
+    "valor_causa_total": 1974258044.72,
+    "saldo_mes": 334
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-11-30",
-      "entradas": 7,
+      "entradas": 259,
       "saidas": 8
     }
   ],
@@ -371,6 +371,15 @@
       "valor_causa": 191880017.94
     },
     {
+      "nome": "Sem grupo",
+      "andamento": 267,
+      "entradas_mes": 262,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 137574371.93
+    },
+    {
       "nome": "Grupo C2",
       "andamento": 217,
       "entradas_mes": 0,
@@ -416,15 +425,6 @@
       "valor_causa": 10695821.76
     },
     {
-      "nome": "Sem grupo",
-      "andamento": 15,
-      "entradas_mes": 10,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 6400952.02
-    },
-    {
       "nome": "Sócios",
       "andamento": 3,
       "entradas_mes": 0,
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 5778,
-      "entradas_mes": 198,
+      "andamento": 6030,
+      "entradas_mes": 450,
       "saidas_mes": 169,
       "entradas_mes_anterior": 197,
       "saidas_mes_anterior": 167,
-      "valor_causa": 1427012347.01
+      "valor_causa": 1558185766.92
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 2936,
-      "entradas_mes": 190,
+      "andamento": 3160,
+      "entradas_mes": 414,
       "saidas_mes": 68,
       "entradas_mes_anterior": 267,
       "saidas_mes_anterior": 77,
-      "valor_causa": 877168213.41
+      "valor_causa": 997515860.49
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2909,
-      "entradas_mes": 8,
+      "andamento": 2937,
+      "entradas_mes": 36,
       "saidas_mes": 64,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 48,
-      "valor_causa": 675828924.4
+      "valor_causa": 686654697.23
     },
     {
       "nome": "Execução",
@@ -999,6 +999,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 235,
+      "entradas_mes": 232,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 124179412.74
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo C1",
       "andamento": 207,
       "entradas_mes": 10,
@@ -1066,16 +1076,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 11,
-      "entradas_mes": 8,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 3831765.66
     },
     {
       "fase": "Instrução",
@@ -1279,6 +1279,16 @@
     },
     {
       "fase": "Recurso",
+      "grupo": "Sem grupo",
+      "andamento": 29,
+      "entradas_mes": 29,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 12417993.92
+    },
+    {
+      "fase": "Recurso",
       "grupo": "Grupo A3",
       "andamento": 14,
       "entradas_mes": 2,
@@ -1316,16 +1326,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1062545.72
-    },
-    {
-      "fase": "Recurso",
-      "grupo": "Sem grupo",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1592221.09
     },
     {
       "fase": "Sentença",
@@ -1532,6 +1532,15 @@
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 1,
       "valor_causa": 68537009.88
+    },
+    {
+      "nome": "Beatriz Rodrigues Luna(BLU)",
+      "andamento": 252,
+      "entradas_mes": 252,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131173419.91
     },
     {
       "nome": "Erik Mota Coppi(ECO)",
@@ -1870,6 +1879,16 @@
       "alerta_entrada": false
     },
     {
+      "nome": "LP BENS",
+      "andamento": 252,
+      "entradas_mes": 252,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131173419.91,
+      "alerta_entrada": true
+    },
+    {
       "nome": "ROBERT BOSCH",
       "andamento": 189,
       "entradas_mes": 4,
@@ -1958,16 +1977,6 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 14704074.3,
       "alerta_entrada": true
-    },
-    {
-      "nome": "DELL COMPUTADORES",
-      "andamento": 84,
-      "entradas_mes": 1,
-      "saidas_mes": 7,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 6,
-      "valor_causa": 12883637.41,
-      "alerta_entrada": false
     }
   ],
   "por_grupo_cliente": [
@@ -3832,6 +3841,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "LP BENS",
+      "andamento": 252,
+      "entradas_mes": 252,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131173419.91,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BRIDGESTONE",
       "andamento": 3,
       "entradas_mes": 3,
@@ -4663,6 +4683,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Beatriz Rodrigues Luna(BLU)",
+      "andamento": 252,
+      "entradas_mes": 252,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131173419.91
     },
     {
       "grupo": "Sem grupo",
@@ -6888,6 +6918,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "LP BENS",
+      "andamento": 252,
+      "entradas_mes": 252,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131173419.91
+    },
+    {
+      "estado": "SP",
       "cliente": "ROBERT BOSCH",
       "andamento": 184,
       "entradas_mes": 3,
@@ -8229,6 +8269,16 @@
       "alerta_entrada": true
     },
     {
+      "nome": "LP BENS",
+      "andamento": 252,
+      "entradas_mes": 252,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131173419.91,
+      "alerta_entrada": true
+    },
+    {
       "nome": "ROBERT BOSCH",
       "andamento": 189,
       "entradas_mes": 4,
@@ -8294,6 +8344,1266 @@
       "numero_processo": "1002099-55.2026.5.02.0026",
       "cliente": "L. SANT ANGELO",
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
+      "numero_processo": "1001155-65.2026.5.02.0604",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000890-60.2026.5.02.0702",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010244-23.2026.5.15.0102",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001240-02.2026.5.02.0006",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000751-34.2026.5.02.0371",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000963-05.2026.5.02.0032",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000823-46.2026.5.02.0492",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000184-32.2026.5.02.0717",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001874-14.2025.5.02.0303",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001556-20.2021.5.02.0061",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000549-87.2026.5.02.0070",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000177-39.2026.5.02.0006",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000930-24.2026.5.02.0029",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000857-76.2026.5.02.0021",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000379-20.2026.5.02.0716",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001385-09.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001137-55.2026.5.02.0374",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001498-70.2026.5.02.0601",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001135-85.2026.5.02.0374",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001560-80.2026.5.02.0320",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001114-18.2026.5.02.0372",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001215-35.2026.5.02.0023",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001410-97.2026.5.02.0062",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001376-06.2026.5.02.0715",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010129-87.2026.5.15.0009",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011915-18.2025.5.15.0102",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000861-23.2025.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001849-26.2026.5.02.0057",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002222-50.2026.5.02.0318",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002658-30.2026.5.02.0602",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002182-31.2026.5.02.0492",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1004903-90.2026.5.02.0221",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002069-02.2026.5.02.0032",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000035-25.2026.5.02.0074",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000155-76.2026.5.02.0718",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000502-09.2026.5.02.0719",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000637-54.2026.5.02.0611",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002543-19.2025.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000869-75.2026.5.02.0608",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000751-48.2026.5.02.0431",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000638-08.2026.5.02.0492",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000691-88.2026.5.02.0362",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000171-84.2026.5.02.0312",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000705-69.2026.5.02.0363",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000649-27.2026.5.02.0463",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000753-05.2022.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000466-94.2026.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001324-92.2026.5.02.0720",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001061-66.2026.5.02.0039",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000488-93.2026.5.02.0082",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000616-84.2026.5.02.0706",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002146-89.2025.5.02.0373",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000867-23.2026.5.02.0312",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000840-82.2026.5.02.0492",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000434-77.2026.5.02.0034",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001074-95.2026.5.02.0708",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002059-64.2026.5.02.0611",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000610-43.2026.5.02.0491",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000199-98.2026.5.02.0038",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000750-02.2026.5.02.0322",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002189-57.2026.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001131-22.2026.5.02.0706",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000963-18.2026.5.02.0060",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000998-71.2026.5.02.0611",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002170-78.2026.5.02.0601",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000083-48.2026.5.02.0085",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001666-39.2026.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002729-48.2025.5.02.0608",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000988-24.2026.5.02.0030",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000698-51.2026.5.02.0016",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000971-70.2026.5.02.0714",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002518-91.2025.5.02.0614",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001317-53.2026.5.02.0089",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000331-03.2026.5.02.0315",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000570-89.2026.5.02.0320",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001384-69.2026.5.02.0363",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000462-08.2026.5.02.0014",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000473-86.2026.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000704-37.2026.5.02.0314",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000813-48.2026.5.02.0703",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010292-36.2026.5.15.0084",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001211-07.2026.5.02.0311",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001625-90.2026.5.02.0315",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001841-57.2026.5.02.0604",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000710-97.2026.5.02.0361",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000678-48.2026.5.02.0602",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000848-93.2026.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000822-64.2026.5.02.0491",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000082-41.2026.5.02.0060",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000009-89.2026.5.02.0603",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001873-50.2026.5.02.0608",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000681-41.2026.5.02.0363",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002058-79.2026.5.02.0611",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000740-49.2026.5.02.0712",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000069-50.2026.5.02.0316",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002193-94.2026.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002227-69.2026.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001843-03.2026.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001877-96.2026.5.02.0702",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001779-17.2026.5.02.0313",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000770-88.2026.5.02.0064",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001155-85.2026.5.02.0080",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001285-57.2026.5.02.0086",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011907-84.2025.5.15.0023",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000164-59.2026.5.02.0032",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001099-73.2026.5.02.0461",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001249-89.2026.5.02.0708",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002814-49.2025.5.02.0603",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001015-29.2026.5.02.0055",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000346-33.2026.5.02.0715",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001748-77.2026.5.02.0060",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001162-56.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0012046-78.2025.5.15.0009",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001444-15.2026.5.02.0372",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001722-37.2026.5.02.0074",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001218-57.2026.5.02.0712",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0012310-64.2025.5.15.0084",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001301-31.2026.5.02.0047",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001175-47.2026.5.02.0607",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000776-09.2026.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002194-89.2025.5.02.0715",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001204-28.2026.5.02.0048",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010052-97.2026.5.15.0132",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001077-71.2026.5.02.0313",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001104-48.2026.5.02.0315",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0012778-91.2025.5.15.0063",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002320-72.2025.5.02.0317",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000657-33.2026.5.02.0712",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000629-45.2026.5.02.0363",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000497-40.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000654-64.2026.5.02.0070",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001126-55.2026.5.02.0720",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000484-54.2026.5.02.0018",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000964-60.2026.5.02.0720",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000119-79.2026.5.02.0606",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000616-54.2026.5.02.0037",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000608-22.2026.5.02.0702",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000646-75.2026.5.02.0074",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000773-05.2026.5.02.0012",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000630-39.2026.5.02.0069",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011454-46.2025.5.15.0102",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001211-04.2026.5.02.0312",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000149-23.2026.5.02.0022",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010206-97.2026.5.15.0138",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000892-18.2026.5.02.0318",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000642-48.2026.5.02.0491",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000823-91.2026.5.02.0089",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000776-06.2026.5.02.0611",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001292-23.2026.5.02.0321",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000480-33.2026.5.02.0045",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000740-95.2026.5.02.0050",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000569-98.2026.5.02.0710",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001613-55.2026.5.02.0613",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001118-02.2026.5.02.0713",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001039-41.2026.5.02.0610",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001057-50.2026.5.02.0614",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000646-36.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000830-72.2026.5.02.0707",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001094-53.2026.5.02.0719",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000517-89.2026.5.02.0391",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000311-03.2026.5.02.0706",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000633-90.2026.5.02.0716",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011777-17.2026.5.15.0102",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000261-42.2026.5.02.0070",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000937-19.2026.5.02.0707",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000902-56.2026.5.02.0611",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000816-97.2026.5.02.0316",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000998-35.2026.5.02.0720",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001360-70.2026.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001118-35.2026.5.02.0702",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000652-21.2026.5.02.0062",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001028-07.2026.5.02.0062",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000761-98.2026.5.02.0720",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000604-94.2026.5.02.0601",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001013-55.2026.5.02.0606",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001564-35.2026.5.02.0606",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002234-19.2025.5.02.0312",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000641-74.2026.5.02.0261",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000968-08.2026.5.02.0491",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011513-34.2025.5.15.0102",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000903-75.2026.5.02.0341",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011487-95.2026.5.15.0071",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010493-88.2026.5.15.0064",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000761-95.2026.5.02.0042",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001264-34.2026.5.02.0037",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001002-20.2026.5.02.0608",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000930-30.2026.5.02.0609",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000045-17.2025.5.02.0038",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000568-98.2026.5.02.0036",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000560-98.2026.5.02.0464",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000683-43.2026.5.02.0320",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001738-29.2026.5.02.0320",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000984-78.2026.5.02.0032",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000077-27.2026.5.02.0607",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002125-66.2025.5.02.0033",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001383-40.2026.5.02.0313",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001245-64.2026.5.02.0316",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002442-69.2026.5.02.0602",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000449-85.2026.5.02.0603",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000951-94.2026.5.02.0612",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000986-32.2026.5.02.0005",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000463-63.2026.5.02.0314",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002161-05.2025.5.02.0035",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000652-87.2026.5.02.0040",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000555-26.2026.5.02.0707",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002519-32.2025.5.02.0079",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000798-02.2026.5.02.0082",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011533-76.2026.5.15.0009",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000978-35.2026.5.02.0044",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001800-74.2024.5.02.0050",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001612-70.2026.5.02.0613",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001426-62.2026.5.02.0608",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000719-85.2026.5.02.0708",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002533-44.2026.5.02.0608",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011834-57.2025.5.15.0009",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000193-47.2026.5.02.0085",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002444-39.2026.5.02.0602",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010551-91.2026.5.15.0064",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001904-05.2026.5.02.0371",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000007-92.2026.5.02.0030",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000942-15.2026.5.02.0069",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000582-26.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000917-52.2026.5.02.0602",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000768-49.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001550-56.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011904-32.2025.5.15.0023",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001634-22.2026.5.02.0034",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001067-06.2026.5.02.0320",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000562-56.2026.5.02.0080",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000863-40.2026.5.02.0391",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001687-31.2026.5.02.0057",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001687-61.2026.5.02.0047",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0011651-71.2026.5.15.0132",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001082-79.2026.5.02.0059",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000580-56.2026.5.02.0281",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000698-80.2026.5.02.0362",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000538-65.2026.5.02.0391",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001967-30.2026.5.02.0371",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000905-24.2026.5.02.0057",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000762-90.2026.5.02.0071",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000724-28.2026.5.02.0314",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001291-38.2026.5.02.0709",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000733-66.2026.5.02.0709",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "0010714-42.2026.5.15.0009",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001108-32.2026.5.02.0074",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001907-91.2025.5.02.0371",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1002280-78.2025.5.02.0321",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001829-08.2024.5.02.0606",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001131-28.2026.5.02.0607",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001279-42.2026.5.02.0606",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001455-94.2026.5.02.0614",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001119-43.2026.5.02.0371",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
     {
       "numero_processo": "0012455-28.2026.5.15.0071",
