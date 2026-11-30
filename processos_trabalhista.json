@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-11-30T08:30:22",
+  "atualizado_em": "2026-11-30T08:45:20",
   "kpis": {
-    "total_andamento": 7672,
+    "total_andamento": 7674,
     "entradas_hoje": 0,
     "saidas_hoje": 2,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 285,
+    "entradas_mes": 287,
     "saidas_mes": 207,
     "entradas_mes_anterior": 325,
     "saidas_mes_anterior": 232,
-    "valor_causa_total": 1839527163.48,
-    "saldo_mes": 78
+    "valor_causa_total": 1839770785.94,
+    "saldo_mes": 80
   },
   "serie_diaria": [
     {
@@ -296,7 +296,7 @@
     },
     {
       "data": "2026-11-27",
-      "entradas": 2,
+      "entradas": 4,
       "saidas": 12
     },
     {
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 14,
-      "entradas_mes": 9,
+      "andamento": 16,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 1,
-      "valor_causa": 5057657.47
+      "valor_causa": 5301279.93
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 5774,
-      "entradas_mes": 189,
+      "andamento": 5776,
+      "entradas_mes": 191,
       "saidas_mes": 163,
       "entradas_mes_anterior": 197,
       "saidas_mes_anterior": 167,
-      "valor_causa": 1423667764.61
+      "valor_causa": 1423911387.07
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 2936,
-      "entradas_mes": 185,
+      "andamento": 2938,
+      "entradas_mes": 187,
       "saidas_mes": 66,
       "entradas_mes_anterior": 267,
       "saidas_mes_anterior": 77,
-      "valor_causa": 876871239.19
+      "valor_causa": 877114861.65
     },
     {
       "nome": "Sentença",
@@ -1060,12 +1060,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 10,
-      "entradas_mes": 7,
+      "andamento": 12,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2488471.11
+      "valor_causa": 2732093.57
     },
     {
       "fase": "Instrução",
@@ -1408,12 +1408,12 @@
     },
     {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 379,
-      "entradas_mes": 21,
+      "andamento": 380,
+      "entradas_mes": 22,
       "saidas_mes": 15,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 23,
-      "valor_causa": 54834923.42
+      "valor_causa": 54900741.2
     },
     {
       "nome": "Lucas Willott Pereira (LWP)",
@@ -1561,12 +1561,12 @@
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 224,
-      "entradas_mes": 7,
+      "andamento": 225,
+      "entradas_mes": 8,
       "saidas_mes": 16,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 10,
-      "valor_causa": 28134491.57
+      "valor_causa": 28312296.25
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
@@ -1811,12 +1811,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 347,
-      "entradas_mes": 8,
+      "andamento": 348,
+      "entradas_mes": 9,
       "saidas_mes": 25,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 13,
-      "valor_causa": 71092610.76,
+      "valor_causa": 71270415.44,
       "alerta_entrada": false
     },
     {
@@ -1831,12 +1831,12 @@
     },
     {
       "nome": "VITERRA RIO VERMELHO",
-      "andamento": 323,
-      "entradas_mes": 9,
+      "andamento": 324,
+      "entradas_mes": 10,
       "saidas_mes": 2,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 10,
-      "valor_causa": 44311595.32,
+      "valor_causa": 44377413.1,
       "alerta_entrada": false
     },
     {
@@ -3855,6 +3855,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "MAHLE METAL - MOGI",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 773830.68,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3873,17 +3884,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1550634.98,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "MAHLE METAL - MOGI",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 596026.0,
       "alerta_entrada": false
     },
     {
@@ -3917,6 +3917,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 42967.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "VITERRA RIO VERMELHO",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 65817.78,
       "alerta_entrada": false
     },
     {
@@ -4675,6 +4686,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 108784.78
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Vinícius Ronchi Arruda(VRO)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4715,13 +4736,13 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "profissional": "Tamires Lins Costa(TLI)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 42967.0
+      "valor_causa": 177804.68
     },
     {
       "grupo": "Sócios",
@@ -6798,22 +6819,22 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 347,
-      "entradas_mes": 8,
+      "andamento": 348,
+      "entradas_mes": 9,
       "saidas_mes": 24,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 13,
-      "valor_causa": 71092610.76
+      "valor_causa": 71270415.44
     },
     {
       "estado": "SP",
       "cliente": "VITERRA RIO VERMELHO",
-      "andamento": 303,
-      "entradas_mes": 7,
+      "andamento": 304,
+      "entradas_mes": 8,
       "saidas_mes": 2,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 10,
-      "valor_causa": 42853719.01
+      "valor_causa": 42919536.79
     },
     {
       "estado": "SP",
@@ -8260,6 +8281,11 @@
       "profissional": "Paloma da Silva Santos(PSI)"
     },
     {
+      "numero_processo": "0012546-21.2026.5.15.0071",
+      "cliente": "MAHLE METAL - MOGI",
+      "profissional": "Tamires Lins Costa(TLI)"
+    },
+    {
       "numero_processo": "1001047-77.2015.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
@@ -8288,6 +8314,11 @@
       "numero_processo": "0011125-05.2026.5.03.0176",
       "cliente": "SYNGENTA SEEDS NIDER",
       "profissional": "Giulia Vendramini Milani(GVM)"
+    },
+    {
+      "numero_processo": "0011482-39.2026.5.15.0050",
+      "cliente": "VITERRA RIO VERMELHO",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)"
     }
   ]
 }
