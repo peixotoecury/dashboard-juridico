@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-11-30T08:45:20",
+  "atualizado_em": "2026-11-30T09:00:24",
   "kpis": {
-    "total_andamento": 7674,
+    "total_andamento": 7675,
     "entradas_hoje": 0,
     "saidas_hoje": 2,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 287,
+    "entradas_mes": 288,
     "saidas_mes": 207,
     "entradas_mes_anterior": 325,
     "saidas_mes_anterior": 232,
-    "valor_causa_total": 1839770785.94,
-    "saldo_mes": 80
+    "valor_causa_total": 1840052145.82,
+    "saldo_mes": 81
   },
   "serie_diaria": [
     {
@@ -296,7 +296,7 @@
     },
     {
       "data": "2026-11-27",
-      "entradas": 4,
+      "entradas": 5,
       "saidas": 12
     },
     {
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 16,
-      "entradas_mes": 11,
+      "andamento": 17,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 1,
-      "valor_causa": 5301279.93
+      "valor_causa": 5582639.81
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 5776,
-      "entradas_mes": 191,
+      "andamento": 5777,
+      "entradas_mes": 192,
       "saidas_mes": 163,
       "entradas_mes_anterior": 197,
       "saidas_mes_anterior": 167,
-      "valor_causa": 1423911387.07
+      "valor_causa": 1424192746.95
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 2938,
-      "entradas_mes": 187,
+      "andamento": 2939,
+      "entradas_mes": 188,
       "saidas_mes": 66,
       "entradas_mes_anterior": 267,
       "saidas_mes_anterior": 77,
-      "valor_causa": 877114861.65
+      "valor_causa": 877396221.53
     },
     {
       "nome": "Sentença",
@@ -1049,6 +1049,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 13,
+      "entradas_mes": 10,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 3013453.45
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1056,16 +1066,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 12,
-      "entradas_mes": 9,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2732093.57
     },
     {
       "fase": "Instrução",
@@ -1561,12 +1561,12 @@
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 225,
-      "entradas_mes": 8,
+      "andamento": 226,
+      "entradas_mes": 9,
       "saidas_mes": 16,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 10,
-      "valor_causa": 28312296.25
+      "valor_causa": 28593656.13
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
@@ -3931,6 +3931,17 @@
       "alerta_entrada": false
     },
     {
+      "grupo": "Sem grupo",
+      "cliente": "MAHLE - COMPRESSORES",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 281359.88,
+      "alerta_entrada": false
+    },
+    {
       "grupo": "Sócios",
       "cliente": "PEIXOTO E CURY",
       "andamento": 2,
@@ -4696,6 +4707,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Tamires Lins Costa(TLI)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 459164.56
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Vinícius Ronchi Arruda(VRO)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4733,16 +4754,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 134668.07
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 177804.68
     },
     {
       "grupo": "Sócios",
@@ -7138,6 +7149,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "MAHLE - COMPRESSORES",
+      "andamento": 8,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 4,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1868844.98
+    },
+    {
+      "estado": "SP",
       "cliente": "COMPANHIA AIX",
       "andamento": 7,
       "entradas_mes": 1,
@@ -7155,16 +7176,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1305329.7
-    },
-    {
-      "estado": "SP",
-      "cliente": "MAHLE - COMPRESSORES",
-      "andamento": 7,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 4,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1587485.1
     },
     {
       "estado": "SP",
@@ -8274,6 +8285,11 @@
       "numero_processo": "1002099-55.2026.5.02.0026",
       "cliente": "L. SANT ANGELO",
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
+      "numero_processo": "0012644-71.2026.5.15.0114",
+      "cliente": "MAHLE - COMPRESSORES",
+      "profissional": "Tamires Lins Costa(TLI)"
     },
     {
       "numero_processo": "0012455-28.2026.5.15.0071",
