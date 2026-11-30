@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-11-30T15:00:20",
+  "atualizado_em": "2026-11-30T15:15:21",
   "kpis": {
-    "total_andamento": 7682,
+    "total_andamento": 7681,
     "entradas_hoje": 7,
-    "saidas_hoje": 3,
+    "saidas_hoje": 4,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
     "entradas_mes": 295,
-    "saidas_mes": 208,
+    "saidas_mes": 209,
     "entradas_mes_anterior": 325,
     "saidas_mes_anterior": 232,
-    "valor_causa_total": 1843636493.18,
-    "saldo_mes": 87
+    "valor_causa_total": 1843635493.18,
+    "saldo_mes": 86
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-11-30",
       "entradas": 7,
-      "saidas": 3
+      "saidas": 4
     }
   ],
   "por_grupo": [
@@ -381,12 +381,12 @@
     },
     {
       "nome": "Grupo C3",
-      "andamento": 182,
+      "andamento": 181,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 36114381.96
+      "valor_causa": 36113381.96
     },
     {
       "nome": "Grupo A3",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 5783,
+      "andamento": 5782,
       "entradas_mes": 198,
-      "saidas_mes": 164,
+      "saidas_mes": 165,
       "entradas_mes_anterior": 197,
       "saidas_mes_anterior": 167,
-      "valor_causa": 1427564215.38
+      "valor_causa": 1427563215.38
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 2937,
+      "andamento": 2936,
       "entradas_mes": 190,
-      "saidas_mes": 67,
+      "saidas_mes": 68,
       "entradas_mes_anterior": 267,
       "saidas_mes_anterior": 77,
-      "valor_causa": 877169213.41
+      "valor_causa": 877168213.41
     },
     {
       "nome": "Sentença",
@@ -1020,12 +1020,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C3",
-      "andamento": 170,
+      "andamento": 169,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 33849296.17
+      "valor_causa": 33848296.17
     },
     {
       "fase": "Instrução",
@@ -1508,12 +1508,12 @@
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 282,
+      "andamento": 281,
       "entradas_mes": 13,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 8,
-      "valor_causa": 111072056.42
+      "valor_causa": 111071056.42
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
@@ -2974,17 +2974,6 @@
     },
     {
       "grupo": "Grupo C3",
-      "cliente": "AZEVEDO & TRAVASSOS",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1000.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo C3",
       "cliente": "JAYME BRENER",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4378,12 +4367,12 @@
     {
       "grupo": "Grupo C3",
       "profissional": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 110,
+      "andamento": 109,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 19717396.71
+      "valor_causa": 19716396.71
     },
     {
       "grupo": "Grupo C3",
@@ -7519,16 +7508,6 @@
     },
     {
       "estado": "SP",
-      "cliente": "AZEVEDO & TRAVASSOS",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 59557.62
-    },
-    {
-      "estado": "SP",
       "cliente": "CORREIOS E TELEGRAFO",
       "andamento": 2,
       "entradas_mes": 0,
@@ -7846,6 +7825,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 10000.0
+    },
+    {
+      "estado": "SP",
+      "cliente": "AZEVEDO & TRAVASSOS",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 58557.62
     },
     {
       "estado": "SP",
