@@ -1,24 +1,19 @@
 {
-  "atualizado_em": "2026-11-29T20:00:21",
+  "atualizado_em": "2026-11-30T08:00:23",
   "kpis": {
-    "total_andamento": 7673,
+    "total_andamento": 7672,
     "entradas_hoje": 0,
-    "saidas_hoje": 0,
+    "saidas_hoje": 2,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
     "entradas_mes": 285,
-    "saidas_mes": 205,
+    "saidas_mes": 207,
     "entradas_mes_anterior": 325,
     "saidas_mes_anterior": 232,
-    "valor_causa_total": 1839146224.21,
-    "saldo_mes": 80
+    "valor_causa_total": 1839527163.48,
+    "saldo_mes": 78
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-01",
-      "entradas": 16,
-      "saidas": 7
-    },
     {
       "data": "2026-10-02",
       "entradas": 18,
@@ -313,6 +308,11 @@
       "data": "2026-11-29",
       "entradas": 0,
       "saidas": 0
+    },
+    {
+      "data": "2026-11-30",
+      "entradas": 0,
+      "saidas": 2
     }
   ],
   "por_grupo": [
@@ -327,9 +327,9 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1764,
+      "andamento": 1762,
       "entradas_mes": 42,
-      "saidas_mes": 82,
+      "saidas_mes": 84,
       "entradas_mes_anterior": 60,
       "saidas_mes_anterior": 70,
       "valor_causa": 307082046.72
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 13,
+      "andamento": 14,
       "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 1,
-      "valor_causa": 4676718.2
+      "valor_causa": 5057657.47
     },
     {
       "nome": "Sócios",
@@ -457,10 +457,10 @@
       "nome": "SP",
       "andamento": 5774,
       "entradas_mes": 189,
-      "saidas_mes": 162,
+      "saidas_mes": 163,
       "entradas_mes_anterior": 197,
       "saidas_mes_anterior": 167,
-      "valor_causa": 1423286825.34
+      "valor_causa": 1423667764.61
     },
     {
       "nome": "MG",
@@ -581,9 +581,9 @@
     },
     {
       "nome": "DF",
-      "andamento": 30,
+      "andamento": 29,
       "entradas_mes": 3,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 15833333.57
@@ -691,8 +691,8 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 454,
-      "entradas_mes": 68,
+      "andamento": 451,
+      "entradas_mes": 66,
       "saidas_mes": 6,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 17,
@@ -700,9 +700,9 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 2934,
-      "entradas_mes": 183,
-      "saidas_mes": 65,
+      "andamento": 2936,
+      "entradas_mes": 185,
+      "saidas_mes": 66,
       "entradas_mes_anterior": 267,
       "saidas_mes_anterior": 77,
       "valor_causa": 876871239.19
@@ -718,21 +718,21 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2909,
+      "andamento": 2908,
       "entradas_mes": 7,
-      "saidas_mes": 62,
+      "saidas_mes": 63,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 48,
       "valor_causa": 674267201.95
     },
     {
       "nome": "Execução",
-      "andamento": 946,
+      "andamento": 947,
       "entradas_mes": 9,
       "saidas_mes": 52,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 49,
-      "valor_causa": 146856826.41
+      "valor_causa": 147237765.68
     }
   ],
   "por_fase_outras": 402,
@@ -760,8 +760,8 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E1",
-      "andamento": 78,
-      "entradas_mes": 18,
+      "andamento": 75,
+      "entradas_mes": 16,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
@@ -939,6 +939,16 @@
     },
     {
       "fase": "Execução",
+      "grupo": "Sem grupo",
+      "andamento": 2,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 380939.27
+    },
+    {
+      "fase": "Execução",
       "grupo": "Grupo A2",
       "andamento": 1,
       "entradas_mes": 0,
@@ -946,16 +956,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1025574.44
-    },
-    {
-      "fase": "Execução",
-      "grupo": "Sem grupo",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
     },
     {
       "fase": "Instrução",
@@ -970,9 +970,9 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 720,
-      "entradas_mes": 19,
-      "saidas_mes": 24,
+      "andamento": 722,
+      "entradas_mes": 21,
+      "saidas_mes": 25,
       "entradas_mes_anterior": 31,
       "saidas_mes_anterior": 23,
       "valor_causa": 158362372.57
@@ -1210,9 +1210,9 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 719,
+      "andamento": 718,
       "entradas_mes": 1,
-      "saidas_mes": 30,
+      "saidas_mes": 31,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 19,
       "valor_causa": 108890816.0
@@ -1543,27 +1543,27 @@
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
-      "andamento": 245,
+      "andamento": 246,
       "entradas_mes": 8,
       "saidas_mes": 18,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 10,
-      "valor_causa": 55919631.21
+      "valor_causa": 56300570.48
     },
     {
       "nome": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 227,
+      "andamento": 226,
       "entradas_mes": 2,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 6,
       "valor_causa": 40483132.55
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 225,
+      "andamento": 224,
       "entradas_mes": 7,
-      "saidas_mes": 15,
+      "saidas_mes": 16,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 10,
       "valor_causa": 28134491.57
@@ -1811,9 +1811,9 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 348,
+      "andamento": 347,
       "entradas_mes": 8,
-      "saidas_mes": 24,
+      "saidas_mes": 25,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 13,
       "valor_causa": 71092610.76,
@@ -1851,9 +1851,9 @@
     },
     {
       "nome": "MAHLE METAL - SBC",
-      "andamento": 261,
+      "andamento": 260,
       "entradas_mes": 4,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 10,
       "valor_causa": 24119658.82,
@@ -3009,9 +3009,9 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 347,
+      "andamento": 346,
       "entradas_mes": 7,
-      "saidas_mes": 24,
+      "saidas_mes": 25,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 13,
       "valor_causa": 70496584.76,
@@ -3020,9 +3020,9 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 261,
+      "andamento": 260,
       "entradas_mes": 4,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 10,
       "valor_causa": 24119658.82,
@@ -3855,6 +3855,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "MAHLE THERMAL",
+      "andamento": 2,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 380939.27,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 1,
       "entradas_mes": 1,
@@ -3906,17 +3917,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 42967.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "MAHLE THERMAL",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0,
       "alerta_entrada": false
     },
     {
@@ -4416,9 +4416,9 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 226,
+      "andamento": 225,
       "entradas_mes": 2,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 6,
       "valor_causa": 40374674.04
@@ -4426,9 +4426,9 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 225,
+      "andamento": 224,
       "entradas_mes": 7,
-      "saidas_mes": 15,
+      "saidas_mes": 16,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 10,
       "valor_causa": 28134491.57
@@ -4635,6 +4635,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Paloma da Silva Santos(PSI)",
+      "andamento": 3,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 976965.27
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 0,
@@ -4652,16 +4662,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1580055.49
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 2,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 596026.0
     },
     {
       "grupo": "Sem grupo",
@@ -5094,16 +5094,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 12500.0
-    },
-    {
-      "estado": "DF",
-      "cliente": "MAHLE METAL - MOGI",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
     },
     {
       "estado": "DF",
@@ -6848,9 +6838,9 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 261,
+      "andamento": 260,
       "entradas_mes": 4,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 10,
       "valor_causa": 24119658.82
@@ -6918,12 +6908,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE THERMAL",
-      "andamento": 49,
+      "andamento": 50,
       "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 2,
-      "valor_causa": 6847718.52
+      "valor_causa": 7228657.79
     },
     {
       "estado": "SP",
@@ -8219,12 +8209,12 @@
     },
     {
       "nome": "MAHLE THERMAL",
-      "andamento": 49,
+      "andamento": 50,
       "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 2,
-      "valor_causa": 6847718.52,
+      "valor_causa": 7228657.79,
       "alerta_entrada": true
     }
   ],
@@ -8271,6 +8261,11 @@
     },
     {
       "numero_processo": "1001047-77.2015.5.02.0521",
+      "cliente": "MAHLE THERMAL",
+      "profissional": "Paloma da Silva Santos(PSI)"
+    },
+    {
+      "numero_processo": "1000731-54.2021.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
     },
