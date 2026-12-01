@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-01T15:45:21",
+  "atualizado_em": "2026-12-01T16:00:24",
   "kpis": {
-    "total_andamento": 7929,
-    "entradas_hoje": 11,
-    "saidas_hoje": 9,
+    "total_andamento": 7930,
+    "entradas_hoje": 13,
+    "saidas_hoje": 10,
     "entradas_ontem": 259,
     "saidas_ontem": 10,
-    "entradas_mes": 11,
-    "saidas_mes": 9,
+    "entradas_mes": 13,
+    "saidas_mes": 10,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1972636545.22,
-    "saldo_mes": 2
+    "valor_causa_total": 1972399305.22,
+    "saldo_mes": 3
   },
   "serie_diaria": [
     {
@@ -311,15 +311,15 @@
     },
     {
       "data": "2026-12-01",
-      "entradas": 11,
-      "saidas": 9
+      "entradas": 13,
+      "saidas": 10
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2174,
-      "entradas_mes": 8,
+      "andamento": 2176,
+      "entradas_mes": 10,
       "saidas_mes": 5,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
@@ -327,12 +327,12 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1763,
+      "andamento": 1762,
       "entradas_mes": 1,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 307754987.41
+      "valor_causa": 307517747.41
     },
     {
       "nome": "Grupo B1",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6025,
+      "andamento": 6024,
       "entradas_mes": 3,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1556505069.13
+      "valor_causa": 1556267829.13
     },
     {
       "nome": "MG",
@@ -500,8 +500,8 @@
     },
     {
       "nome": "GO",
-      "andamento": 103,
-      "entradas_mes": 5,
+      "andamento": 105,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 5,
@@ -691,8 +691,8 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3166,
-      "entradas_mes": 11,
+      "andamento": 3168,
+      "entradas_mes": 13,
       "saidas_mes": 3,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 946,
+      "andamento": 945,
       "entradas_mes": 0,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 148016750.31
+      "valor_causa": 147779510.31
     }
   ],
   "por_fase_outras": 402,
@@ -871,12 +871,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 193,
+      "andamento": 192,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 17,
-      "valor_causa": 21811597.72
+      "valor_causa": 21574357.72
     },
     {
       "fase": "Execução",
@@ -961,8 +961,8 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 906,
-      "entradas_mes": 8,
+      "andamento": 908,
+      "entradas_mes": 10,
       "saidas_mes": 2,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
@@ -1417,12 +1417,12 @@
     },
     {
       "nome": "Joice Ramos Miranda(JRM)",
-      "andamento": 316,
+      "andamento": 315,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 3,
-      "valor_causa": 77277661.29
+      "valor_causa": 77040421.29
     },
     {
       "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
@@ -1462,8 +1462,8 @@
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 285,
-      "entradas_mes": 5,
+      "andamento": 287,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 1,
@@ -1782,12 +1782,12 @@
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 699,
+      "andamento": 698,
       "entradas_mes": 1,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 142107929.36,
+      "valor_causa": 141870689.36,
       "alerta_entrada": false
     },
     {
@@ -1931,6 +1931,16 @@
       "alerta_entrada": false
     },
     {
+      "nome": "INPASA SINOP",
+      "andamento": 92,
+      "entradas_mes": 7,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 24,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 14704074.3,
+      "alerta_entrada": true
+    },
+    {
       "nome": "WHIRLPOOL S.A.",
       "andamento": 91,
       "entradas_mes": 0,
@@ -1939,16 +1949,6 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 116250681.29,
       "alerta_entrada": false
-    },
-    {
-      "nome": "INPASA SINOP",
-      "andamento": 90,
-      "entradas_mes": 5,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 24,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 14704074.3,
-      "alerta_entrada": true
     }
   ],
   "por_grupo_cliente": [
@@ -2978,12 +2978,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 624,
+      "andamento": 623,
       "entradas_mes": 1,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 32,
-      "valor_causa": 141087612.82,
+      "valor_causa": 140850372.82,
       "alerta_entrada": false
     },
     {
@@ -3286,8 +3286,8 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 90,
-      "entradas_mes": 5,
+      "andamento": 92,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
@@ -4343,12 +4343,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Joice Ramos Miranda(JRM)",
-      "andamento": 316,
+      "andamento": 315,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 3,
-      "valor_causa": 77277661.29
+      "valor_causa": 77040421.29
     },
     {
       "grupo": "Grupo E1",
@@ -4523,8 +4523,8 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 154,
-      "entradas_mes": 5,
+      "andamento": 156,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 0,
@@ -5135,8 +5135,8 @@
     {
       "estado": "GO",
       "cliente": "INPASA SINOP",
-      "andamento": 15,
-      "entradas_mes": 4,
+      "andamento": 17,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 0,
@@ -6685,12 +6685,12 @@
     {
       "estado": "SP",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 597,
+      "andamento": 596,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 26,
-      "valor_causa": 128597767.83
+      "valor_causa": 128360527.83
     },
     {
       "estado": "SP",
@@ -8096,8 +8096,8 @@
   "clientes_com_alerta": [
     {
       "nome": "INPASA SINOP",
-      "andamento": 90,
-      "entradas_mes": 5,
+      "andamento": 92,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
