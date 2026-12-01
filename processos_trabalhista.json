@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-01T09:45:20",
+  "atualizado_em": "2026-12-01T10:00:20",
   "kpis": {
-    "total_andamento": 7927,
+    "total_andamento": 7926,
     "entradas_hoje": 0,
-    "saidas_hoje": 0,
+    "saidas_hoje": 1,
     "entradas_ontem": 259,
     "saidas_ontem": 10,
     "entradas_mes": 0,
-    "saidas_mes": 0,
+    "saidas_mes": 1,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 1973343709.74,
-    "saldo_mes": 0
+    "saldo_mes": -1
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-01",
       "entradas": 0,
-      "saidas": 0
+      "saidas": 1
     }
   ],
   "por_grupo": [
@@ -329,10 +329,10 @@
       "nome": "Grupo E1",
       "andamento": 1763,
       "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 46,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 87,
-      "valor_causa": 306767207.01
+      "valor_causa": 308359428.1
     },
     {
       "nome": "Grupo B1",
@@ -363,7 +363,7 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 343,
+      "andamento": 344,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 24,
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 267,
+      "andamento": 265,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 262,
+      "entradas_mes_anterior": 261,
       "saidas_mes_anterior": 0,
-      "valor_causa": 137574371.93
+      "valor_causa": 135982150.84
     },
     {
       "nome": "Grupo C2",
@@ -455,9 +455,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6028,
+      "andamento": 6027,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
       "valor_causa": 1557271431.94
@@ -727,9 +727,9 @@
     },
     {
       "nome": "Execução",
-      "andamento": 948,
+      "andamento": 947,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
       "valor_causa": 148205445.8
@@ -880,9 +880,9 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 195,
+      "andamento": 194,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 17,
       "valor_causa": 21925657.18
@@ -1000,7 +1000,7 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 235,
+      "andamento": 234,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 232,
@@ -1010,7 +1010,7 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 207,
+      "andamento": 208,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 10,
@@ -1220,12 +1220,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 717,
+      "andamento": 718,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
+      "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 31,
-      "valor_causa": 108086428.33
+      "valor_causa": 109678649.42
     },
     {
       "fase": "Recurso",
@@ -1280,12 +1280,12 @@
     {
       "fase": "Recurso",
       "grupo": "Sem grupo",
-      "andamento": 29,
+      "andamento": 28,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 29,
+      "entradas_mes_anterior": 28,
       "saidas_mes_anterior": 0,
-      "valor_causa": 12417993.92
+      "valor_causa": 10825772.83
     },
     {
       "fase": "Recurso",
@@ -1409,9 +1409,9 @@
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
-      "andamento": 404,
+      "andamento": 403,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 34,
       "valor_causa": 64840247.69
@@ -1810,9 +1810,9 @@
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 699,
+      "andamento": 698,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
       "valor_causa": 142107929.36,
@@ -1910,12 +1910,12 @@
     },
     {
       "nome": "EUROCHEM SALITRE",
-      "andamento": 167,
+      "andamento": 171,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 14,
+      "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
-      "valor_causa": 41402667.2,
+      "valor_causa": 46105159.43,
       "alerta_entrada": false
     },
     {
@@ -1950,12 +1950,12 @@
     },
     {
       "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 103,
+      "andamento": 99,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 8,
+      "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 13755708.83,
+      "valor_causa": 9053216.6,
       "alerta_entrada": false
     },
     {
@@ -2588,7 +2588,7 @@
     {
       "grupo": "Grupo C1",
       "cliente": "COMPANHIA AIX",
-      "andamento": 132,
+      "andamento": 133,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
@@ -3017,9 +3017,9 @@
     {
       "grupo": "Grupo E1",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 623,
+      "andamento": 622,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 32,
       "valor_causa": 140979154.31,
@@ -3061,12 +3061,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "SYNGENTA SEEDS NIDER",
-      "andamento": 145,
+      "andamento": 146,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 7,
+      "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 7,
-      "valor_causa": 24319858.66,
+      "valor_causa": 25912079.75,
       "alerta_entrada": false
     },
     {
@@ -3303,23 +3303,23 @@
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM SALITRE",
-      "andamento": 167,
+      "andamento": 171,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 14,
+      "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
-      "valor_causa": 41402667.2,
+      "valor_causa": 46105159.43,
       "alerta_entrada": false
     },
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 103,
+      "andamento": 99,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 8,
+      "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 13755708.83,
+      "valor_causa": 9053216.6,
       "alerta_entrada": false
     },
     {
@@ -3874,17 +3874,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "COMPANHIA AIX",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 30000.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3892,6 +3881,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "COMPANHIA AIX",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 30000.0,
       "alerta_entrada": false
     },
     {
@@ -3925,17 +3925,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 29420.51,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "SYNGENTA SEEDS NIDER",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1592221.09,
       "alerta_entrada": false
     },
     {
@@ -4317,7 +4306,7 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 127,
+      "andamento": 128,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 16,
@@ -4439,10 +4428,10 @@
       "profissional": "Giulia Vendramini Milani(GVM)",
       "andamento": 402,
       "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 8,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 34,
-      "valor_causa": 63201949.0
+      "valor_causa": 64794170.09
     },
     {
       "grupo": "Grupo E1",
@@ -4716,16 +4705,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 30000.0
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Bruno Tanganelli Farah(BTF)",
       "andamento": 2,
       "entradas_mes": 0,
@@ -4736,16 +4715,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Giulia Vendramini Milani(GVM)",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1638298.69
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Vinícius Ronchi Arruda(VRO)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4753,6 +4722,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 108458.51
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Natália Biondi Gaggini Robles(NBG)",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 30000.0
     },
     {
       "grupo": "Sem grupo",
@@ -4783,6 +4762,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 134668.07
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Giulia Vendramini Milani(GVM)",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 46077.6
     },
     {
       "grupo": "Sem grupo",
@@ -5439,12 +5428,12 @@
     {
       "estado": "MG",
       "cliente": "EUROCHEM SALITRE",
-      "andamento": 115,
+      "andamento": 118,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 10,
+      "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 7,
-      "valor_causa": 28071235.36
+      "valor_causa": 32744506.92
     },
     {
       "estado": "MG",
@@ -5478,16 +5467,6 @@
     },
     {
       "estado": "MG",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 26,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 6024681.34
-    },
-    {
-      "estado": "MG",
       "cliente": "LOCALIZA RENT A CAR",
       "andamento": 24,
       "entradas_mes": 0,
@@ -5495,6 +5474,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "MG",
+      "cliente": "EUROCHEM FTO MATRIZ",
+      "andamento": 23,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 1351409.78
     },
     {
       "estado": "MG",
@@ -5948,6 +5937,16 @@
     },
     {
       "estado": "PE",
+      "cliente": "EUROCHEM SALITRE",
+      "andamento": 3,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 108801.23
+    },
+    {
+      "estado": "PE",
       "cliente": "BRIDGESTONE",
       "andamento": 2,
       "entradas_mes": 0,
@@ -5955,16 +5954,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 2131259.36
-    },
-    {
-      "estado": "PE",
-      "cliente": "EUROCHEM SALITRE",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 79580.56
     },
     {
       "estado": "PE",
@@ -6005,16 +5994,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 132134.99
-    },
-    {
-      "estado": "PE",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 29220.67
     },
     {
       "estado": "PI",
@@ -6859,9 +6838,9 @@
     {
       "estado": "SP",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 598,
+      "andamento": 597,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 26,
       "valor_causa": 128597767.83
@@ -8280,11 +8259,6 @@
       "profissional": "Guilherme Silva Morimoto(GSM)"
     },
     {
-      "numero_processo": "0001607-78.2026.5.07.0014",
-      "cliente": "COMPANHIA AIX",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
       "numero_processo": "0001683-94.2026.5.09.0128",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
@@ -9582,11 +9556,6 @@
     {
       "numero_processo": "0012653-18.2026.5.15.0022",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "profissional": "Giulia Vendramini Milani(GVM)"
-    },
-    {
-      "numero_processo": "0011125-05.2026.5.03.0176",
-      "cliente": "SYNGENTA SEEDS NIDER",
       "profissional": "Giulia Vendramini Milani(GVM)"
     },
     {
