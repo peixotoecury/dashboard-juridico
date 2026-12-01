@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-01T18:45:21",
+  "atualizado_em": "2026-12-01T19:00:22",
   "kpis": {
-    "total_andamento": 7930,
+    "total_andamento": 7929,
     "entradas_hoje": 14,
-    "saidas_hoje": 11,
+    "saidas_hoje": 12,
     "entradas_ontem": 259,
     "saidas_ontem": 10,
     "entradas_mes": 14,
-    "saidas_mes": 11,
+    "saidas_mes": 12,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 1972367121.82,
-    "saldo_mes": 3
+    "saldo_mes": 2
   },
   "serie_diaria": [
     {
@@ -312,15 +312,15 @@
     {
       "data": "2026-12-01",
       "entradas": 14,
-      "saidas": 11
+      "saidas": 12
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2176,
+      "andamento": 2175,
       "entradas_mes": 10,
-      "saidas_mes": 5,
+      "saidas_mes": 6,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
       "valor_causa": 491176954.43
@@ -518,9 +518,9 @@
     },
     {
       "nome": "MT",
-      "andamento": 68,
+      "andamento": 67,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
       "valor_causa": 10371354.69
@@ -726,7 +726,7 @@
       "valor_causa": 147779510.31
     }
   ],
-  "por_fase_outras": 402,
+  "por_fase_outras": 401,
   "por_fase_grupo": [
     {
       "fase": "Ajuizamento",
@@ -1081,9 +1081,9 @@
     {
       "fase": "Outras",
       "grupo": "Grupo E2",
-      "andamento": 136,
+      "andamento": 135,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 4,
       "valor_causa": 5254337.42
@@ -1462,9 +1462,9 @@
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 287,
+      "andamento": 286,
       "entradas_mes": 7,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 1,
       "valor_causa": 109317812.42
@@ -1931,16 +1931,6 @@
       "alerta_entrada": false
     },
     {
-      "nome": "INPASA SINOP",
-      "andamento": 92,
-      "entradas_mes": 7,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 24,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 14704074.3,
-      "alerta_entrada": true
-    },
-    {
       "nome": "WHIRLPOOL S.A.",
       "andamento": 91,
       "entradas_mes": 0,
@@ -1949,6 +1939,16 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 116250681.29,
       "alerta_entrada": false
+    },
+    {
+      "nome": "INPASA SINOP",
+      "andamento": 91,
+      "entradas_mes": 7,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 24,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 14704074.3,
+      "alerta_entrada": true
     }
   ],
   "por_grupo_cliente": [
@@ -3286,9 +3286,9 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 92,
+      "andamento": 91,
       "entradas_mes": 7,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
       "valor_causa": 14704074.3,
@@ -4523,9 +4523,9 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 156,
+      "andamento": 155,
       "entradas_mes": 7,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 0,
       "valor_causa": 78661967.82
@@ -5655,9 +5655,9 @@
     {
       "estado": "MT",
       "cliente": "INPASA SINOP",
-      "andamento": 44,
+      "andamento": 43,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
       "valor_causa": 6835517.96
@@ -8096,9 +8096,9 @@
   "clientes_com_alerta": [
     {
       "nome": "INPASA SINOP",
-      "andamento": 92,
+      "andamento": 91,
       "entradas_mes": 7,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
       "valor_causa": 14704074.3,
