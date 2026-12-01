@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-01T13:30:20",
+  "atualizado_em": "2026-12-01T13:45:20",
   "kpis": {
-    "total_andamento": 7925,
+    "total_andamento": 7924,
     "entradas_hoje": 6,
-    "saidas_hoje": 8,
+    "saidas_hoje": 9,
     "entradas_ontem": 259,
     "saidas_ontem": 10,
     "entradas_mes": 6,
-    "saidas_mes": 8,
+    "saidas_mes": 9,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 1972636545.22,
-    "saldo_mes": -2
+    "saldo_mes": -3
   },
   "serie_diaria": [
     {
@@ -312,18 +312,18 @@
     {
       "data": "2026-12-01",
       "entradas": 6,
-      "saidas": 8
+      "saidas": 9
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
       "andamento": 2169,
-      "entradas_mes": 2,
-      "saidas_mes": 4,
+      "entradas_mes": 3,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 490938545.3
+      "valor_causa": 491176954.43
     },
     {
       "nome": "Grupo E1",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 259,
-      "entradas_mes": 1,
+      "andamento": 258,
+      "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 132494292.42
+      "valor_causa": 132255883.29
     },
     {
       "nome": "Grupo C2",
@@ -446,9 +446,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6025,
+      "andamento": 6024,
       "entradas_mes": 2,
-      "saidas_mes": 5,
+      "saidas_mes": 6,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
       "valor_causa": 1556505069.13
@@ -691,9 +691,9 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3162,
+      "andamento": 3161,
       "entradas_mes": 6,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
       "valor_causa": 997645747.37
@@ -962,11 +962,11 @@
       "fase": "Instrução",
       "grupo": "Grupo E2",
       "andamento": 901,
-      "entradas_mes": 2,
-      "saidas_mes": 1,
+      "entradas_mes": 3,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 198367883.77
+      "valor_causa": 198606292.9
     },
     {
       "fase": "Instrução",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 228,
-      "entradas_mes": 1,
+      "andamento": 227,
+      "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 120691554.32
+      "valor_causa": 120453145.19
     },
     {
       "fase": "Instrução",
@@ -1534,9 +1534,9 @@
     },
     {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 248,
+      "andamento": 247,
       "entradas_mes": 1,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
       "valor_causa": 45262743.3
@@ -3231,12 +3231,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 759,
-      "entradas_mes": 1,
+      "andamento": 760,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 219099695.86,
+      "valor_causa": 219338104.99,
       "alerta_entrada": false
     },
     {
@@ -3341,9 +3341,9 @@
     {
       "grupo": "Grupo E2",
       "cliente": "L. SANT ANGELO",
-      "andamento": 33,
+      "andamento": 32,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 5,
       "valor_causa": 4820704.59,
@@ -3864,17 +3864,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 238409.13,
       "alerta_entrada": false
     },
     {
@@ -4525,11 +4514,11 @@
       "grupo": "Grupo E2",
       "profissional": "Camila Alves Magalhães de Paula(CAL)",
       "andamento": 247,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
+      "entradas_mes": 1,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
-      "valor_causa": 45024334.17
+      "valor_causa": 45262743.3
     },
     {
       "grupo": "Grupo E2",
@@ -4650,16 +4639,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 238409.13
     },
     {
       "grupo": "Sócios",
@@ -6896,9 +6875,9 @@
     {
       "estado": "SP",
       "cliente": "L. SANT ANGELO",
-      "andamento": 33,
+      "andamento": 32,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 5,
       "valor_causa": 4820704.59
@@ -8106,11 +8085,6 @@
   ],
   "clientes_com_alerta": [],
   "sem_grupo_processos": [
-    {
-      "numero_processo": "0024813-88.2026.5.24.0066",
-      "cliente": "BP BIOENERGIA",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)"
-    },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
       "cliente": "COMPANHIA AIX",
