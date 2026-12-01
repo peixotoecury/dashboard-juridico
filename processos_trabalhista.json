@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-01T19:00:22",
+  "atualizado_em": "2026-12-01T19:15:22",
   "kpis": {
-    "total_andamento": 7929,
+    "total_andamento": 7928,
     "entradas_hoje": 14,
-    "saidas_hoje": 12,
+    "saidas_hoje": 13,
     "entradas_ontem": 259,
     "saidas_ontem": 10,
     "entradas_mes": 14,
-    "saidas_mes": 12,
+    "saidas_mes": 13,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1972367121.82,
-    "saldo_mes": 2
+    "valor_causa_total": 1972334623.75,
+    "saldo_mes": 1
   },
   "serie_diaria": [
     {
@@ -312,18 +312,18 @@
     {
       "data": "2026-12-01",
       "entradas": 14,
-      "saidas": 12
+      "saidas": 13
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2175,
+      "andamento": 2174,
       "entradas_mes": 10,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 491176954.43
+      "valor_causa": 491144456.36
     },
     {
       "nome": "Grupo E1",
@@ -482,12 +482,12 @@
     },
     {
       "nome": "MS",
-      "andamento": 121,
+      "andamento": 120,
       "entradas_mes": 1,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 1,
-      "valor_causa": 23397096.0
+      "valor_causa": 23364597.93
     },
     {
       "nome": "RJ",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3168,
+      "andamento": 3167,
       "entradas_mes": 14,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
-      "valor_causa": 997613563.97
+      "valor_causa": 997581065.9
     },
     {
       "nome": "Sentença",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 908,
+      "andamento": 907,
       "entradas_mes": 10,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 198606292.9
+      "valor_causa": 198573794.83
     },
     {
       "fase": "Instrução",
@@ -1372,12 +1372,12 @@
   "por_profissional": [
     {
       "nome": "Lucas Willott Pereira (LWP)",
-      "andamento": 418,
+      "andamento": 417,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 12,
-      "valor_causa": 48887139.05
+      "valor_causa": 48854640.98
     },
     {
       "nome": "Rafael Yepez do Lago(RYL)",
@@ -1762,12 +1762,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 760,
+      "andamento": 759,
       "entradas_mes": 2,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 219338104.99,
+      "valor_causa": 219305606.92,
       "alerta_entrada": false
     },
     {
@@ -3231,12 +3231,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 760,
+      "andamento": 759,
       "entradas_mes": 2,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 219338104.99,
+      "valor_causa": 219305606.92,
       "alerta_entrada": false
     },
     {
@@ -4472,16 +4472,6 @@
     },
     {
       "grupo": "Grupo E2",
-      "profissional": "Lucas Willott Pereira (LWP)",
-      "andamento": 417,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 17,
-      "saidas_mes_anterior": 12,
-      "valor_causa": 48708600.97
-    },
-    {
-      "grupo": "Grupo E2",
       "profissional": "Rafael Yepez do Lago(RYL)",
       "andamento": 417,
       "entradas_mes": 1,
@@ -4489,6 +4479,16 @@
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
       "valor_causa": 57735719.6
+    },
+    {
+      "grupo": "Grupo E2",
+      "profissional": "Lucas Willott Pereira (LWP)",
+      "andamento": 416,
+      "entradas_mes": 0,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 17,
+      "saidas_mes_anterior": 12,
+      "valor_causa": 48676102.9
     },
     {
       "grupo": "Grupo E2",
@@ -5565,12 +5565,12 @@
     {
       "estado": "MS",
       "cliente": "BP BIOENERGIA",
-      "andamento": 60,
+      "andamento": 59,
       "entradas_mes": 1,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 12486154.49
+      "valor_causa": 12453656.42
     },
     {
       "estado": "MS",
