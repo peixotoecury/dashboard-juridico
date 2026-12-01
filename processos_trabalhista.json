@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-01T15:30:26",
+  "atualizado_em": "2026-12-01T15:45:21",
   "kpis": {
-    "total_andamento": 7927,
-    "entradas_hoje": 9,
+    "total_andamento": 7929,
+    "entradas_hoje": 11,
     "saidas_hoje": 9,
     "entradas_ontem": 259,
     "saidas_ontem": 10,
-    "entradas_mes": 9,
+    "entradas_mes": 11,
     "saidas_mes": 9,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 1972636545.22,
-    "saldo_mes": 0
+    "saldo_mes": 2
   },
   "serie_diaria": [
     {
@@ -311,15 +311,15 @@
     },
     {
       "data": "2026-12-01",
-      "entradas": 9,
+      "entradas": 11,
       "saidas": 9
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2172,
-      "entradas_mes": 6,
+      "andamento": 2174,
+      "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
@@ -499,6 +499,15 @@
       "valor_causa": 7913448.38
     },
     {
+      "nome": "GO",
+      "andamento": 103,
+      "entradas_mes": 5,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 12,
+      "saidas_mes_anterior": 5,
+      "valor_causa": 13617252.65
+    },
+    {
       "nome": "BA",
       "andamento": 101,
       "entradas_mes": 0,
@@ -506,15 +515,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 13137673.04
-    },
-    {
-      "nome": "GO",
-      "andamento": 101,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 12,
-      "saidas_mes_anterior": 5,
-      "valor_causa": 13617252.65
     },
     {
       "nome": "MT",
@@ -691,8 +691,8 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3164,
-      "entradas_mes": 9,
+      "andamento": 3166,
+      "entradas_mes": 11,
       "saidas_mes": 3,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
@@ -961,8 +961,8 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 904,
-      "entradas_mes": 6,
+      "andamento": 906,
+      "entradas_mes": 8,
       "saidas_mes": 2,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
@@ -1462,8 +1462,8 @@
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 283,
-      "entradas_mes": 3,
+      "andamento": 285,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 1,
@@ -1802,12 +1802,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 347,
+      "andamento": 346,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 25,
-      "valor_causa": 70544213.47,
+      "saidas_mes_anterior": 24,
+      "valor_causa": 70457273.47,
       "alerta_entrada": false
     },
     {
@@ -1842,12 +1842,12 @@
     },
     {
       "nome": "MAHLE METAL - SBC",
-      "andamento": 259,
+      "andamento": 258,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 24005599.36,
+      "valor_causa": 23837573.61,
       "alerta_entrada": false
     },
     {
@@ -1942,8 +1942,8 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 88,
-      "entradas_mes": 3,
+      "andamento": 90,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
@@ -2989,23 +2989,23 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 346,
+      "andamento": 345,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 8,
-      "saidas_mes_anterior": 25,
-      "valor_causa": 69948187.47,
+      "saidas_mes_anterior": 24,
+      "valor_causa": 69861247.47,
       "alerta_entrada": false
     },
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 259,
+      "andamento": 258,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 24005599.36,
+      "valor_causa": 23837573.61,
       "alerta_entrada": false
     },
     {
@@ -3120,6 +3120,28 @@
     },
     {
       "grupo": "Grupo E1",
+      "cliente": "MAHLE METAL -FILTROS",
+      "andamento": 3,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 418674.05,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo E1",
+      "cliente": "MAHLE METAL- ITAJUBÁ",
+      "andamento": 3,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 219925.15,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo E1",
       "cliente": "PEIXOTO E CURY",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3138,28 +3160,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 304140.54,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo E1",
-      "cliente": "MAHLE METAL -FILTROS",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 331734.05,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo E1",
-      "cliente": "MAHLE METAL- ITAJUBÁ",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 51899.4,
       "alerta_entrada": false
     },
     {
@@ -3286,8 +3286,8 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 88,
-      "entradas_mes": 3,
+      "andamento": 90,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
@@ -3714,17 +3714,6 @@
     },
     {
       "grupo": "Grupo E2",
-      "cliente": "GUILHERME PRIANTE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 97338.73,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo E2",
       "cliente": "VITERRA AGRICULTURE",
       "andamento": 1,
       "entradas_mes": 0,
@@ -3798,6 +3787,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 400000.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo E2",
+      "cliente": "GUILHERME PRIANTE",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 97338.73,
       "alerta_entrada": false
     },
     {
@@ -4523,8 +4523,8 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 152,
-      "entradas_mes": 3,
+      "andamento": 154,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 0,
@@ -5135,8 +5135,8 @@
     {
       "estado": "GO",
       "cliente": "INPASA SINOP",
-      "andamento": 13,
-      "entradas_mes": 2,
+      "andamento": 15,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 0,
@@ -6705,12 +6705,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 347,
+      "andamento": 346,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 24,
-      "valor_causa": 70544213.47
+      "saidas_mes_anterior": 23,
+      "valor_causa": 70457273.47
     },
     {
       "estado": "SP",
@@ -6745,12 +6745,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 259,
+      "andamento": 258,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 24005599.36
+      "valor_causa": 23837573.61
     },
     {
       "estado": "SP",
@@ -7244,6 +7244,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "MAHLE METAL -FILTROS",
+      "andamento": 3,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 418674.05
+    },
+    {
+      "estado": "SP",
       "cliente": "INTERSERVICE",
       "andamento": 2,
       "entradas_mes": 0,
@@ -7401,16 +7411,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 6263083.13
-    },
-    {
-      "estado": "SP",
-      "cliente": "MAHLE METAL -FILTROS",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 331734.05
     },
     {
       "estado": "SP",
@@ -7664,16 +7664,6 @@
     },
     {
       "estado": "SP",
-      "cliente": "GUILHERME PRIANTE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 97338.73
-    },
-    {
-      "estado": "SP",
       "cliente": "GRUPO TV1",
       "andamento": 1,
       "entradas_mes": 0,
@@ -7751,6 +7741,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "SP",
+      "cliente": "MAHLE METAL- ITAJUBÁ",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 168025.75
     },
     {
       "estado": "SP",
@@ -7841,6 +7841,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "SP",
+      "cliente": "GUILHERME PRIANTE",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 97338.73
     },
     {
       "estado": "TO",
@@ -8086,8 +8096,8 @@
   "clientes_com_alerta": [
     {
       "nome": "INPASA SINOP",
-      "andamento": 88,
-      "entradas_mes": 3,
+      "andamento": 90,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
