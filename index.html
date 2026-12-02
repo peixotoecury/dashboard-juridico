@@ -4297,9 +4297,70 @@ function recalcularStatusAudiencias(arr) {
   });
 }
 
+// ── AUDIÊNCIAS DIRETO DA PAUTA (peixotoecury.github.io/pauta-audiencias) ─────
+// Lê só a pauta ativa (dados->pauta_main) e as designações do registro "global" da Pauta no Supabase,
+// somente leitura. Assim o dashboard mostra o mesmo que a equipe vê na Pauta, sem depender do Excel
+// trocado na pasta. Se a Pauta não responder, carregarAudienciasGithub cai no Excel publicado.
+const PAUTA_SUPA_URL = 'https://zorxoydoaxluolrnovbq.supabase.co';
+const PAUTA_SUPA_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpvcnhveWRvYXhsdW9scm5vdmJxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE1NTY2MzksImV4cCI6MjA5NzEzMjYzOX0.z291F9afbaMvfLeFV7_u34tFQN92N-0KqcgJAZayrLY';
+async function lerAudienciasPauta() {
+  const url = PAUTA_SUPA_URL + '/rest/v1/pauta_audiencias?id=eq.global&select=pm:dados->pauta_main,dg:dados->designacoes,up:dados->pauta_updated_at';
+  const resp = await fetch(url, {cache: 'no-store', headers: {apikey: PAUTA_SUPA_KEY, Authorization: 'Bearer ' + PAUTA_SUPA_KEY}});
+  if (!resp.ok) throw new Error('Pauta HTTP ' + resp.status);
+  const j = (await resp.json())[0] || {};
+  const parse = v => (typeof v === 'string' ? JSON.parse(v) : v);
+  const pm = parse(j.pm) || [], dg = parse(j.dg) || {};
+  if (!Array.isArray(pm) || !pm.length) throw new Error('Pauta sem audiências');
+  // designações editadas na Pauta (chave "cod:<código>|...::campo") valem sobre o que veio da planilha
+  const des = {};
+  Object.keys(dg).forEach(k => {
+    const cod = String(k.split('|')[0]).replace(/^cod:/, ''), campo = k.split('::').pop();
+    (des[cod] = des[cod] || {})[campo] = dg[k];
+  });
+  const iso = s => { const m = String(s || '').match(/^(\d{2})\/(\d{2})\/(\d{4})/); return m ? m[3] + '-' + m[2] + '-' + m[1] : String(s || '').slice(0, 10); };
+  const rows = pm.map(r => {
+    const d = des[String(r.codigo)] || {};
+    const advA = d.adv_audiencia != null ? d.adv_audiencia : r.adv_audiencia;
+    const advP = d.adv_preparo != null ? d.adv_preparo : r.adv_preparo;
+    const link = d.link != null ? d.link : r.link;
+    return {
+      'Código': r.codigo, 'Código P&C': r.codigo,
+      'Data': iso(r.data), data: iso(r.data), 'Horário': r.horario || '',
+      'Tipo Agendamento': r.tipo || '', 'Processo': r.processo || '',
+      'Parte Principal': r.parte_principal || '', 'Parte Contrária': r.parte_contraria || '',
+      'Comarca': r.comarca || '', 'Estado': r.estado || '', 'Vara': r.vara || '', 'Fase': r.fase || '',
+      'Ação': r.acao || '', 'Foro': r.foro || '', 'Valor da Causa': r.valor,
+      'Equipe responsável': r.grupo || '',
+      'Advogado Responsável Audiência/SO': advA || '', 'Advogado Responsável Preparo/Análise': advP || '',
+      'Link/Observações': link || '', _fonte: 'Pauta'
+    };
+  });
+  window._pautaAtualizadaEm = j.up || null;
+  return rows;
+}
+
 // ── AUTO-REFRESH DE AUDIÊNCIAS DO GITHUB ─────────────────────────────────────
 async function carregarAudienciasGithub(silencioso, _tentativa) {
   _tentativa = _tentativa || 0;
+  // 1º: a Pauta (fonte que a equipe usa); o Excel publicado fica só como reserva
+  if (_tentativa === 0) {
+    try {
+      const rowsPauta = await lerAudienciasPauta();
+      S.aud = recalcularStatusAudiencias(rowsPauta);
+      try { localStorage.setItem('pc_aud', JSON.stringify(S.aud)); } catch(e) {}
+      n('nc-aud', S.aud.filter(r => r.status === 'D-1').length);
+      n('nc-cancel', (S.cancel||[]).length);
+      if (typeof popAud       === 'function') popAud();
+      if (typeof popCancel    === 'function') popCancel();
+      if (typeof renderAudDet === 'function') renderAudDet();
+      if (typeof renderCancel === 'function') renderCancel();
+      if (typeof window.renderMP === 'function') window.renderMP();
+      if (!silencioso) console.log('✅ Audiências da Pauta: ' + S.aud.length + ' registros');
+      return true;
+    } catch (errPauta) {
+      console.warn('⚠️ Pauta indisponível, usando o Excel publicado:', errPauta.message);
+    }
+  }
   const url = (localStorage.getItem('pc_github_audiencias') ||
               'https://raw.githubusercontent.com/peixotoecury/dashboard-juridico/data/Pauta_de_Audiencias.xlsx')
               .replace('/dashboard-juridico/main/', '/dashboard-juridico/data/');
