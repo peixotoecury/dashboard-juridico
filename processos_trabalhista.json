@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T18:15:20",
+  "atualizado_em": "2026-12-02T18:30:20",
   "kpis": {
     "total_andamento": 7946,
     "entradas_hoje": 13,
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2182,
-      "entradas_mes": 19,
+      "andamento": 2184,
+      "entradas_mes": 21,
       "saidas_mes": 9,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 492425724.67
+      "valor_causa": 492544296.2
     },
     {
       "nome": "Grupo E1",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 264,
-      "entradas_mes": 6,
+      "andamento": 262,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 133707296.95
+      "valor_causa": 133588725.42
     },
     {
       "nome": "Grupo C2",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3188,
+      "andamento": 3187,
       "entradas_mes": 39,
       "saidas_mes": 5,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1003888239.1
+      "valor_causa": 1003665462.84
     },
     {
       "nome": "Sentença",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2935,
+      "andamento": 2936,
       "entradas_mes": 0,
       "saidas_mes": 6,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 685398507.86
+      "valor_causa": 685621284.12
     },
     {
       "nome": "Execução",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 915,
-      "entradas_mes": 19,
+      "andamento": 917,
+      "entradas_mes": 21,
       "saidas_mes": 4,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 199982538.08
+      "valor_causa": 200101109.61
     },
     {
       "fase": "Instrução",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 233,
-      "entradas_mes": 6,
+      "andamento": 231,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 121904558.85
+      "valor_causa": 121785987.32
     },
     {
       "fase": "Instrução",
@@ -1031,12 +1031,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B2",
-      "andamento": 168,
+      "andamento": 167,
       "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 1,
-      "valor_causa": 54851136.47
+      "valor_causa": 54628360.21
     },
     {
       "fase": "Instrução",
@@ -1221,12 +1221,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B2",
-      "andamento": 355,
+      "andamento": 356,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 62709685.32
+      "valor_causa": 62932461.58
     },
     {
       "fase": "Recurso",
@@ -3293,13 +3293,13 @@
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 100,
-      "entradas_mes": 1,
+      "andamento": 102,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 9112793.23,
-      "alerta_entrada": false
+      "valor_causa": 9231364.76,
+      "alerta_entrada": true
     },
     {
       "grupo": "Grupo E2",
@@ -3831,17 +3831,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 214210.59,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3915,6 +3904,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "EUROCHEM FTO MATRIZ",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 95639.06,
       "alerta_entrada": false
     },
     {
@@ -4543,22 +4543,22 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Lucas Willott Pereira (LWP)",
-      "andamento": 420,
-      "entradas_mes": 4,
+      "andamento": 421,
+      "entradas_mes": 5,
       "saidas_mes": 1,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 12,
-      "valor_causa": 48961623.15
+      "valor_causa": 49044725.91
     },
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Yepez do Lago(RYL)",
-      "andamento": 417,
-      "entradas_mes": 1,
+      "andamento": 418,
+      "entradas_mes": 2,
       "saidas_mes": 3,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
-      "valor_causa": 57735719.6
+      "valor_causa": 57771188.37
     },
     {
       "grupo": "Grupo E2",
@@ -4692,16 +4692,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Lucas Willott Pereira (LWP)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 178741.82
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Bruno Tanganelli Farah(BTF)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4742,13 +4732,13 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Rafael Yepez do Lago(RYL)",
+      "profissional": "Lucas Willott Pereira (LWP)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 35468.77
+      "valor_causa": 95639.06
     },
     {
       "grupo": "Sócios",
@@ -8300,16 +8290,6 @@
       "numero_processo": "0012900-10.2026.5.15.0083",
       "cliente": "EMBRAER",
       "profissional": "Vanessa de Cassia Castrequini Rosa(VCR)"
-    },
-    {
-      "numero_processo": "0001277-68.2026.5.23.0036",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "profissional": "Rafael Yepez do Lago(RYL)"
-    },
-    {
-      "numero_processo": "0001428-73.2026.5.23.0023",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "profissional": "Lucas Willott Pereira (LWP)"
     },
     {
       "numero_processo": "0010885-15.2026.5.03.0047",
