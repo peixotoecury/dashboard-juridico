@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-02T14:30:21",
+  "atualizado_em": "2026-12-02T14:45:25",
   "kpis": {
-    "total_andamento": 7940,
-    "entradas_hoje": 10,
+    "total_andamento": 7942,
+    "entradas_hoje": 12,
     "saidas_hoje": 9,
     "entradas_ontem": 24,
     "saidas_ontem": 13,
-    "entradas_mes": 34,
+    "entradas_mes": 36,
     "saidas_mes": 22,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1977604158.37,
-    "saldo_mes": 12
+    "valor_causa_total": 1977680473.66,
+    "saldo_mes": 14
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-02",
-      "entradas": 10,
+      "entradas": 12,
       "saidas": 9
     }
   ],
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 278,
-      "entradas_mes": 20,
+      "andamento": 280,
+      "entradas_mes": 22,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 138147828.09
+      "valor_causa": 138224143.38
     },
     {
       "nome": "Grupo C2",
@@ -482,12 +482,12 @@
     },
     {
       "nome": "MS",
-      "andamento": 121,
-      "entradas_mes": 2,
+      "andamento": 122,
+      "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 1,
-      "valor_causa": 23495785.22
+      "valor_causa": 23570792.93
     },
     {
       "nome": "RJ",
@@ -581,12 +581,12 @@
     },
     {
       "nome": "MA",
-      "andamento": 23,
-      "entradas_mes": 0,
+      "andamento": 24,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1635692.29
+      "valor_causa": 1636999.87
     },
     {
       "nome": "AL",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3183,
-      "entradas_mes": 34,
+      "andamento": 3185,
+      "entradas_mes": 36,
       "saidas_mes": 5,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1002902720.74
+      "valor_causa": 1002979036.03
     },
     {
       "nome": "Sentença",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 247,
-      "entradas_mes": 20,
+      "andamento": 249,
+      "entradas_mes": 22,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 126345089.99
+      "valor_causa": 126421405.28
     },
     {
       "fase": "Instrução",
@@ -1624,12 +1624,12 @@
     },
     {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 99,
-      "entradas_mes": 2,
+      "andamento": 101,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 13191349.76
+      "valor_causa": 13267665.05
     },
     {
       "nome": "André Alessandro de Paula(AAP)",
@@ -1932,12 +1932,12 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 92,
-      "entradas_mes": 8,
+      "andamento": 94,
+      "entradas_mes": 10,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 15516580.71,
+      "valor_causa": 15592896.0,
       "alerta_entrada": true
     },
     {
@@ -3868,6 +3868,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 888821.7,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3930,17 +3941,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 12701.34,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 812506.41,
       "alerta_entrada": false
     },
     {
@@ -4708,6 +4708,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 888821.7
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
       "andamento": 2,
       "entradas_mes": 2,
@@ -4718,16 +4728,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 234401.3
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Letícia Meneghini Fontes (LMI)",
       "andamento": 2,
       "entradas_mes": 2,
@@ -4735,6 +4735,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 171667.03
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 234401.3
     },
     {
       "grupo": "Sem grupo",
@@ -4775,16 +4785,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 12701.34
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 812506.41
     },
     {
       "grupo": "Sócios",
@@ -5391,12 +5391,12 @@
     {
       "estado": "MA",
       "cliente": "INPASA SINOP",
-      "andamento": 3,
-      "entradas_mes": 0,
+      "andamento": 4,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 32965.28
+      "valor_causa": 34272.86
     },
     {
       "estado": "MA",
@@ -5731,12 +5731,12 @@
     {
       "estado": "MS",
       "cliente": "INPASA SINOP",
-      "andamento": 17,
-      "entradas_mes": 0,
+      "andamento": 18,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5399509.29
+      "valor_causa": 5474517.0
     },
     {
       "estado": "MS",
@@ -8292,12 +8292,12 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 92,
-      "entradas_mes": 8,
+      "andamento": 94,
+      "entradas_mes": 10,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 15516580.71,
+      "valor_causa": 15592896.0,
       "alerta_entrada": true
     }
   ],
@@ -8388,11 +8388,6 @@
       "profissional": "Lucas Willott Pereira (LWP)"
     },
     {
-      "numero_processo": "0011550-29.2026.5.03.0080",
-      "cliente": "EUROCHEM SALITRE",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)"
-    },
-    {
       "numero_processo": "0011984-06.2026.5.03.0084",
       "cliente": "EUROCHEM SALITRE",
       "profissional": "Lucas Willott Pereira (LWP)"
@@ -8403,7 +8398,22 @@
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
     },
     {
+      "numero_processo": "0011550-29.2026.5.03.0080",
+      "cliente": "EUROCHEM SALITRE",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
       "numero_processo": "0003186-17.2026.5.05.0661",
+      "cliente": "INPASA SINOP",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
+      "numero_processo": "0017432-22.2026.5.16.0011",
+      "cliente": "INPASA SINOP",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
+      "numero_processo": "0026179-57.2026.5.24.0004",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
