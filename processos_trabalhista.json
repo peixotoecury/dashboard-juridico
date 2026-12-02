@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T16:15:19",
+  "atualizado_em": "2026-12-02T16:30:21",
   "kpis": {
     "total_andamento": 7944,
     "entradas_hoje": 12,
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2174,
-      "entradas_mes": 11,
+      "andamento": 2175,
+      "entradas_mes": 12,
       "saidas_mes": 9,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 491080401.85
+      "valor_causa": 491155409.56
     },
     {
       "nome": "Grupo E1",
@@ -354,12 +354,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 626,
-      "entradas_mes": 0,
+      "andamento": 627,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 59,
       "saidas_mes_anterior": 11,
-      "valor_causa": 123494708.02
+      "valor_causa": 123568122.58
     },
     {
       "nome": "Grupo C1",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 277,
-      "entradas_mes": 19,
+      "andamento": 275,
+      "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 138454359.48
+      "valor_causa": 138305937.21
     },
     {
       "nome": "Grupo C2",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 907,
-      "entradas_mes": 11,
+      "andamento": 908,
+      "entradas_mes": 12,
       "saidas_mes": 4,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 198637215.26
+      "valor_causa": 198712222.97
     },
     {
       "fase": "Instrução",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 246,
-      "entradas_mes": 19,
+      "andamento": 244,
+      "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 126651621.38
+      "valor_causa": 126503199.11
     },
     {
       "fase": "Instrução",
@@ -1011,12 +1011,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 203,
-      "entradas_mes": 0,
+      "andamento": 204,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 55,
       "saidas_mes_anterior": 1,
-      "valor_causa": 35865266.11
+      "valor_causa": 35938680.67
     },
     {
       "fase": "Instrução",
@@ -2424,12 +2424,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 285,
-      "entradas_mes": 0,
+      "andamento": 286,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 39060503.21,
+      "valor_causa": 39133917.77,
       "alerta_entrada": false
     },
     {
@@ -3304,12 +3304,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 91,
-      "entradas_mes": 7,
+      "andamento": 92,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 14704074.3,
+      "valor_causa": 14779082.01,
       "alerta_entrada": true
     },
     {
@@ -3831,17 +3831,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1596944.77,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "EMBRAER",
       "andamento": 3,
       "entradas_mes": 3,
@@ -3849,6 +3838,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 3545371.34,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1521937.06,
       "alerta_entrada": true
     },
     {
@@ -3897,17 +3897,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 171667.03,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "EUROCHEM SALITRE",
       "andamento": 2,
       "entradas_mes": 2,
@@ -3948,6 +3937,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 98252.47,
       "alerta_entrada": false
     },
     {
@@ -4237,12 +4237,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 394,
-      "entradas_mes": 0,
+      "andamento": 395,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 43,
       "saidas_mes_anterior": 7,
-      "valor_causa": 76758701.08
+      "valor_causa": 76832115.64
     },
     {
       "grupo": "Grupo B3",
@@ -4657,12 +4657,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 98,
-      "entradas_mes": 1,
+      "andamento": 99,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 12378843.35
+      "valor_causa": 12453851.06
     },
     {
       "grupo": "Grupo E2",
@@ -4726,16 +4726,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1596944.77
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 3,
       "entradas_mes": 0,
@@ -4743,6 +4733,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 976965.27
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1521937.06
     },
     {
       "grupo": "Sem grupo",
@@ -4763,16 +4763,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 2114592.47
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 171667.03
     },
     {
       "grupo": "Sem grupo",
@@ -4813,6 +4803,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1430778.87
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 98252.47
     },
     {
       "grupo": "Sem grupo",
@@ -8381,11 +8381,6 @@
       "profissional": "Beatriz Santiago de Souza(BSO)"
     },
     {
-      "numero_processo": "1001838-02.2026.5.02.0411",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "profissional": "Letícia Meneghini Fontes (LMI)"
-    },
-    {
       "numero_processo": "1001837-17.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
@@ -8447,11 +8442,6 @@
     },
     {
       "numero_processo": "0003186-17.2026.5.05.0661",
-      "cliente": "INPASA SINOP",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
-    },
-    {
-      "numero_processo": "0026179-57.2026.5.24.0004",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
