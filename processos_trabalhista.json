@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-02T10:15:20",
+  "atualizado_em": "2026-12-02T10:30:21",
   "kpis": {
-    "total_andamento": 7930,
+    "total_andamento": 7931,
     "entradas_hoje": 1,
     "saidas_hoje": 0,
-    "entradas_ontem": 15,
+    "entradas_ontem": 16,
     "saidas_ontem": 13,
-    "entradas_mes": 16,
+    "entradas_mes": 17,
     "saidas_mes": 13,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1972433271.2,
-    "saldo_mes": 3
+    "valor_causa_total": 1972739113.72,
+    "saldo_mes": 4
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-01",
-      "entradas": 15,
+      "entradas": 16,
       "saidas": 13
     },
     {
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 260,
-      "entradas_mes": 2,
+      "andamento": 261,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 132354530.74
+      "valor_causa": 132660373.26
     },
     {
       "nome": "Grupo C2",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6025,
-      "entradas_mes": 5,
+      "andamento": 6026,
+      "entradas_mes": 6,
       "saidas_mes": 8,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1556270872.75
+      "valor_causa": 1556576715.27
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3169,
-      "entradas_mes": 16,
+      "andamento": 3170,
+      "entradas_mes": 17,
       "saidas_mes": 4,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
-      "valor_causa": 997679713.35
+      "valor_causa": 997985555.87
     },
     {
       "nome": "Sentença",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 229,
-      "entradas_mes": 2,
+      "andamento": 230,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 120551792.64
+      "valor_causa": 120857635.16
     },
     {
       "fase": "Instrução",
@@ -1470,6 +1470,15 @@
       "valor_causa": 109317812.42
     },
     {
+      "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
+      "andamento": 283,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 6,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 46618987.54
+    },
+    {
       "nome": "Rafael Rocha Ferreira(RFE)",
       "andamento": 283,
       "entradas_mes": 2,
@@ -1477,15 +1486,6 @@
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 15,
       "valor_causa": 99026351.3
-    },
-    {
-      "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
-      "andamento": 282,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 6,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 46313145.02
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
@@ -1772,13 +1772,13 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 745,
-      "entradas_mes": 2,
+      "andamento": 746,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 148454633.3,
-      "alerta_entrada": false
+      "valor_causa": 148760475.82,
+      "alerta_entrada": true
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
@@ -3824,6 +3824,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 341069.54,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 1,
       "entradas_mes": 0,
@@ -3864,17 +3875,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "EMBRAER",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 35227.02,
       "alerta_entrada": false
     },
     {
@@ -4671,6 +4671,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 35227.02
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Vanessa de Cassia Castrequini Rosa(VCR)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 305842.52
     },
     {
       "grupo": "Sem grupo",
@@ -6717,12 +6727,12 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 727,
-      "entradas_mes": 2,
+      "andamento": 728,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 148004790.89
+      "valor_causa": 148310633.41
     },
     {
       "estado": "SP",
@@ -8137,6 +8147,16 @@
   ],
   "clientes_com_alerta": [
     {
+      "nome": "EMBRAER",
+      "andamento": 746,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 21,
+      "saidas_mes_anterior": 2,
+      "valor_causa": 148760475.82,
+      "alerta_entrada": true
+    },
+    {
       "nome": "INPASA SINOP",
       "andamento": 91,
       "entradas_mes": 7,
@@ -8157,6 +8177,11 @@
       "numero_processo": "0014581-31.2026.5.15.0013",
       "cliente": "EMBRAER",
       "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
+    },
+    {
+      "numero_processo": "0014609-96.2026.5.15.0013",
+      "cliente": "EMBRAER",
+      "profissional": "Vanessa de Cassia Castrequini Rosa(VCR)"
     },
     {
       "numero_processo": "0011984-06.2026.5.03.0084",
