@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-02T13:00:21",
+  "atualizado_em": "2026-12-02T13:15:19",
   "kpis": {
-    "total_andamento": 7928,
+    "total_andamento": 7929,
     "entradas_hoje": 1,
     "saidas_hoje": 4,
-    "entradas_ontem": 16,
+    "entradas_ontem": 17,
     "saidas_ontem": 13,
-    "entradas_mes": 17,
+    "entradas_mes": 18,
     "saidas_mes": 17,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1972611638.78,
-    "saldo_mes": 0
+    "valor_causa_total": 1972583473.4,
+    "saldo_mes": 1
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-01",
-      "entradas": 16,
+      "entradas": 17,
       "saidas": 13
     },
     {
@@ -332,7 +332,7 @@
       "saidas_mes": 6,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 307485564.01
+      "valor_causa": 307457398.63
     },
     {
       "nome": "Grupo B1",
@@ -372,8 +372,8 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 261,
-      "entradas_mes": 3,
+      "andamento": 262,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
@@ -451,7 +451,7 @@
       "saidas_mes": 12,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1556449240.33
+      "valor_causa": 1556421074.95
     },
     {
       "nome": "MG",
@@ -536,8 +536,8 @@
     },
     {
       "nome": "CE",
-      "andamento": 51,
-      "entradas_mes": 0,
+      "andamento": 52,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 1,
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3166,
-      "entradas_mes": 17,
+      "andamento": 3167,
+      "entradas_mes": 18,
       "saidas_mes": 5,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 997443431.29
+      "valor_causa": 997415265.91
     },
     {
       "nome": "Sentença",
@@ -976,7 +976,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 22,
       "saidas_mes_anterior": 27,
-      "valor_causa": 158325856.67
+      "valor_causa": 158297691.29
     },
     {
       "fase": "Instrução",
@@ -991,8 +991,8 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 230,
-      "entradas_mes": 3,
+      "andamento": 231,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
@@ -1395,7 +1395,7 @@
       "saidas_mes": 2,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 34,
-      "valor_causa": 64808064.29
+      "valor_causa": 64779898.91
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
@@ -1597,8 +1597,8 @@
     },
     {
       "nome": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 167,
-      "entradas_mes": 0,
+      "andamento": 168,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 3,
@@ -1787,7 +1787,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 141838505.96,
+      "valor_causa": 141810340.58,
       "alerta_entrada": false
     },
     {
@@ -1872,8 +1872,8 @@
     },
     {
       "nome": "COMPANHIA AIX",
-      "andamento": 176,
-      "entradas_mes": 0,
+      "andamento": 177,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 1,
@@ -2983,7 +2983,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 32,
-      "valor_causa": 140818189.42,
+      "valor_causa": 140790024.04,
       "alerta_entrada": false
     },
     {
@@ -3813,6 +3813,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "COMPANHIA AIX",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 30000.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3831,17 +3842,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 341069.54,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "COMPANHIA AIX",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 30000.0,
       "alerta_entrada": false
     },
     {
@@ -4349,7 +4349,7 @@
       "saidas_mes": 2,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 34,
-      "valor_causa": 64761986.69
+      "valor_causa": 64733821.31
     },
     {
       "grupo": "Grupo E1",
@@ -4624,8 +4624,8 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 1,
-      "entradas_mes": 0,
+      "andamento": 2,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
@@ -4906,8 +4906,8 @@
     {
       "estado": "CE",
       "cliente": "COMPANHIA AIX",
-      "andamento": 46,
-      "entradas_mes": 0,
+      "andamento": 47,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
@@ -6731,7 +6731,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 26,
-      "valor_causa": 128328344.43
+      "valor_causa": 128300179.05
     },
     {
       "estado": "SP",
@@ -8159,6 +8159,11 @@
   "sem_grupo_processos": [
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
+      "cliente": "COMPANHIA AIX",
+      "profissional": "Natália Biondi Gaggini Robles(NBG)"
+    },
+    {
+      "numero_processo": "0001807-12.2026.5.07.0006",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
