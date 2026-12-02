@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-02T08:30:24",
+  "atualizado_em": "2026-12-02T08:45:22",
   "kpis": {
-    "total_andamento": 7928,
+    "total_andamento": 7929,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
-    "entradas_ontem": 14,
+    "entradas_ontem": 15,
     "saidas_ontem": 13,
-    "entradas_mes": 14,
+    "entradas_mes": 15,
     "saidas_mes": 13,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1972334623.75,
-    "saldo_mes": 1
+    "valor_causa_total": 1972369850.77,
+    "saldo_mes": 2
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-01",
-      "entradas": 14,
+      "entradas": 15,
       "saidas": 13
     },
     {
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 258,
-      "entradas_mes": 0,
+      "andamento": 259,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 132255883.29
+      "valor_causa": 132291110.31
     },
     {
       "nome": "Grupo C2",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6024,
-      "entradas_mes": 4,
+      "andamento": 6025,
+      "entradas_mes": 5,
       "saidas_mes": 8,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1556235645.73
+      "valor_causa": 1556270872.75
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3167,
-      "entradas_mes": 14,
+      "andamento": 3168,
+      "entradas_mes": 15,
       "saidas_mes": 4,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
-      "valor_causa": 997581065.9
+      "valor_causa": 997616292.92
     },
     {
       "nome": "Sentença",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 227,
-      "entradas_mes": 0,
+      "andamento": 228,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 120453145.19
+      "valor_causa": 120488372.21
     },
     {
       "fase": "Instrução",
@@ -1498,12 +1498,12 @@
     },
     {
       "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
-      "andamento": 271,
-      "entradas_mes": 0,
+      "andamento": 272,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 1,
-      "valor_causa": 66856852.28
+      "valor_causa": 66892079.3
     },
     {
       "nome": "Aline Menendes Aponte Moraes(AEM)",
@@ -1772,12 +1772,12 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 744,
-      "entradas_mes": 1,
+      "andamento": 745,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 148419406.28,
+      "valor_causa": 148454633.3,
       "alerta_entrada": false
     },
     {
@@ -3867,6 +3867,17 @@
       "alerta_entrada": false
     },
     {
+      "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 35227.02,
+      "alerta_entrada": false
+    },
+    {
       "grupo": "Sócios",
       "cliente": "PEIXOTO E CURY",
       "andamento": 2,
@@ -4639,6 +4650,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 35227.02
     },
     {
       "grupo": "Sócios",
@@ -6675,12 +6696,12 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 726,
-      "entradas_mes": 1,
+      "andamento": 727,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 147969563.87
+      "valor_causa": 148004790.89
     },
     {
       "estado": "SP",
@@ -8110,6 +8131,11 @@
       "numero_processo": "0001683-94.2026.5.09.0128",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
+    },
+    {
+      "numero_processo": "0014581-31.2026.5.15.0013",
+      "cliente": "EMBRAER",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
     },
     {
       "numero_processo": "1001155-65.2026.5.02.0604",
