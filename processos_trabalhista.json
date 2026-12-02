@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-02T08:45:22",
+  "atualizado_em": "2026-12-02T09:00:22",
   "kpis": {
-    "total_andamento": 7929,
-    "entradas_hoje": 0,
+    "total_andamento": 7930,
+    "entradas_hoje": 1,
     "saidas_hoje": 0,
     "entradas_ontem": 15,
     "saidas_ontem": 13,
-    "entradas_mes": 15,
+    "entradas_mes": 16,
     "saidas_mes": 13,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1972369850.77,
-    "saldo_mes": 2
+    "valor_causa_total": 1972433271.2,
+    "saldo_mes": 3
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-02",
-      "entradas": 0,
+      "entradas": 1,
       "saidas": 0
     }
   ],
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 259,
-      "entradas_mes": 1,
+      "andamento": 260,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 132291110.31
+      "valor_causa": 132354530.74
     },
     {
       "nome": "Grupo C2",
@@ -455,12 +455,12 @@
     },
     {
       "nome": "MG",
-      "andamento": 551,
-      "entradas_mes": 2,
+      "andamento": 552,
+      "entradas_mes": 3,
       "saidas_mes": 2,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 145551873.94
+      "valor_causa": 145615294.37
     },
     {
       "nome": "PR",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3168,
-      "entradas_mes": 15,
+      "andamento": 3169,
+      "entradas_mes": 16,
       "saidas_mes": 4,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
-      "valor_causa": 997616292.92
+      "valor_causa": 997679713.35
     },
     {
       "nome": "Sentença",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 228,
-      "entradas_mes": 1,
+      "andamento": 229,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 120488372.21
+      "valor_causa": 120551792.64
     },
     {
       "fase": "Instrução",
@@ -1372,12 +1372,12 @@
   "por_profissional": [
     {
       "nome": "Lucas Willott Pereira (LWP)",
-      "andamento": 417,
-      "entradas_mes": 0,
+      "andamento": 418,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 12,
-      "valor_causa": 48854640.98
+      "valor_causa": 48918061.41
     },
     {
       "nome": "Rafael Yepez do Lago(RYL)",
@@ -1882,12 +1882,12 @@
     },
     {
       "nome": "EUROCHEM SALITRE",
-      "andamento": 171,
-      "entradas_mes": 0,
+      "andamento": 172,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
-      "valor_causa": 46105159.43,
+      "valor_causa": 46168579.86,
       "alerta_entrada": false
     },
     {
@@ -3878,6 +3878,17 @@
       "alerta_entrada": false
     },
     {
+      "grupo": "Sem grupo",
+      "cliente": "EUROCHEM SALITRE",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 63420.43,
+      "alerta_entrada": false
+    },
+    {
       "grupo": "Sócios",
       "cliente": "PEIXOTO E CURY",
       "andamento": 2,
@@ -4662,6 +4673,16 @@
       "valor_causa": 35227.02
     },
     {
+      "grupo": "Sem grupo",
+      "profissional": "Lucas Willott Pereira (LWP)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 63420.43
+    },
+    {
       "grupo": "Sócios",
       "profissional": "Poliana Banqueri da Silva Guimarães(PBS)",
       "andamento": 3,
@@ -5296,12 +5317,12 @@
     {
       "estado": "MG",
       "cliente": "EUROCHEM SALITRE",
-      "andamento": 118,
-      "entradas_mes": 0,
+      "andamento": 119,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 7,
-      "valor_causa": 32744506.92
+      "valor_causa": 32807927.35
     },
     {
       "estado": "MG",
@@ -8136,6 +8157,11 @@
       "numero_processo": "0014581-31.2026.5.15.0013",
       "cliente": "EMBRAER",
       "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
+    },
+    {
+      "numero_processo": "0011984-06.2026.5.03.0084",
+      "cliente": "EUROCHEM SALITRE",
+      "profissional": "Lucas Willott Pereira (LWP)"
     },
     {
       "numero_processo": "1001155-65.2026.5.02.0604",
