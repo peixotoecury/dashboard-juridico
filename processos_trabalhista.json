@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T14:00:20",
+  "atualizado_em": "2026-12-03T14:15:19",
   "kpis": {
     "total_andamento": 7963,
     "entradas_hoje": 19,
@@ -318,21 +318,21 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2186,
-      "entradas_mes": 23,
+      "andamento": 2187,
+      "entradas_mes": 24,
       "saidas_mes": 9,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 492845935.26
+      "valor_causa": 492977394.04
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1756,
-      "entradas_mes": 3,
+      "andamento": 1758,
+      "entradas_mes": 5,
       "saidas_mes": 13,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 305477223.94
+      "valor_causa": 305580940.58
     },
     {
       "nome": "Grupo B1",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 272,
-      "entradas_mes": 14,
+      "andamento": 269,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 137859722.39
+      "valor_causa": 137624546.97
     },
     {
       "nome": "Grupo C2",
@@ -961,22 +961,22 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 919,
-      "entradas_mes": 23,
+      "andamento": 920,
+      "entradas_mes": 24,
       "saidas_mes": 4,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 200402748.67
+      "valor_causa": 200534207.45
     },
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 720,
-      "entradas_mes": 3,
+      "andamento": 722,
+      "entradas_mes": 5,
       "saidas_mes": 2,
       "entradas_mes_anterior": 22,
       "saidas_mes_anterior": 27,
-      "valor_causa": 156784286.46
+      "valor_causa": 156888003.1
     },
     {
       "fase": "Instrução",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 241,
-      "entradas_mes": 14,
+      "andamento": 238,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 126056984.29
+      "valor_causa": 125821808.87
     },
     {
       "fase": "Instrução",
@@ -2987,13 +2987,13 @@
     {
       "grupo": "Grupo E1",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 618,
-      "entradas_mes": 2,
+      "andamento": 619,
+      "entradas_mes": 3,
       "saidas_mes": 8,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 32,
-      "valor_causa": 140349244.45,
-      "alerta_entrada": false
+      "valor_causa": 140374318.54,
+      "alerta_entrada": true
     },
     {
       "grupo": "Grupo E1",
@@ -3118,6 +3118,17 @@
     },
     {
       "grupo": "Grupo E1",
+      "cliente": "MAHLE METAL- ITAJUBÁ",
+      "andamento": 4,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 298567.7,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SSC",
       "andamento": 3,
       "entradas_mes": 0,
@@ -3136,17 +3147,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 418674.05,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo E1",
-      "cliente": "MAHLE METAL- ITAJUBÁ",
-      "andamento": 3,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 219925.15,
       "alerta_entrada": false
     },
     {
@@ -3240,12 +3240,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 763,
-      "entradas_mes": 6,
+      "andamento": 764,
+      "entradas_mes": 7,
       "saidas_mes": 1,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 219733706.74,
+      "valor_causa": 219865165.52,
       "alerta_entrada": true
     },
     {
@@ -3823,12 +3823,12 @@
     {
       "grupo": "Sem grupo",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 6,
-      "entradas_mes": 5,
+      "andamento": 5,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1838740.64,
+      "valor_causa": 1813666.55,
       "alerta_entrada": true
     },
     {
@@ -3899,17 +3899,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "MAHLE METAL- ITAJUBÁ",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 78642.55,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "L. SANT ANGELO",
       "andamento": 1,
       "entradas_mes": 1,
@@ -3917,17 +3906,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 25837.61,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 131458.78,
       "alerta_entrada": false
     },
     {
@@ -4427,12 +4405,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Giulia Vendramini Milani(GVM)",
-      "andamento": 401,
-      "entradas_mes": 1,
+      "andamento": 402,
+      "entradas_mes": 2,
       "saidas_mes": 3,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 34,
-      "valor_causa": 64759811.58
+      "valor_causa": 64784885.67
     },
     {
       "grupo": "Grupo E1",
@@ -4467,12 +4445,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 226,
-      "entradas_mes": 0,
+      "andamento": 227,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
-      "valor_causa": 28630556.13
+      "valor_causa": 28709198.68
     },
     {
       "grupo": "Grupo E1",
@@ -4637,12 +4615,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 101,
-      "entradas_mes": 4,
+      "andamento": 102,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 13267665.05
+      "valor_causa": 13399123.83
     },
     {
       "grupo": "Grupo E2",
@@ -4707,22 +4685,22 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Giulia Vendramini Milani(GVM)",
-      "andamento": 4,
-      "entradas_mes": 3,
+      "andamento": 3,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 211603.14
+      "valor_causa": 186529.05
     },
     {
       "grupo": "Sem grupo",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 4,
-      "entradas_mes": 4,
+      "andamento": 3,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2030004.06
+      "valor_causa": 1951361.51
     },
     {
       "grupo": "Sem grupo",
@@ -4733,16 +4711,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 231080.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 839581.85
     },
     {
       "grupo": "Sem grupo",
@@ -4763,6 +4731,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 29420.51
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 708123.07
     },
     {
       "grupo": "Sem grupo",
@@ -8321,11 +8299,6 @@
   ],
   "sem_grupo_processos": [
     {
-      "numero_processo": "0011133-42.2026.5.03.0156",
-      "cliente": "BP BIOENERGIA",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
-    },
-    {
       "numero_processo": "0001683-94.2026.5.09.0128",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
@@ -9626,11 +9599,6 @@
       "profissional": "Tamires Lins Costa(TLI)"
     },
     {
-      "numero_processo": "0011382-84.2026.5.03.0061",
-      "cliente": "MAHLE METAL- ITAJUBÁ",
-      "profissional": "Tamires Lins Costa(TLI)"
-    },
-    {
       "numero_processo": "1001047-77.2015.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
@@ -9664,11 +9632,6 @@
       "numero_processo": "0011186-60.2026.5.03.0176",
       "cliente": "SYNGENTA PROTEÇÃO DE",
       "profissional": "Joice Ramos Miranda(JRM)"
-    },
-    {
-      "numero_processo": "0011819-14.2026.5.15.0087",
-      "cliente": "SYNGENTA PROTEÇÃO DE",
-      "profissional": "Giulia Vendramini Milani(GVM)"
     },
     {
       "numero_processo": "0017466-94.2026.5.16.0011",
