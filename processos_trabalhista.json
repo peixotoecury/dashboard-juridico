@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T13:30:20",
+  "atualizado_em": "2026-12-03T13:45:19",
   "kpis": {
     "total_andamento": 7963,
     "entradas_hoje": 19,
@@ -363,21 +363,21 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 347,
-      "entradas_mes": 2,
+      "andamento": 348,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
-      "valor_causa": 193497809.49
+      "valor_causa": 193497809.5
     },
     {
       "nome": "Sem grupo",
-      "andamento": 275,
-      "entradas_mes": 17,
+      "andamento": 274,
+      "entradas_mes": 16,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 138287738.68
+      "valor_causa": 138287738.67
     },
     {
       "nome": "Grupo C2",
@@ -991,22 +991,22 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 244,
-      "entradas_mes": 17,
+      "andamento": 243,
+      "entradas_mes": 16,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 126485000.58
+      "valor_causa": 126485000.57
     },
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 211,
-      "entradas_mes": 2,
+      "andamento": 212,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
-      "valor_causa": 114714397.56
+      "valor_causa": 114714397.57
     },
     {
       "fase": "Instrução",
@@ -1372,7 +1372,7 @@
   "por_profissional": [
     {
       "nome": "Lucas Willott Pereira (LWP)",
-      "andamento": 423,
+      "andamento": 424,
       "entradas_mes": 6,
       "saidas_mes": 1,
       "entradas_mes_anterior": 18,
@@ -1408,12 +1408,12 @@
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
-      "andamento": 355,
+      "andamento": 357,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 5,
-      "valor_causa": 42135722.74
+      "valor_causa": 42315722.74
     },
     {
       "nome": "Joice Ramos Miranda(JRM)",
@@ -1426,12 +1426,12 @@
     },
     {
       "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 303,
+      "andamento": 301,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 6,
-      "valor_causa": 159858467.42
+      "valor_causa": 159678467.42
     },
     {
       "nome": "Beatriz Santiago de Souza(BSO)",
@@ -1588,12 +1588,12 @@
     },
     {
       "nome": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 189,
+      "andamento": 190,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 127139019.69
+      "valor_causa": 129097808.69
     },
     {
       "nome": "Natália Biondi Gaggini Robles(NBG)",
@@ -1624,7 +1624,7 @@
     },
     {
       "nome": "Karine Rodrigues da Cruz(KRC)",
-      "andamento": 117,
+      "andamento": 116,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 4,
@@ -1756,15 +1756,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
-    },
-    {
-      "nome": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1958789.0
     }
   ],
   "por_cliente": [
@@ -2567,13 +2558,13 @@
     {
       "grupo": "Grupo C1",
       "cliente": "COMPANHIA AIX",
-      "andamento": 135,
-      "entradas_mes": 2,
+      "andamento": 136,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 0,
-      "valor_causa": 25344504.39,
-      "alerta_entrada": false
+      "valor_causa": 25344504.4,
+      "alerta_entrada": true
     },
     {
       "grupo": "Grupo C1",
@@ -3842,17 +3833,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "COMPANHIA AIX",
-      "andamento": 3,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 231080.01,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 3,
       "entradas_mes": 1,
@@ -3860,6 +3840,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1991910.15,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "COMPANHIA AIX",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.0,
       "alerta_entrada": false
     },
     {
@@ -4217,7 +4208,7 @@
     {
       "grupo": "Grupo B2",
       "profissional": "Karine Rodrigues da Cruz(KRC)",
-      "andamento": 113,
+      "andamento": 112,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 1,
@@ -4233,6 +4224,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 2,
       "valor_causa": 16413455.58
+    },
+    {
+      "grupo": "Grupo B2",
+      "profissional": "Lucas Willott Pereira (LWP)",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0
     },
     {
       "grupo": "Grupo B3",
@@ -4317,22 +4318,22 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 143,
+      "andamento": 144,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 115869730.19
+      "valor_causa": 117828519.19
     },
     {
       "grupo": "Grupo C1",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 130,
-      "entradas_mes": 2,
+      "andamento": 131,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 0,
-      "valor_causa": 24683109.09
+      "valor_causa": 24683109.1
     },
     {
       "grupo": "Grupo C1",
@@ -4363,16 +4364,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
       "valor_causa": 1274094.52
-    },
-    {
-      "grupo": "Grupo C1",
-      "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1958789.0
     },
     {
       "grupo": "Grupo C2",
@@ -4607,22 +4598,22 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Bianca Bolanhi Camacho(BBO)",
-      "andamento": 355,
+      "andamento": 357,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 5,
-      "valor_causa": 42135722.74
+      "valor_causa": 42315722.74
     },
     {
       "grupo": "Grupo E2",
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 299,
+      "andamento": 297,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 6,
-      "valor_causa": 159820921.7
+      "valor_causa": 159640921.7
     },
     {
       "grupo": "Grupo E2",
@@ -4747,12 +4738,12 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 3,
-      "entradas_mes": 2,
+      "andamento": 2,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 231080.01
+      "valor_causa": 231080.0
     },
     {
       "grupo": "Sem grupo",
@@ -8362,11 +8353,6 @@
     },
     {
       "numero_processo": "0001818-53.2026.5.07.0002",
-      "cliente": "COMPANHIA AIX",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
-      "numero_processo": "1002302-96.2026.5.02.0711",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
