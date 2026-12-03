@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-03T09:45:28",
+  "atualizado_em": "2026-12-03T10:00:21",
   "kpis": {
-    "total_andamento": 7946,
-    "entradas_hoje": 0,
+    "total_andamento": 7947,
+    "entradas_hoje": 1,
     "saidas_hoje": 0,
     "entradas_ontem": 13,
     "saidas_ontem": 9,
-    "entradas_mes": 39,
+    "entradas_mes": 40,
     "saidas_mes": 22,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1978589676.73,
-    "saldo_mes": 17
+    "valor_causa_total": 1979157329.27,
+    "saldo_mes": 18
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-03",
-      "entradas": 0,
+      "entradas": 1,
       "saidas": 0
     }
   ],
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 260,
-      "entradas_mes": 2,
+      "andamento": 261,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 133165086.36
+      "valor_causa": 133732738.9
     },
     {
       "nome": "Grupo C2",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6027,
-      "entradas_mes": 13,
+      "andamento": 6028,
+      "entradas_mes": 14,
       "saidas_mes": 16,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1558344178.47
+      "valor_causa": 1558911831.01
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3186,
-      "entradas_mes": 39,
+      "andamento": 3187,
+      "entradas_mes": 40,
       "saidas_mes": 5,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1003543738.3
+      "valor_causa": 1004111390.84
     },
     {
       "nome": "Sentença",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 229,
-      "entradas_mes": 2,
+      "andamento": 230,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 121362348.26
+      "valor_causa": 121930000.8
     },
     {
       "fase": "Instrução",
@@ -1471,12 +1471,12 @@
     },
     {
       "nome": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 275,
-      "entradas_mes": 2,
+      "andamento": 276,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 15,
-      "valor_causa": 78851212.23
+      "valor_causa": 79418864.77
     },
     {
       "nome": "Bruna Cembranelli Fazenda (BCF)",
@@ -1770,12 +1770,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1399,
-      "entradas_mes": 4,
+      "andamento": 1400,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345311644.5,
+      "valor_causa": 345879297.04,
       "alerta_entrada": false
     },
     {
@@ -3896,6 +3896,17 @@
       "alerta_entrada": false
     },
     {
+      "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 567652.54,
+      "alerta_entrada": false
+    },
+    {
       "grupo": "Sócios",
       "cliente": "PEIXOTO E CURY",
       "andamento": 2,
@@ -4697,6 +4708,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Rafael Rocha Ferreira(RFE)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 567652.54
     },
     {
       "grupo": "Sócios",
@@ -6733,12 +6754,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1373,
-      "entradas_mes": 3,
+      "andamento": 1374,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 57,
-      "valor_causa": 333681524.71
+      "valor_causa": 334249177.25
     },
     {
       "estado": "SP",
@@ -8224,6 +8245,11 @@
     }
   ],
   "sem_grupo_processos": [
+    {
+      "numero_processo": "1002401-30.2026.5.02.0432",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Rafael Rocha Ferreira(RFE)"
+    },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
       "cliente": "COMPANHIA AIX",
