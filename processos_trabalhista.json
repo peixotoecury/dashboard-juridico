@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T13:00:19",
+  "atualizado_em": "2026-12-03T13:15:19",
   "kpis": {
     "total_andamento": 7963,
     "entradas_hoje": 19,
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2185,
-      "entradas_mes": 22,
+      "andamento": 2186,
+      "entradas_mes": 23,
       "saidas_mes": 9,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 492639935.26
+      "valor_causa": 492845935.26
     },
     {
       "nome": "Grupo E1",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 276,
-      "entradas_mes": 18,
+      "andamento": 275,
+      "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 138493738.68
+      "valor_causa": 138287738.68
     },
     {
       "nome": "Grupo C2",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 918,
-      "entradas_mes": 22,
+      "andamento": 919,
+      "entradas_mes": 23,
       "saidas_mes": 4,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 200196748.67
+      "valor_causa": 200402748.67
     },
     {
       "fase": "Instrução",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 245,
-      "entradas_mes": 18,
+      "andamento": 244,
+      "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 126691000.58
+      "valor_causa": 126485000.58
     },
     {
       "fase": "Instrução",
@@ -1588,7 +1588,7 @@
     },
     {
       "nome": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 185,
+      "andamento": 186,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
@@ -1651,12 +1651,12 @@
     },
     {
       "nome": "Vinicius da Silva Cerqueira(VSI)",
-      "andamento": 78,
+      "andamento": 79,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 1,
-      "valor_causa": 39770566.14
+      "valor_causa": 43113520.14
     },
     {
       "nome": "Thais Catharine Cardozo Esteves(TCE)",
@@ -1686,15 +1686,6 @@
       "valor_causa": 3406628.43
     },
     {
-      "nome": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 7,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 7951466.69
-    },
-    {
       "nome": "Juliana Pereira Nascimento(JPA)",
       "andamento": 6,
       "entradas_mes": 0,
@@ -1702,6 +1693,15 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 2467604.23
+    },
+    {
+      "nome": "Bruna do Nascimento Andrade(BNA)",
+      "andamento": 5,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4608512.69
     },
     {
       "nome": "Poliana Banqueri da Silva Guimarães(PBS)",
@@ -3249,12 +3249,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 762,
-      "entradas_mes": 5,
+      "andamento": 763,
+      "entradas_mes": 6,
       "saidas_mes": 1,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 219527706.74,
+      "valor_causa": 219733706.74,
       "alerta_entrada": true
     },
     {
@@ -3875,17 +3875,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 337458.78,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "PILKINGTON (NSG)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -3948,6 +3937,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 25837.61,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 131458.78,
       "alerta_entrada": false
     },
     {
@@ -4317,7 +4317,7 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 139,
+      "andamento": 140,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
@@ -4337,12 +4337,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Vinicius da Silva Cerqueira(VSI)",
-      "andamento": 43,
+      "andamento": 44,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 34467684.8
+      "valor_causa": 37810638.8
     },
     {
       "grupo": "Grupo C1",
@@ -4367,12 +4367,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 7,
+      "andamento": 5,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 7951466.69
+      "valor_causa": 4608512.69
     },
     {
       "grupo": "Grupo C2",
@@ -4627,12 +4627,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 248,
-      "entradas_mes": 3,
+      "andamento": 249,
+      "entradas_mes": 4,
       "saidas_mes": 3,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
-      "valor_causa": 45369669.66
+      "valor_causa": 45575669.66
     },
     {
       "grupo": "Grupo E2",
@@ -4776,16 +4776,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 231837.61
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Bruno Tanganelli Farah(BTF)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4803,6 +4793,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 313016.28
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 25837.61
     },
     {
       "grupo": "Sócios",
@@ -8354,11 +8354,6 @@
       "numero_processo": "0011133-42.2026.5.03.0156",
       "cliente": "BP BIOENERGIA",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
-    },
-    {
-      "numero_processo": "0011714-23.2026.5.15.0027",
-      "cliente": "BP BIOENERGIA",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)"
     },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
