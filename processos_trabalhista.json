@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T16:15:18",
+  "atualizado_em": "2026-12-03T16:30:21",
   "kpis": {
     "total_andamento": 7961,
     "entradas_hoje": 19,
@@ -354,12 +354,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 628,
+      "andamento": 629,
       "entradas_mes": 2,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 59,
+      "entradas_mes_anterior": 60,
       "saidas_mes_anterior": 11,
-      "valor_causa": 123666375.05
+      "valor_causa": 123758593.54
     },
     {
       "nome": "Grupo C1",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 260,
+      "andamento": 259,
       "entradas_mes": 2,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 255,
+      "entradas_mes_anterior": 254,
       "saidas_mes_anterior": 0,
-      "valor_causa": 133165086.36
+      "valor_causa": 133072867.87
     },
     {
       "nome": "Grupo C2",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3201,
+      "andamento": 3202,
       "entradas_mes": 58,
       "saidas_mes": 6,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1006866963.92
+      "valor_causa": 1008097235.61
     },
     {
       "nome": "Sentença",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2935,
+      "andamento": 2934,
       "entradas_mes": 0,
       "saidas_mes": 7,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 686591541.64
+      "valor_causa": 685361269.95
     },
     {
       "nome": "Execução",
@@ -981,22 +981,22 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 387,
+      "andamento": 388,
       "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 17,
-      "valor_causa": 143000307.99
+      "valor_causa": 144230579.68
     },
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 229,
+      "andamento": 228,
       "entradas_mes": 2,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 226,
+      "entradas_mes_anterior": 225,
       "saidas_mes_anterior": 0,
-      "valor_causa": 121362348.26
+      "valor_causa": 121270129.77
     },
     {
       "fase": "Instrução",
@@ -1011,12 +1011,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 204,
+      "andamento": 205,
       "entradas_mes": 2,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 55,
+      "entradas_mes_anterior": 56,
       "saidas_mes_anterior": 1,
-      "valor_causa": 35915208.6
+      "valor_causa": 36007427.09
     },
     {
       "fase": "Instrução",
@@ -1191,12 +1191,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 832,
+      "andamento": 831,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 24,
-      "valor_causa": 174761184.53
+      "valor_causa": 173530912.84
     },
     {
       "fase": "Recurso",
@@ -2534,6 +2534,17 @@
       "alerta_entrada": false
     },
     {
+      "grupo": "Grupo B3",
+      "cliente": "LP BENS",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 92218.49,
+      "alerta_entrada": false
+    },
+    {
       "grupo": "Grupo C",
       "cliente": "TELEFONICA BRASIL",
       "andamento": 1,
@@ -3812,12 +3823,12 @@
     {
       "grupo": "Sem grupo",
       "cliente": "LP BENS",
-      "andamento": 252,
+      "andamento": 251,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 252,
+      "entradas_mes_anterior": 251,
       "saidas_mes_anterior": 0,
-      "valor_causa": 131173419.91,
+      "valor_causa": 131081201.42,
       "alerta_entrada": false
     },
     {
@@ -4231,6 +4242,16 @@
     },
     {
       "grupo": "Grupo B3",
+      "profissional": "Beatriz Rodrigues Luna(BLU)",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 92218.49
+    },
+    {
+      "grupo": "Grupo B3",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4632,12 +4653,12 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Beatriz Rodrigues Luna(BLU)",
-      "andamento": 252,
+      "andamento": 251,
       "entradas_mes": 0,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 252,
+      "entradas_mes_anterior": 251,
       "saidas_mes_anterior": 0,
-      "valor_causa": 131173419.91
+      "valor_causa": 131081201.42
     },
     {
       "grupo": "Sem grupo",
@@ -8249,11 +8270,6 @@
       "numero_processo": "0001361-63.2026.5.23.0038",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
-    },
-    {
-      "numero_processo": "1001155-65.2026.5.02.0604",
-      "cliente": "LP BENS",
-      "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
     {
       "numero_processo": "1000890-60.2026.5.02.0702",
