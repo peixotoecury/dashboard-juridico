@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-03T17:15:18",
+  "atualizado_em": "2026-12-03T17:30:20",
   "kpis": {
-    "total_andamento": 7961,
-    "entradas_hoje": 20,
+    "total_andamento": 7964,
+    "entradas_hoje": 23,
     "saidas_hoje": 5,
     "entradas_ontem": 13,
     "saidas_ontem": 8,
-    "entradas_mes": 59,
+    "entradas_mes": 62,
     "saidas_mes": 26,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1983192714.74,
-    "saldo_mes": 33
+    "valor_causa_total": 1983712118.4,
+    "saldo_mes": 36
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-03",
-      "entradas": 20,
+      "entradas": 23,
       "saidas": 5
     }
   ],
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 260,
-      "entradas_mes": 3,
+      "andamento": 263,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 254,
       "saidas_mes_anterior": 0,
-      "valor_causa": 133349011.78
+      "valor_causa": 133868415.44
     },
     {
       "nome": "Grupo C2",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6036,
-      "entradas_mes": 27,
+      "andamento": 6039,
+      "entradas_mes": 30,
       "saidas_mes": 20,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1561003380.44
+      "valor_causa": 1561522784.1
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3202,
-      "entradas_mes": 59,
+      "andamento": 3205,
+      "entradas_mes": 62,
       "saidas_mes": 6,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1008373379.52
+      "valor_causa": 1008892783.18
     },
     {
       "nome": "Sentença",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 229,
-      "entradas_mes": 3,
+      "andamento": 232,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 225,
       "saidas_mes_anterior": 0,
-      "valor_causa": 121546273.68
+      "valor_causa": 122065677.34
     },
     {
       "fase": "Instrução",
@@ -1516,12 +1516,12 @@
     },
     {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 249,
-      "entradas_mes": 5,
+      "andamento": 250,
+      "entradas_mes": 6,
       "saidas_mes": 3,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
-      "valor_causa": 45601507.27
+      "valor_causa": 45927757.27
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
@@ -1570,12 +1570,12 @@
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
-      "andamento": 195,
-      "entradas_mes": 0,
+      "andamento": 196,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 3,
-      "valor_causa": 30498790.07
+      "valor_causa": 30631943.73
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
@@ -1641,6 +1641,15 @@
       "valor_causa": 14107246.9
     },
     {
+      "nome": "Vinicius da Silva Cerqueira(VSI)",
+      "andamento": 81,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 44173520.14
+    },
+    {
       "nome": "André Alessandro de Paula(AAP)",
       "andamento": 81,
       "entradas_mes": 1,
@@ -1648,15 +1657,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 18966264.96
-    },
-    {
-      "nome": "Vinicius da Silva Cerqueira(VSI)",
-      "andamento": 80,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 44113520.14
     },
     {
       "nome": "Thais Catharine Cardozo Esteves(TCE)",
@@ -1761,32 +1761,32 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1399,
-      "entradas_mes": 6,
+      "andamento": 1400,
+      "entradas_mes": 7,
       "saidas_mes": 2,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345938291.11,
+      "valor_causa": 346071444.77,
       "alerta_entrada": true
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 765,
-      "entradas_mes": 8,
+      "andamento": 766,
+      "entradas_mes": 9,
       "saidas_mes": 1,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220141309.43,
+      "valor_causa": 220467559.43,
       "alerta_entrada": true
     },
     {
       "nome": "EMBRAER",
-      "andamento": 749,
-      "entradas_mes": 7,
+      "andamento": 750,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152618863.44,
+      "valor_causa": 152678863.44,
       "alerta_entrada": true
     },
     {
@@ -3855,6 +3855,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 602393.91,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE METAL - MOGI",
       "andamento": 1,
       "entradas_mes": 0,
@@ -3862,6 +3873,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 596026.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 60000.0,
       "alerta_entrada": false
     },
     {
@@ -3899,13 +3921,13 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
+      "cliente": "BRIDGESTONE",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 276143.91,
+      "valor_causa": 133153.66,
       "alerta_entrada": false
     },
     {
@@ -4693,6 +4715,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Vinicius da Silva Cerqueira(VSI)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 60000.0
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Bruno Tanganelli Farah(BTF)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4720,6 +4752,26 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 326250.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Thais Amaral Rocca(TAR)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 133153.66
     },
     {
       "grupo": "Sem grupo",
@@ -6766,22 +6818,22 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1373,
-      "entradas_mes": 5,
+      "andamento": 1374,
+      "entradas_mes": 6,
       "saidas_mes": 2,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 57,
-      "valor_causa": 334308171.32
+      "valor_causa": 334441324.98
     },
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 730,
-      "entradas_mes": 6,
+      "andamento": 731,
+      "entradas_mes": 7,
       "saidas_mes": 1,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 150738242.16
+      "valor_causa": 150798242.16
     },
     {
       "estado": "SP",
@@ -6796,12 +6848,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 427,
-      "entradas_mes": 4,
+      "andamento": 428,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 106048925.12
+      "valor_causa": 106375175.12
     },
     {
       "estado": "SP",
@@ -8197,32 +8249,32 @@
   "clientes_com_alerta": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1399,
-      "entradas_mes": 6,
+      "andamento": 1400,
+      "entradas_mes": 7,
       "saidas_mes": 2,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345938291.11,
+      "valor_causa": 346071444.77,
       "alerta_entrada": true
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 765,
-      "entradas_mes": 8,
+      "andamento": 766,
+      "entradas_mes": 9,
       "saidas_mes": 1,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220141309.43,
+      "valor_causa": 220467559.43,
       "alerta_entrada": true
     },
     {
       "nome": "EMBRAER",
-      "andamento": 749,
-      "entradas_mes": 7,
+      "andamento": 750,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152618863.44,
+      "valor_causa": 152678863.44,
       "alerta_entrada": true
     },
     {
@@ -8278,9 +8330,19 @@
   ],
   "sem_grupo_processos": [
     {
+      "numero_processo": "0011578-26.2026.5.15.0027",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
       "numero_processo": "0011598-17.2026.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Yepez do Lago(RYL)"
+    },
+    {
+      "numero_processo": "1002443-82.2026.5.02.0431",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Thais Amaral Rocca(TAR)"
     },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
@@ -8291,6 +8353,11 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
+    },
+    {
+      "numero_processo": "0012357-73.2016.5.15.0045",
+      "cliente": "EMBRAER",
+      "profissional": "Vinicius da Silva Cerqueira(VSI)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
@@ -8348,11 +8415,6 @@
       "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
     {
-      "numero_processo": "1000930-24.2026.5.02.0029",
-      "cliente": "LP BENS",
-      "profissional": "Beatriz Rodrigues Luna(BLU)"
-    },
-    {
       "numero_processo": "1000857-76.2026.5.02.0021",
       "cliente": "LP BENS",
       "profissional": "Beatriz Rodrigues Luna(BLU)"
@@ -8369,6 +8431,11 @@
     },
     {
       "numero_processo": "0010244-23.2026.5.15.0102",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1000930-24.2026.5.02.0029",
       "cliente": "LP BENS",
       "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
@@ -8803,17 +8870,17 @@
       "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
     {
-      "numero_processo": "1001099-73.2026.5.02.0461",
-      "cliente": "LP BENS",
-      "profissional": "Beatriz Rodrigues Luna(BLU)"
-    },
-    {
       "numero_processo": "1001249-89.2026.5.02.0708",
       "cliente": "LP BENS",
       "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
     {
       "numero_processo": "1002814-49.2025.5.02.0603",
+      "cliente": "LP BENS",
+      "profissional": "Beatriz Rodrigues Luna(BLU)"
+    },
+    {
+      "numero_processo": "1001099-73.2026.5.02.0461",
       "cliente": "LP BENS",
       "profissional": "Beatriz Rodrigues Luna(BLU)"
     },
