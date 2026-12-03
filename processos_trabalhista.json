@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-03T18:00:21",
+  "atualizado_em": "2026-12-03T18:15:19",
   "kpis": {
-    "total_andamento": 7970,
-    "entradas_hoje": 29,
+    "total_andamento": 7971,
+    "entradas_hoje": 30,
     "saidas_hoje": 5,
     "entradas_ontem": 13,
     "saidas_ontem": 8,
-    "entradas_mes": 68,
+    "entradas_mes": 69,
     "saidas_mes": 26,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1986557733.95,
-    "saldo_mes": 42
+    "valor_causa_total": 1988573137.46,
+    "saldo_mes": 43
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-03",
-      "entradas": 29,
+      "entradas": 30,
       "saidas": 5
     }
   ],
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 268,
-      "entradas_mes": 11,
+      "andamento": 269,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 254,
       "saidas_mes_anterior": 0,
-      "valor_causa": 136580877.33
+      "valor_causa": 138596280.84
     },
     {
       "nome": "Grupo C2",
@@ -518,12 +518,12 @@
     },
     {
       "nome": "MT",
-      "andamento": 71,
-      "entradas_mes": 4,
+      "andamento": 72,
+      "entradas_mes": 5,
       "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
-      "valor_causa": 11285063.07
+      "valor_causa": 13300466.58
     },
     {
       "nome": "—",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3211,
-      "entradas_mes": 68,
+      "andamento": 3212,
+      "entradas_mes": 69,
       "saidas_mes": 6,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1011738398.73
+      "valor_causa": 1013753802.24
     },
     {
       "nome": "Sentença",
@@ -709,7 +709,7 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2934,
+      "andamento": 2935,
       "entradas_mes": 0,
       "saidas_mes": 7,
       "entradas_mes_anterior": 36,
@@ -718,7 +718,7 @@
     },
     {
       "nome": "Execução",
-      "andamento": 943,
+      "andamento": 942,
       "entradas_mes": 0,
       "saidas_mes": 6,
       "entradas_mes_anterior": 10,
@@ -871,7 +871,7 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 191,
+      "andamento": 190,
       "entradas_mes": 0,
       "saidas_mes": 4,
       "entradas_mes_anterior": 3,
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 237,
-      "entradas_mes": 11,
+      "andamento": 238,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 225,
       "saidas_mes_anterior": 0,
-      "valor_causa": 124778139.23
+      "valor_causa": 126793542.74
     },
     {
       "fase": "Instrução",
@@ -1201,7 +1201,7 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 715,
+      "andamento": 716,
       "entradas_mes": 0,
       "saidas_mes": 4,
       "entradas_mes_anterior": 2,
@@ -1444,12 +1444,12 @@
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 286,
-      "entradas_mes": 7,
+      "andamento": 287,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 1,
-      "valor_causa": 109317812.42
+      "valor_causa": 111333215.93
     },
     {
       "nome": "Guilherme Silva Morimoto(GSM)",
@@ -1941,12 +1941,12 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 95,
-      "entradas_mes": 11,
+      "andamento": 96,
+      "entradas_mes": 12,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 16301019.07,
+      "valor_causa": 18316422.58,
       "alerta_entrada": true
     },
     {
@@ -3855,6 +3855,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2723526.58,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 2,
       "entradas_mes": 2,
@@ -3928,17 +3939,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 708123.07,
       "alerta_entrada": false
     },
     {
@@ -4804,6 +4804,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 276143.91
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Rafael Camargo Felisbino(RCF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2015403.51
     },
     {
       "grupo": "Sócios",
@@ -5820,12 +5830,12 @@
     {
       "estado": "MT",
       "cliente": "INPASA SINOP",
-      "andamento": 44,
-      "entradas_mes": 1,
+      "andamento": 45,
+      "entradas_mes": 2,
       "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
-      "valor_causa": 7543641.03
+      "valor_causa": 9559044.54
     },
     {
       "estado": "MT",
@@ -8351,12 +8361,12 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 95,
-      "entradas_mes": 11,
+      "andamento": 96,
+      "entradas_mes": 12,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 16301019.07,
+      "valor_causa": 18316422.58,
       "alerta_entrada": true
     }
   ],
@@ -8405,6 +8415,11 @@
       "numero_processo": "0001361-63.2026.5.23.0038",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
+      "numero_processo": "0001377-17.2026.5.23.0038",
+      "cliente": "INPASA SINOP",
+      "profissional": "Rafael Camargo Felisbino(RCF)"
     },
     {
       "numero_processo": "1002110-63.2026.5.02.0033",
@@ -9687,12 +9702,12 @@
       "profissional": "Bruno Tanganelli Farah(BTF)"
     },
     {
-      "numero_processo": "0001990-59.2026.5.08.0101",
+      "numero_processo": "1003044-42.2026.5.02.0608",
       "cliente": "SISTENGE",
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
     },
     {
-      "numero_processo": "1003044-42.2026.5.02.0608",
+      "numero_processo": "0001990-59.2026.5.08.0101",
       "cliente": "SISTENGE",
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
     },
