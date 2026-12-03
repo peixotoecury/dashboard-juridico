@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-02T20:00:21",
+  "atualizado_em": "2026-12-03T08:00:30",
   "kpis": {
     "total_andamento": 7946,
-    "entradas_hoje": 13,
-    "saidas_hoje": 9,
-    "entradas_ontem": 26,
-    "saidas_ontem": 13,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 13,
+    "saidas_ontem": 9,
     "entradas_mes": 39,
     "saidas_mes": 22,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 17
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-04",
-      "entradas": 0,
-      "saidas": 0
-    },
     {
       "data": "2026-10-05",
       "entradas": 13,
@@ -313,6 +308,11 @@
       "data": "2026-12-02",
       "entradas": 13,
       "saidas": 9
+    },
+    {
+      "data": "2026-12-03",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -1776,7 +1776,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
       "valor_causa": 345311644.5,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "BP BIOENERGIA",
@@ -2397,7 +2397,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
       "valor_causa": 345311644.5,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo B2",
@@ -8162,16 +8162,6 @@
     }
   ],
   "clientes_com_alerta": [
-    {
-      "nome": "BRIDGESTONE",
-      "andamento": 1399,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 39,
-      "saidas_mes_anterior": 58,
-      "valor_causa": 345311644.5,
-      "alerta_entrada": true
-    },
     {
       "nome": "BP BIOENERGIA",
       "andamento": 762,
