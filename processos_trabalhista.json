@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-03T14:45:20",
+  "atualizado_em": "2026-12-03T15:00:20",
   "kpis": {
-    "total_andamento": 7963,
+    "total_andamento": 7962,
     "entradas_hoje": 19,
-    "saidas_hoje": 2,
+    "saidas_hoje": 3,
     "entradas_ontem": 13,
     "saidas_ontem": 9,
     "entradas_mes": 58,
-    "saidas_mes": 24,
+    "saidas_mes": 25,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1982954282.84,
-    "saldo_mes": 34
+    "valor_causa_total": 1982916570.83,
+    "saldo_mes": 33
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-03",
       "entradas": 19,
-      "saidas": 2
+      "saidas": 3
     }
   ],
   "por_grupo": [
@@ -327,21 +327,21 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1763,
-      "entradas_mes": 10,
+      "andamento": 1764,
+      "entradas_mes": 11,
       "saidas_mes": 13,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 308310941.42
+      "valor_causa": 309921912.3
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 6,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345976003.12
+      "valor_causa": 345938291.11
     },
     {
       "nome": "Grupo B2",
@@ -372,12 +372,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 263,
-      "entradas_mes": 5,
+      "andamento": 262,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 255,
       "saidas_mes_anterior": 0,
-      "valor_causa": 134868708.52
+      "valor_causa": 133257737.64
     },
     {
       "nome": "Grupo C2",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6038,
+      "andamento": 6037,
       "entradas_mes": 26,
-      "saidas_mes": 18,
+      "saidas_mes": 19,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1560764948.54
+      "valor_causa": 1560727236.53
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2936,
+      "andamento": 2935,
       "entradas_mes": 0,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 685621284.12
+      "valor_causa": 685583572.11
     },
     {
       "nome": "Execução",
@@ -971,12 +971,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 727,
-      "entradas_mes": 10,
+      "andamento": 728,
+      "entradas_mes": 11,
       "saidas_mes": 2,
       "entradas_mes_anterior": 22,
       "saidas_mes_anterior": 27,
-      "valor_causa": 159618003.94
+      "valor_causa": 161228974.82
     },
     {
       "fase": "Instrução",
@@ -991,12 +991,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 232,
-      "entradas_mes": 5,
+      "andamento": 231,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 226,
       "saidas_mes_anterior": 0,
-      "valor_causa": 123065970.42
+      "valor_causa": 121454999.54
     },
     {
       "fase": "Instrução",
@@ -1191,12 +1191,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 834,
+      "andamento": 833,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 24,
-      "valor_causa": 174798896.54
+      "valor_causa": 174761184.53
     },
     {
       "fase": "Recurso",
@@ -1453,12 +1453,12 @@
     },
     {
       "nome": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 286,
+      "andamento": 285,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 3,
-      "valor_causa": 77202932.06
+      "valor_causa": 77165220.05
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
@@ -1761,12 +1761,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 6,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345976003.12,
+      "valor_causa": 345938291.11,
       "alerta_entrada": true
     },
     {
@@ -2382,12 +2382,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 6,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345976003.12,
+      "valor_causa": 345938291.11,
       "alerta_entrada": true
     },
     {
@@ -3053,12 +3053,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE THERMAL",
-      "andamento": 48,
-      "entradas_mes": 0,
+      "andamento": 49,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 1,
-      "valor_causa": 6847718.52,
+      "valor_causa": 8458689.4,
       "alerta_entrada": false
     },
     {
@@ -3833,17 +3833,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "MAHLE THERMAL",
-      "andamento": 3,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1991910.15,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3851,6 +3840,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 231080.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "MAHLE THERMAL",
+      "andamento": 2,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 380939.27,
       "alerta_entrada": false
     },
     {
@@ -4042,12 +4042,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 237,
+      "andamento": 236,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
-      "valor_causa": 56099586.16
+      "valor_causa": 56061874.15
     },
     {
       "grupo": "Grupo B1",
@@ -4412,12 +4412,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 229,
-      "entradas_mes": 3,
+      "andamento": 230,
+      "entradas_mes": 4,
       "saidas_mes": 1,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
-      "valor_causa": 29049589.31
+      "valor_causa": 30660560.19
     },
     {
       "grupo": "Grupo E1",
@@ -4688,16 +4688,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1610970.88
     },
     {
       "grupo": "Sem grupo",
@@ -6744,12 +6734,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1375,
+      "andamento": 1374,
       "entradas_mes": 5,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 57,
-      "valor_causa": 334345883.33
+      "valor_causa": 334308171.32
     },
     {
       "estado": "SP",
@@ -8175,12 +8165,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 6,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 345976003.12,
+      "valor_causa": 345938291.11,
       "alerta_entrada": true
     },
     {
@@ -9544,11 +9534,6 @@
       "numero_processo": "1000731-54.2021.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
-    },
-    {
-      "numero_processo": "1002668-26.2026.5.02.0521",
-      "cliente": "MAHLE THERMAL",
-      "profissional": "Tamires Lins Costa(TLI)"
     },
     {
       "numero_processo": "0011291-78.2026.5.15.0119",
