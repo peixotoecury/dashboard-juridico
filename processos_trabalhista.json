@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-04T17:00:22",
+  "atualizado_em": "2026-12-04T17:15:19",
   "kpis": {
-    "total_andamento": 7987,
-    "entradas_hoje": 21,
+    "total_andamento": 7988,
+    "entradas_hoje": 22,
     "saidas_hoje": 6,
     "entradas_ontem": 32,
     "saidas_ontem": 6,
-    "entradas_mes": 92,
+    "entradas_mes": 93,
     "saidas_mes": 33,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 1998625219.47,
-    "saldo_mes": 59
+    "saldo_mes": 60
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-04",
-      "entradas": 21,
+      "entradas": 22,
       "saidas": 6
     }
   ],
@@ -363,8 +363,8 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 353,
-      "entradas_mes": 8,
+      "andamento": 354,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
@@ -608,8 +608,8 @@
     },
     {
       "nome": "PI",
-      "andamento": 9,
-      "entradas_mes": 0,
+      "andamento": 10,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
@@ -726,7 +726,7 @@
       "valor_causa": 148284623.75
     }
   ],
-  "por_fase_outras": 403,
+  "por_fase_outras": 404,
   "por_fase_grupo": [
     {
       "fase": "Ajuizamento",
@@ -1151,8 +1151,8 @@
     {
       "fase": "Outras",
       "grupo": "Grupo C1",
-      "andamento": 3,
-      "entradas_mes": 0,
+      "andamento": 4,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
@@ -1514,6 +1514,15 @@
       "valor_causa": 46487225.88
     },
     {
+      "nome": "Erik Mota Coppi(ECO)",
+      "andamento": 252,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 4,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 48002664.06
+    },
+    {
       "nome": "Beatriz Rodrigues Luna(BLU)",
       "andamento": 252,
       "entradas_mes": 0,
@@ -1521,15 +1530,6 @@
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
       "valor_causa": 131173419.91
-    },
-    {
-      "nome": "Erik Mota Coppi(ECO)",
-      "andamento": 251,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 4,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 48002664.06
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
@@ -1882,8 +1882,8 @@
     },
     {
       "nome": "SYNGENTA SEEDS NIDER",
-      "andamento": 151,
-      "entradas_mes": 0,
+      "andamento": 152,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 7,
@@ -2578,6 +2578,17 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
       "valor_causa": 776194.52,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo C1",
+      "cliente": "SYNGENTA SEEDS NIDER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0,
       "alerta_entrada": false
     },
     {
@@ -4288,8 +4299,8 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Erik Mota Coppi(ECO)",
-      "andamento": 8,
-      "entradas_mes": 0,
+      "andamento": 9,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
@@ -6012,6 +6023,16 @@
       "cliente": "TELEFONICA BRASIL",
       "andamento": 1,
       "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0
+    },
+    {
+      "estado": "PI",
+      "cliente": "SYNGENTA SEEDS NIDER",
+      "andamento": 1,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
