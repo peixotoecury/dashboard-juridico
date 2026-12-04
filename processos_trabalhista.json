@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-04T12:00:24",
+  "atualizado_em": "2026-12-04T12:15:21",
   "kpis": {
-    "total_andamento": 7970,
+    "total_andamento": 7969,
     "entradas_hoje": 0,
-    "saidas_hoje": 1,
+    "saidas_hoje": 2,
     "entradas_ontem": 30,
     "saidas_ontem": 5,
     "entradas_mes": 69,
-    "saidas_mes": 27,
+    "saidas_mes": 28,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1988329523.13,
-    "saldo_mes": 42
+    "valor_causa_total": 1988287885.22,
+    "saldo_mes": 41
   },
   "serie_diaria": [
     {
@@ -312,18 +312,18 @@
     {
       "data": "2026-12-04",
       "entradas": 0,
-      "saidas": 1
+      "saidas": 2
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2193,
+      "andamento": 2192,
       "entradas_mes": 31,
-      "saidas_mes": 9,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 495855669.4
+      "valor_causa": 495814031.49
     },
     {
       "nome": "Grupo E1",
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 348,
-      "entradas_mes": 3,
+      "andamento": 349,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
-      "valor_causa": 193497809.5
+      "valor_causa": 194484409.5
     },
     {
       "nome": "Grupo C2",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 10,
-      "entradas_mes": 4,
+      "andamento": 9,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 3535797.83
+      "valor_causa": 2549197.83
     },
     {
       "nome": "Sócios",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6042,
+      "andamento": 6041,
       "entradas_mes": 34,
-      "saidas_mes": 21,
+      "saidas_mes": 22,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1563019632.31
+      "valor_causa": 1562977994.4
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3209,
+      "andamento": 3208,
       "entradas_mes": 69,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1013688557.82
+      "valor_causa": 1013646919.91
     },
     {
       "nome": "Sentença",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 923,
+      "andamento": 922,
       "entradas_mes": 31,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 202550160.72
+      "valor_causa": 202508522.81
     },
     {
       "fase": "Instrução",
@@ -1001,12 +1001,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 212,
-      "entradas_mes": 3,
+      "andamento": 213,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
-      "valor_causa": 114714397.57
+      "valor_causa": 115700997.57
     },
     {
       "fase": "Instrução",
@@ -1061,12 +1061,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 7,
-      "entradas_mes": 4,
+      "andamento": 6,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2558832.56
+      "valor_causa": 1572232.56
     },
     {
       "fase": "Instrução",
@@ -1362,12 +1362,12 @@
   "por_profissional": [
     {
       "nome": "Lucas Willott Pereira (LWP)",
-      "andamento": 423,
+      "andamento": 422,
       "entradas_mes": 6,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 12,
-      "valor_causa": 49318903.05
+      "valor_causa": 49277265.14
     },
     {
       "nome": "Rafael Yepez do Lago(RYL)",
@@ -1743,12 +1743,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 766,
+      "andamento": 765,
       "entradas_mes": 9,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220467559.43,
+      "valor_causa": 220425921.52,
       "alerta_entrada": true
     },
     {
@@ -2541,13 +2541,13 @@
     {
       "grupo": "Grupo C1",
       "cliente": "COMPANHIA AIX",
-      "andamento": 136,
-      "entradas_mes": 3,
+      "andamento": 137,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 0,
-      "valor_causa": 25344504.4,
-      "alerta_entrada": false
+      "valor_causa": 26331104.4,
+      "alerta_entrada": true
     },
     {
       "grupo": "Grupo C1",
@@ -3223,12 +3223,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 766,
+      "andamento": 765,
       "entradas_mes": 9,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220467559.43,
+      "valor_causa": 220425921.52,
       "alerta_entrada": true
     },
     {
@@ -3795,12 +3795,12 @@
     {
       "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
-      "andamento": 3,
-      "entradas_mes": 2,
+      "andamento": 2,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1217680.0,
+      "valor_causa": 231080.0,
       "alerta_entrada": false
     },
     {
@@ -4215,12 +4215,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 131,
-      "entradas_mes": 3,
+      "andamento": 132,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 0,
-      "valor_causa": 24683109.1
+      "valor_causa": 25669709.1
     },
     {
       "grupo": "Grupo C1",
@@ -4465,12 +4465,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Lucas Willott Pereira (LWP)",
-      "andamento": 422,
+      "andamento": 421,
       "entradas_mes": 6,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 12,
-      "valor_causa": 49140364.97
+      "valor_causa": 49098727.06
     },
     {
       "grupo": "Grupo E2",
@@ -4584,16 +4584,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 3,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1217680.0
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 3,
       "entradas_mes": 0,
@@ -4601,6 +4591,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 976965.27
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Natália Biondi Gaggini Robles(NBG)",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.0
     },
     {
       "grupo": "Sem grupo",
@@ -6717,12 +6717,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 428,
+      "andamento": 427,
       "entradas_mes": 5,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 106375175.12
+      "valor_causa": 106333537.21
     },
     {
       "estado": "SP",
@@ -8128,12 +8128,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 766,
+      "andamento": 765,
       "entradas_mes": 9,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220467559.43,
+      "valor_causa": 220425921.52,
       "alerta_entrada": true
     },
     {
@@ -8200,11 +8200,6 @@
     },
     {
       "numero_processo": "0001818-53.2026.5.07.0002",
-      "cliente": "COMPANHIA AIX",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
-      "numero_processo": "0001984-24.2026.5.09.0069",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
