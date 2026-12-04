@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-04T14:30:19",
+  "atualizado_em": "2026-12-04T14:45:20",
   "kpis": {
-    "total_andamento": 7973,
-    "entradas_hoje": 4,
+    "total_andamento": 7976,
+    "entradas_hoje": 7,
     "saidas_hoje": 3,
     "entradas_ontem": 32,
     "saidas_ontem": 6,
-    "entradas_mes": 75,
+    "entradas_mes": 78,
     "saidas_mes": 30,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1990889583.35,
-    "saldo_mes": 45
+    "valor_causa_total": 1994220461.1,
+    "saldo_mes": 48
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-04",
-      "entradas": 4,
+      "entradas": 7,
       "saidas": 3
     }
   ],
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 14,
-      "entradas_mes": 8,
+      "andamento": 17,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5189302.88
+      "valor_causa": 8520180.63
     },
     {
       "nome": "Sócios",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6045,
-      "entradas_mes": 40,
+      "andamento": 6048,
+      "entradas_mes": 43,
       "saidas_mes": 24,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1565579692.53
+      "valor_causa": 1568910570.28
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3213,
-      "entradas_mes": 75,
+      "andamento": 3216,
+      "entradas_mes": 78,
       "saidas_mes": 8,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1016286024.96
+      "valor_causa": 1019616902.71
     },
     {
       "nome": "Sentença",
@@ -709,21 +709,21 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2939,
+      "andamento": 2936,
       "entradas_mes": 0,
       "saidas_mes": 7,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 686200153.6
+      "valor_causa": 685652105.76
     },
     {
       "nome": "Execução",
-      "andamento": 941,
+      "andamento": 944,
       "entradas_mes": 0,
       "saidas_mes": 7,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 147535895.97
+      "valor_causa": 148083943.81
     }
   ],
   "por_fase_outras": 402,
@@ -871,12 +871,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 190,
+      "andamento": 193,
       "entradas_mes": 0,
       "saidas_mes": 4,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 17,
-      "valor_causa": 21574357.71
+      "valor_causa": 22122405.55
     },
     {
       "fase": "Execução",
@@ -1050,6 +1050,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 14,
+      "entradas_mes": 11,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 7543215.36
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1057,16 +1067,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 11,
-      "entradas_mes": 8,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4212337.61
     },
     {
       "fase": "Instrução",
@@ -1201,12 +1201,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 717,
+      "andamento": 714,
       "entradas_mes": 0,
       "saidas_mes": 4,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 31,
-      "valor_causa": 109442468.16
+      "valor_causa": 108894420.32
     },
     {
       "fase": "Recurso",
@@ -1389,12 +1389,12 @@
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 401,
-      "entradas_mes": 2,
+      "andamento": 402,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 77883934.03
+      "valor_causa": 78019384.18
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
@@ -1514,6 +1514,15 @@
       "valor_causa": 131173419.91
     },
     {
+      "nome": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 251,
+      "entradas_mes": 8,
+      "saidas_mes": 4,
+      "entradas_mes_anterior": 15,
+      "saidas_mes_anterior": 15,
+      "valor_causa": 46038923.28
+    },
+    {
       "nome": "Erik Mota Coppi(ECO)",
       "andamento": 251,
       "entradas_mes": 1,
@@ -1521,15 +1530,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
       "valor_causa": 48002664.06
-    },
-    {
-      "nome": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 250,
-      "entradas_mes": 7,
-      "saidas_mes": 4,
-      "entradas_mes_anterior": 15,
-      "saidas_mes_anterior": 15,
-      "valor_causa": 45950338.68
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
@@ -1623,12 +1623,12 @@
     },
     {
       "nome": "Vinicius da Silva Cerqueira(VSI)",
-      "andamento": 81,
-      "entradas_mes": 1,
+      "andamento": 82,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 1,
-      "valor_causa": 45572038.99
+      "valor_causa": 48678881.99
     },
     {
       "nome": "André Alessandro de Paula(AAP)",
@@ -1743,12 +1743,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 765,
-      "entradas_mes": 9,
+      "andamento": 766,
+      "entradas_mes": 10,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220425921.52,
+      "valor_causa": 220514506.12,
       "alerta_entrada": true
     },
     {
@@ -1773,12 +1773,12 @@
     },
     {
       "nome": "TELEFONICA BRASIL",
-      "andamento": 378,
-      "entradas_mes": 3,
+      "andamento": 379,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
-      "valor_causa": 212592164.29,
+      "valor_causa": 215699007.29,
       "alerta_entrada": true
     },
     {
@@ -1813,12 +1813,12 @@
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 289,
-      "entradas_mes": 2,
+      "andamento": 290,
+      "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 39231170.24,
+      "valor_causa": 39366620.39,
       "alerta_entrada": false
     },
     {
@@ -3795,12 +3795,12 @@
     {
       "grupo": "Sem grupo",
       "cliente": "TELEFONICA BRASIL",
-      "andamento": 3,
-      "entradas_mes": 3,
+      "andamento": 4,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2460912.36,
+      "valor_causa": 5567755.36,
       "alerta_entrada": true
     },
     {
@@ -3834,6 +3834,28 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 88584.6,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 135450.15,
       "alerta_entrada": false
     },
     {
@@ -4616,6 +4638,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Vinicius da Silva Cerqueira(VSI)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4565361.85
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4646,13 +4678,23 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Vinicius da Silva Cerqueira(VSI)",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1458518.85
+      "valor_causa": 88584.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 135450.15
     },
     {
       "grupo": "Sem grupo",
@@ -6769,12 +6811,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 427,
-      "entradas_mes": 5,
+      "andamento": 428,
+      "entradas_mes": 6,
       "saidas_mes": 1,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 106333537.21
+      "valor_causa": 106422121.81
     },
     {
       "estado": "SP",
@@ -6799,22 +6841,22 @@
     {
       "estado": "SP",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 279,
-      "entradas_mes": 2,
+      "andamento": 280,
+      "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 5,
-      "valor_causa": 37945676.3
+      "valor_causa": 38081126.45
     },
     {
       "estado": "SP",
       "cliente": "TELEFONICA BRASIL",
-      "andamento": 270,
-      "entradas_mes": 3,
+      "andamento": 271,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
-      "valor_causa": 181330654.97
+      "valor_causa": 184437497.97
     },
     {
       "estado": "SP",
@@ -8180,12 +8222,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 765,
-      "entradas_mes": 9,
+      "andamento": 766,
+      "entradas_mes": 10,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220425921.52,
+      "valor_causa": 220514506.12,
       "alerta_entrada": true
     },
     {
@@ -8210,12 +8252,12 @@
     },
     {
       "nome": "TELEFONICA BRASIL",
-      "andamento": 378,
-      "entradas_mes": 3,
+      "andamento": 379,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
-      "valor_causa": 212592164.29,
+      "valor_causa": 215699007.29,
       "alerta_entrada": true
     },
     {
@@ -8251,9 +8293,19 @@
   ],
   "sem_grupo_processos": [
     {
+      "numero_processo": "0013214-57.2026.5.15.0017",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
+    },
+    {
+      "numero_processo": "1002044-54.2026.5.02.0075",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
@@ -8319,6 +8371,11 @@
       "numero_processo": "1001980-73.2026.5.02.0033",
       "cliente": "TELEFONICA BRASIL",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0012541-16.2026.5.15.0130",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Vinicius da Silva Cerqueira(VSI)"
     }
   ]
 }
