@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-04T11:15:22",
+  "atualizado_em": "2026-12-04T11:30:19",
   "kpis": {
-    "total_andamento": 7971,
+    "total_andamento": 7970,
     "entradas_hoje": 0,
-    "saidas_hoje": 0,
+    "saidas_hoje": 1,
     "entradas_ontem": 30,
     "saidas_ontem": 5,
     "entradas_mes": 69,
-    "saidas_mes": 26,
+    "saidas_mes": 27,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1988573137.46,
-    "saldo_mes": 43
+    "valor_causa_total": 1988329523.13,
+    "saldo_mes": 42
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-04",
       "entradas": 0,
-      "saidas": 0
+      "saidas": 1
     }
   ],
   "por_grupo": [
@@ -336,12 +336,12 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 8,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 347138288.61
+      "valor_causa": 346894674.28
     },
     {
       "nome": "Grupo B3",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6043,
+      "andamento": 6042,
       "entradas_mes": 34,
-      "saidas_mes": 20,
+      "saidas_mes": 21,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1563263246.64
+      "valor_causa": 1563019632.31
     },
     {
       "nome": "MG",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 942,
+      "andamento": 941,
       "entradas_mes": 0,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 147779510.3
+      "valor_causa": 147535895.97
     }
   ],
   "por_fase_outras": 402,
@@ -881,12 +881,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo B1",
-      "andamento": 167,
+      "andamento": 166,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 17,
-      "valor_causa": 25964055.2
+      "valor_causa": 25720440.87
     },
     {
       "fase": "Execução",
@@ -1569,12 +1569,12 @@
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
-      "andamento": 197,
+      "andamento": 196,
       "entradas_mes": 1,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 3,
-      "valor_causa": 31246310.25
+      "valor_causa": 31002695.92
     },
     {
       "nome": "Thiago Frid Figueiredo Rossi(TFR)",
@@ -1733,12 +1733,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1402,
+      "andamento": 1401,
       "entradas_mes": 9,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 347695819.99,
+      "valor_causa": 347452205.66,
       "alerta_entrada": true
     },
     {
@@ -2067,17 +2067,6 @@
     },
     {
       "grupo": "Grupo A2",
-      "cliente": "PEIXOTO E CURY",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 37545.72,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo A2",
       "cliente": "NATUREZA URBANA",
       "andamento": 1,
       "entradas_mes": 0,
@@ -2162,6 +2151,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 912238.94,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo A2",
+      "cliente": "PEIXOTO E CURY",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 37545.72,
       "alerta_entrada": false
     },
     {
@@ -2354,12 +2354,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 8,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 347138288.61,
+      "valor_causa": 346894674.28,
       "alerta_entrada": true
     },
     {
@@ -4035,12 +4035,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Thais Amaral Rocca(TAR)",
-      "andamento": 197,
+      "andamento": 196,
       "entradas_mes": 1,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 3,
-      "valor_causa": 31246310.25
+      "valor_causa": 31002695.92
     },
     {
       "grupo": "Grupo B1",
@@ -6687,12 +6687,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1376,
+      "andamento": 1375,
       "entradas_mes": 8,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 57,
-      "valor_causa": 336065700.2
+      "valor_causa": 335822085.87
     },
     {
       "estado": "SP",
@@ -8118,12 +8118,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1402,
+      "andamento": 1401,
       "entradas_mes": 9,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 347695819.99,
+      "valor_causa": 347452205.66,
       "alerta_entrada": true
     },
     {
