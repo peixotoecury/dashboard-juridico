@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-04T13:00:20",
+  "atualizado_em": "2026-12-04T13:15:24",
   "kpis": {
-    "total_andamento": 7969,
+    "total_andamento": 7970,
     "entradas_hoje": 1,
     "saidas_hoje": 3,
-    "entradas_ontem": 30,
+    "entradas_ontem": 31,
     "saidas_ontem": 5,
-    "entradas_mes": 70,
+    "entradas_mes": 71,
     "saidas_mes": 29,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1988250478.3,
-    "saldo_mes": 41
+    "valor_causa_total": 1988355751.81,
+    "saldo_mes": 42
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-03",
-      "entradas": 30,
+      "entradas": 31,
       "saidas": 5
     },
     {
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 9,
-      "entradas_mes": 3,
+      "andamento": 10,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2549197.83
+      "valor_causa": 2654471.34
     },
     {
       "nome": "Sócios",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6041,
-      "entradas_mes": 35,
+      "andamento": 6042,
+      "entradas_mes": 36,
       "saidas_mes": 23,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1562940587.48
+      "valor_causa": 1563045860.99
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3209,
-      "entradas_mes": 70,
+      "andamento": 3210,
+      "entradas_mes": 71,
       "saidas_mes": 7,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1013646919.91
+      "valor_causa": 1013752193.42
     },
     {
       "nome": "Sentença",
@@ -1061,12 +1061,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 6,
-      "entradas_mes": 3,
+      "andamento": 7,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1572232.56
+      "valor_causa": 1677506.07
     },
     {
       "fase": "Instrução",
@@ -1434,12 +1434,12 @@
     },
     {
       "nome": "Bruna Cembranelli Fazenda (BCF)",
-      "andamento": 292,
-      "entradas_mes": 1,
+      "andamento": 293,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
-      "valor_causa": 49012877.4
+      "valor_causa": 49118150.91
     },
     {
       "nome": "Guilherme Silva Morimoto(GSM)",
@@ -1753,12 +1753,12 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 750,
-      "entradas_mes": 8,
+      "andamento": 751,
+      "entradas_mes": 9,
       "saidas_mes": 1,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152678863.44,
+      "valor_causa": 152784136.95,
       "alerta_entrada": true
     },
     {
@@ -3816,6 +3816,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 105273.51,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE METAL - MOGI",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4601,6 +4612,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 231080.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Bruna Cembranelli Fazenda (BCF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 105273.51
     },
     {
       "grupo": "Sem grupo",
@@ -6697,12 +6718,12 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 731,
-      "entradas_mes": 7,
+      "andamento": 732,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 150798242.16
+      "valor_causa": 150903515.67
     },
     {
       "estado": "SP",
@@ -8138,12 +8159,12 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 750,
-      "entradas_mes": 8,
+      "andamento": 751,
+      "entradas_mes": 9,
       "saidas_mes": 1,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152678863.44,
+      "valor_causa": 152784136.95,
       "alerta_entrada": true
     },
     {
@@ -8202,6 +8223,11 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
+    },
+    {
+      "numero_processo": "0012324-66.2016.5.15.0083",
+      "cliente": "EMBRAER",
+      "profissional": "Bruna Cembranelli Fazenda (BCF)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
