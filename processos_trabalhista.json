@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-04T20:00:20",
+  "atualizado_em": "2026-12-05T08:00:25",
   "kpis": {
     "total_andamento": 7988,
-    "entradas_hoje": 22,
-    "saidas_hoje": 6,
-    "entradas_ontem": 32,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 22,
     "saidas_ontem": 6,
     "entradas_mes": 93,
     "saidas_mes": 33,
@@ -14,11 +14,6 @@
     "saldo_mes": 60
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-06",
-      "entradas": 14,
-      "saidas": 2
-    },
     {
       "data": "2026-10-07",
       "entradas": 12,
@@ -313,6 +308,11 @@
       "data": "2026-12-04",
       "entradas": 22,
       "saidas": 6
+    },
+    {
+      "data": "2026-12-05",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -2369,7 +2369,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
       "valor_causa": 346894674.28,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo B2",
@@ -2556,7 +2556,7 @@
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 0,
       "valor_causa": 26331104.4,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo C1",
