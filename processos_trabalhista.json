@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T11:30:20",
+  "atualizado_em": "2026-12-07T11:45:22",
   "kpis": {
     "total_andamento": 7985,
     "entradas_hoje": 0,
@@ -318,21 +318,21 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2192,
-      "entradas_mes": 32,
+      "andamento": 2193,
+      "entradas_mes": 33,
       "saidas_mes": 11,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 495777624.57
+      "valor_causa": 495866209.17
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1763,
-      "entradas_mes": 14,
+      "andamento": 1764,
+      "entradas_mes": 15,
       "saidas_mes": 17,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 309647047.2
+      "valor_causa": 310331021.19
     },
     {
       "nome": "Grupo B1",
@@ -408,12 +408,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 23,
-      "entradas_mes": 17,
+      "andamento": 21,
+      "entradas_mes": 15,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 7358980.54
+      "valor_causa": 6586421.95
     },
     {
       "nome": "Grupo A2",
@@ -682,21 +682,21 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 453,
-      "entradas_mes": 0,
+      "andamento": 454,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 70,
       "saidas_mes_anterior": 6,
-      "valor_causa": 102925838.78
+      "valor_causa": 103120188.24
     },
     {
       "nome": "Instrução",
-      "andamento": 3226,
-      "entradas_mes": 91,
+      "andamento": 3225,
+      "entradas_mes": 90,
       "saidas_mes": 9,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1023477860.3
+      "valor_causa": 1023283510.84
     },
     {
       "nome": "Sentença",
@@ -751,12 +751,12 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E1",
-      "andamento": 78,
-      "entradas_mes": 0,
+      "andamento": 79,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 19,
       "saidas_mes_anterior": 1,
-      "valor_causa": 17252099.64
+      "valor_causa": 17446449.1
     },
     {
       "fase": "Ajuizamento",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 922,
-      "entradas_mes": 32,
+      "andamento": 923,
+      "entradas_mes": 33,
       "saidas_mes": 5,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 201881409.01
+      "valor_causa": 201969993.61
     },
     {
       "fase": "Instrução",
@@ -976,7 +976,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 22,
       "saidas_mes_anterior": 27,
-      "valor_causa": 161013057.67
+      "valor_causa": 161502682.2
     },
     {
       "fase": "Instrução",
@@ -1051,12 +1051,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 20,
-      "entradas_mes": 17,
+      "andamento": 18,
+      "entradas_mes": 15,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6382015.27
+      "valor_causa": 5609456.68
     },
     {
       "fase": "Instrução",
@@ -1425,7 +1425,7 @@
     },
     {
       "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 301,
+      "andamento": 300,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 11,
@@ -1614,7 +1614,7 @@
     },
     {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 103,
+      "andamento": 104,
       "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
@@ -3001,13 +3001,13 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 345,
-      "entradas_mes": 2,
+      "andamento": 346,
+      "entradas_mes": 3,
       "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 24,
-      "valor_causa": 70485029.35,
-      "alerta_entrada": false
+      "valor_causa": 71169003.34,
+      "alerta_entrada": true
     },
     {
       "grupo": "Grupo E1",
@@ -3243,12 +3243,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 765,
-      "entradas_mes": 9,
+      "andamento": 766,
+      "entradas_mes": 10,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220425921.52,
+      "valor_causa": 220514506.12,
       "alerta_entrada": true
     },
     {
@@ -3825,17 +3825,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 547763.66,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "CBC CARTUCHOS BRASIL",
       "andamento": 3,
       "entradas_mes": 3,
@@ -3848,12 +3837,23 @@
     {
       "grupo": "Sem grupo",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 3,
-      "entradas_mes": 2,
+      "andamento": 2,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1294196.51,
+      "valor_causa": 610222.52,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 459179.06,
       "alerta_entrada": false
     },
     {
@@ -4409,12 +4409,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 243,
-      "entradas_mes": 1,
+      "andamento": 244,
+      "entradas_mes": 2,
       "saidas_mes": 3,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 18,
-      "valor_causa": 55276548.99
+      "valor_causa": 55960522.98
     },
     {
       "grupo": "Grupo E1",
@@ -4549,7 +4549,7 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 297,
+      "andamento": 296,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 11,
@@ -4559,12 +4559,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 250,
-      "entradas_mes": 7,
+      "andamento": 251,
+      "entradas_mes": 8,
       "saidas_mes": 4,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
-      "valor_causa": 45950338.68
+      "valor_causa": 46038923.28
     },
     {
       "grupo": "Grupo E2",
@@ -4589,7 +4589,7 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 102,
+      "andamento": 103,
       "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
@@ -4639,22 +4639,12 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 5,
-      "entradas_mes": 2,
+      "andamento": 4,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1675135.78
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 536887.2
+      "valor_causa": 991161.79
     },
     {
       "grupo": "Sem grupo",
@@ -4665,6 +4655,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 293756.9
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 448302.6
     },
     {
       "grupo": "Sem grupo",
@@ -8343,11 +8343,6 @@
   ],
   "sem_grupo_processos": [
     {
-      "numero_processo": "0013214-57.2026.5.15.0017",
-      "cliente": "BP BIOENERGIA",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)"
-    },
-    {
       "numero_processo": "0011750-65.2026.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
@@ -8419,11 +8414,6 @@
     },
     {
       "numero_processo": "0012624-15.2026.5.15.0071",
-      "cliente": "MAHLE METAL - MOGI",
-      "profissional": "Paloma da Silva Santos(PSI)"
-    },
-    {
-      "numero_processo": "0012619-90.2026.5.15.0071",
       "cliente": "MAHLE METAL - MOGI",
       "profissional": "Paloma da Silva Santos(PSI)"
     },
