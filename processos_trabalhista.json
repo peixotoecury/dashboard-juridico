@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-07T11:45:22",
+  "atualizado_em": "2026-12-07T12:00:25",
   "kpis": {
-    "total_andamento": 7985,
+    "total_andamento": 7984,
     "entradas_hoje": 0,
-    "saidas_hoje": 3,
+    "saidas_hoje": 4,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
     "entradas_mes": 93,
-    "saidas_mes": 36,
+    "saidas_mes": 37,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 1998439692.68,
-    "saldo_mes": 57
+    "saldo_mes": 56
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-07",
       "entradas": 0,
-      "saidas": 3
+      "saidas": 4
     }
   ],
   "por_grupo": [
@@ -345,18 +345,18 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 878,
-      "entradas_mes": 2,
+      "andamento": 879,
+      "entradas_mes": 3,
       "saidas_mes": 2,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 11,
-      "valor_causa": 254838794.96
+      "valor_causa": 254974245.11
     },
     {
       "nome": "Grupo B2",
-      "andamento": 769,
+      "andamento": 768,
       "entradas_mes": 10,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
       "valor_causa": 154923723.92
@@ -407,15 +407,6 @@
       "valor_causa": 0.0
     },
     {
-      "nome": "Sem grupo",
-      "andamento": 21,
-      "entradas_mes": 15,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 6586421.95
-    },
-    {
       "nome": "Grupo A2",
       "andamento": 21,
       "entradas_mes": 0,
@@ -423,6 +414,15 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 2,
       "valor_causa": 10695821.76
+    },
+    {
+      "nome": "Sem grupo",
+      "andamento": 20,
+      "entradas_mes": 14,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 6450971.8
     },
     {
       "nome": "Sócios",
@@ -446,9 +446,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6051,
+      "andamento": 6050,
       "entradas_mes": 52,
-      "saidas_mes": 30,
+      "saidas_mes": 31,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
       "valor_causa": 1572516491.09
@@ -464,12 +464,12 @@
     },
     {
       "nome": "PR",
-      "andamento": 256,
-      "entradas_mes": 2,
+      "andamento": 255,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 6,
-      "valor_causa": 53735042.87
+      "valor_causa": 53681605.2
     },
     {
       "nome": "RS",
@@ -544,6 +544,15 @@
       "valor_causa": 8038533.77
     },
     {
+      "nome": "TO",
+      "andamento": 43,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 17716870.49
+    },
+    {
       "nome": "SC",
       "andamento": 42,
       "entradas_mes": 1,
@@ -551,15 +560,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 13942813.72
-    },
-    {
-      "nome": "TO",
-      "andamento": 42,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 17663432.82
     },
     {
       "nome": "ES",
@@ -682,9 +682,9 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 454,
+      "andamento": 453,
       "entradas_mes": 1,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 70,
       "saidas_mes_anterior": 6,
       "valor_causa": 103120188.24
@@ -741,9 +741,9 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo B2",
-      "andamento": 83,
+      "andamento": 82,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 1,
       "valor_causa": 10847937.18
@@ -981,12 +981,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 427,
-      "entradas_mes": 2,
+      "andamento": 428,
+      "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 279,
       "saidas_mes_anterior": 1,
-      "valor_causa": 156261855.68
+      "valor_causa": 156397305.83
     },
     {
       "fase": "Instrução",
@@ -1051,12 +1051,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 18,
-      "entradas_mes": 15,
+      "andamento": 17,
+      "entradas_mes": 14,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5609456.68
+      "valor_causa": 5474006.53
     },
     {
       "fase": "Instrução",
@@ -1560,9 +1560,9 @@
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 202,
+      "andamento": 201,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 16,
       "valor_causa": 33618146.17
@@ -1762,9 +1762,9 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 751,
+      "andamento": 750,
       "entradas_mes": 10,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
       "valor_causa": 152858056.13,
@@ -2374,9 +2374,9 @@
     {
       "grupo": "Grupo B2",
       "cliente": "EMBRAER",
-      "andamento": 746,
+      "andamento": 745,
       "entradas_mes": 10,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
       "valor_causa": 152858056.13,
@@ -2396,12 +2396,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 285,
-      "entradas_mes": 2,
+      "andamento": 286,
+      "entradas_mes": 3,
       "saidas_mes": 2,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 39231170.24,
+      "valor_causa": 39366620.39,
       "alerta_entrada": false
     },
     {
@@ -3826,13 +3826,13 @@
     {
       "grupo": "Sem grupo",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 3,
-      "entradas_mes": 3,
+      "andamento": 2,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 293756.9,
-      "alerta_entrada": true
+      "valor_causa": 158306.75,
+      "alerta_entrada": false
     },
     {
       "grupo": "Sem grupo",
@@ -4179,9 +4179,9 @@
     {
       "grupo": "Grupo B2",
       "profissional": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 73,
+      "andamento": 72,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 2,
       "valor_causa": 30347430.5
@@ -4189,12 +4189,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 400,
-      "entradas_mes": 2,
+      "andamento": 401,
+      "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 77883934.03
+      "valor_causa": 78019384.18
     },
     {
       "grupo": "Grupo B3",
@@ -4648,16 +4648,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 293756.9
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Camila Alves Magalhães de Paula(CAL)",
       "andamento": 3,
       "entradas_mes": 3,
@@ -4665,6 +4655,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 448302.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 158306.75
     },
     {
       "grupo": "Sem grupo",
@@ -6091,12 +6091,12 @@
     {
       "estado": "PR",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 12,
-      "entradas_mes": 1,
+      "andamento": 11,
+      "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
-      "valor_causa": 3294828.63
+      "valor_causa": 3241390.96
     },
     {
       "estado": "PR",
@@ -6841,9 +6841,9 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 732,
+      "andamento": 731,
       "entradas_mes": 9,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
       "valor_causa": 150977434.85
@@ -8041,12 +8041,12 @@
     {
       "estado": "TO",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 7,
-      "entradas_mes": 0,
+      "andamento": 8,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125820.62
+      "valor_causa": 179258.29
     },
     {
       "estado": "TO",
@@ -8272,9 +8272,9 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 751,
+      "andamento": 750,
       "entradas_mes": 10,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
       "valor_causa": 152858056.13,
@@ -8361,11 +8361,6 @@
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
-    },
-    {
-      "numero_processo": "1002044-54.2026.5.02.0075",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
       "numero_processo": "1001863-15.2026.5.02.0411",
