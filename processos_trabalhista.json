@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-07T14:30:19",
+  "atualizado_em": "2026-12-07T14:45:19",
   "kpis": {
-    "total_andamento": 7983,
+    "total_andamento": 7984,
     "entradas_hoje": 0,
     "saidas_hoje": 5,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 93,
+    "entradas_mes": 94,
     "saidas_mes": 38,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1998291692.68,
-    "saldo_mes": 55
+    "valor_causa_total": 2002791692.68,
+    "saldo_mes": 56
   },
   "serie_diaria": [
     {
@@ -296,7 +296,7 @@
     },
     {
       "data": "2026-12-04",
-      "entradas": 22,
+      "entradas": 23,
       "saidas": 6
     },
     {
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2196,
-      "entradas_mes": 36,
+      "andamento": 2198,
+      "entradas_mes": 38,
       "saidas_mes": 11,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 496137311.58
+      "valor_causa": 496781002.87
     },
     {
       "nome": "Grupo E1",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 14,
-      "entradas_mes": 8,
+      "andamento": 13,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5981562.64
+      "valor_causa": 9837871.35
     },
     {
       "nome": "Sócios",
@@ -446,12 +446,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6050,
-      "entradas_mes": 52,
+      "andamento": 6051,
+      "entradas_mes": 53,
       "saidas_mes": 31,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1572516491.09
+      "valor_causa": 1577016491.09
     },
     {
       "nome": "MG",
@@ -691,12 +691,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3222,
-      "entradas_mes": 87,
+      "andamento": 3223,
+      "entradas_mes": 88,
       "saidas_mes": 9,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1020811826.25
+      "valor_causa": 1025311826.25
     },
     {
       "nome": "Sentença",
@@ -961,12 +961,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 926,
-      "entradas_mes": 36,
+      "andamento": 928,
+      "entradas_mes": 38,
       "saidas_mes": 5,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 202241096.02
+      "valor_causa": 202884787.31
     },
     {
       "fase": "Instrução",
@@ -1061,12 +1061,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 11,
-      "entradas_mes": 8,
+      "andamento": 10,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5004597.37
+      "valor_causa": 8860906.08
     },
     {
       "fase": "Instrução",
@@ -1560,12 +1560,12 @@
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 201,
-      "entradas_mes": 1,
+      "andamento": 202,
+      "entradas_mes": 2,
       "saidas_mes": 3,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 16,
-      "valor_causa": 33618146.17
+      "valor_causa": 38118146.17
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
@@ -1822,12 +1822,12 @@
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 291,
-      "entradas_mes": 5,
+      "andamento": 292,
+      "entradas_mes": 6,
       "saidas_mes": 2,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 39524927.14,
+      "valor_causa": 44024927.14,
       "alerta_entrada": false
     },
     {
@@ -3243,12 +3243,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 766,
-      "entradas_mes": 10,
+      "andamento": 767,
+      "entradas_mes": 11,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 220514506.12,
+      "valor_causa": 220823685.18,
       "alerta_entrada": true
     },
     {
@@ -3276,13 +3276,13 @@
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM SALITRE",
-      "andamento": 177,
-      "entradas_mes": 6,
+      "andamento": 178,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
-      "valor_causa": 46674083.57,
-      "alerta_entrada": false
+      "valor_causa": 47008595.8,
+      "alerta_entrada": true
     },
     {
       "grupo": "Grupo E2",
@@ -3825,17 +3825,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 459179.06,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3869,13 +3858,24 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "EUROCHEM SALITRE",
+      "cliente": "BP BIOENERGIA",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 334512.23,
+      "valor_causa": 150000.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4500000.0,
       "alerta_entrada": false
     },
     {
@@ -4548,12 +4548,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 253,
-      "entradas_mes": 10,
+      "andamento": 254,
+      "entradas_mes": 11,
       "saidas_mes": 4,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
-      "valor_causa": 46178046.82
+      "valor_causa": 46487225.88
     },
     {
       "grupo": "Grupo E2",
@@ -4607,6 +4607,16 @@
     },
     {
       "grupo": "Grupo E2",
+      "profissional": "Cassio Mortari(CMO)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 334512.23
+    },
+    {
+      "grupo": "Grupo E2",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4657,26 +4667,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Cassio Mortari(CMO)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 334512.23
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 309179.06
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Rafael Yepez do Lago(RYL)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4684,6 +4674,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 150000.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Nicolau Rafael Guimarães Coelho(NRG)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4500000.0
     },
     {
       "grupo": "Sem grupo",
@@ -6850,12 +6850,12 @@
     {
       "estado": "SP",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 281,
-      "entradas_mes": 5,
+      "andamento": 282,
+      "entradas_mes": 6,
       "saidas_mes": 2,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 5,
-      "valor_causa": 38239433.2
+      "valor_causa": 42739433.2
     },
     {
       "estado": "SP",
@@ -8302,11 +8302,6 @@
   ],
   "sem_grupo_processos": [
     {
-      "numero_processo": "0011750-65.2026.5.15.0027",
-      "cliente": "BP BIOENERGIA",
-      "profissional": "Camila Alves Magalhães de Paula(CAL)"
-    },
-    {
       "numero_processo": "0010831-96.2014.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Yepez do Lago(RYL)"
@@ -8317,6 +8312,11 @@
       "profissional": "Guilherme Silva Morimoto(GSM)"
     },
     {
+      "numero_processo": "1001866-67.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Nicolau Rafael Guimarães Coelho(NRG)"
+    },
+    {
       "numero_processo": "0001683-94.2026.5.09.0128",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
@@ -8325,11 +8325,6 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
-      "numero_processo": "0011556-36.2026.5.03.0080",
-      "cliente": "EUROCHEM SALITRE",
-      "profissional": "Cassio Mortari(CMO)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
