@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-07T12:00:25",
+  "atualizado_em": "2026-12-07T12:15:19",
   "kpis": {
-    "total_andamento": 7984,
+    "total_andamento": 7983,
     "entradas_hoje": 0,
-    "saidas_hoje": 4,
+    "saidas_hoje": 5,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
     "entradas_mes": 93,
-    "saidas_mes": 37,
+    "saidas_mes": 38,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1998439692.68,
-    "saldo_mes": 56
+    "valor_causa_total": 1998291692.68,
+    "saldo_mes": 55
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-07",
       "entradas": 0,
-      "saidas": 4
+      "saidas": 5
     }
   ],
   "por_grupo": [
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 879,
+      "andamento": 878,
       "entradas_mes": 3,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 11,
-      "valor_causa": 254974245.11
+      "valor_causa": 254826245.11
     },
     {
       "nome": "Grupo B2",
@@ -473,12 +473,12 @@
     },
     {
       "nome": "RS",
-      "andamento": 244,
+      "andamento": 243,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
-      "valor_causa": 60148385.94
+      "valor_causa": 60000385.94
     },
     {
       "nome": "MS",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 944,
+      "andamento": 943,
       "entradas_mes": 0,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 148284623.75
+      "valor_causa": 148136623.75
     }
   ],
   "por_fase_outras": 404,
@@ -901,12 +901,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo B3",
-      "andamento": 102,
+      "andamento": 101,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 6,
-      "valor_causa": 19441708.53
+      "valor_causa": 19293708.53
     },
     {
       "fase": "Execução",
@@ -1379,15 +1379,6 @@
       "valor_causa": 58371984.28
     },
     {
-      "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 403,
-      "entradas_mes": 5,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 47,
-      "saidas_mes_anterior": 7,
-      "valor_causa": 78177690.93
-    },
-    {
       "nome": "Giulia Vendramini Milani(GVM)",
       "andamento": 403,
       "entradas_mes": 4,
@@ -1395,6 +1386,15 @@
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 34,
       "valor_causa": 64820343.19
+    },
+    {
+      "nome": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 402,
+      "entradas_mes": 5,
+      "saidas_mes": 2,
+      "entradas_mes_anterior": 47,
+      "saidas_mes_anterior": 7,
+      "valor_causa": 78029690.93
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
@@ -1892,12 +1892,12 @@
     },
     {
       "nome": "CBC MONTENEGRO",
-      "andamento": 139,
+      "andamento": 138,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
-      "valor_causa": 36378426.24,
+      "valor_causa": 36230426.24,
       "alerta_entrada": false
     },
     {
@@ -2418,12 +2418,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC MONTENEGRO",
-      "andamento": 139,
+      "andamento": 138,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
-      "valor_causa": 36378426.24,
+      "valor_causa": 36230426.24,
       "alerta_entrada": false
     },
     {
@@ -4189,12 +4189,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 401,
+      "andamento": 400,
       "entradas_mes": 3,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 78019384.18
+      "valor_causa": 77871384.18
     },
     {
       "grupo": "Grupo B3",
@@ -6511,12 +6511,12 @@
     {
       "estado": "RS",
       "cliente": "CBC MONTENEGRO",
-      "andamento": 122,
+      "andamento": 121,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
-      "valor_causa": 32458531.64
+      "valor_causa": 32310531.64
     },
     {
       "estado": "RS",
