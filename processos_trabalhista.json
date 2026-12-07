@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-07T17:00:23",
+  "atualizado_em": "2026-12-07T17:15:21",
   "kpis": {
-    "total_andamento": 7984,
+    "total_andamento": 7983,
     "entradas_hoje": 2,
-    "saidas_hoje": 7,
+    "saidas_hoje": 8,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
     "entradas_mes": 96,
-    "saidas_mes": 40,
+    "saidas_mes": 41,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1996982947.53,
-    "saldo_mes": 56
+    "valor_causa_total": 1996966947.53,
+    "saldo_mes": 55
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-07",
       "entradas": 2,
-      "saidas": 7
+      "saidas": 8
     }
   ],
   "por_grupo": [
@@ -327,12 +327,12 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1764,
+      "andamento": 1763,
       "entradas_mes": 16,
-      "saidas_mes": 18,
+      "saidas_mes": 19,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 310339690.92
+      "valor_causa": 310323690.92
     },
     {
       "nome": "Grupo B1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6052,
+      "andamento": 6051,
       "entradas_mes": 55,
-      "saidas_mes": 32,
+      "saidas_mes": 33,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1577451964.3
+      "valor_causa": 1577435964.3
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3222,
+      "andamento": 3221,
       "entradas_mes": 89,
-      "saidas_mes": 11,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1019424438.55
+      "valor_causa": 1019408438.55
     },
     {
       "nome": "Sentença",
@@ -980,12 +980,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 723,
+      "andamento": 722,
       "entradas_mes": 10,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 22,
       "saidas_mes_anterior": 27,
-      "valor_causa": 158961024.79
+      "valor_causa": 158945024.79
     },
     {
       "fase": "Instrução",
@@ -1498,12 +1498,12 @@
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
-      "andamento": 277,
+      "andamento": 276,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
-      "valor_causa": 27961755.5
+      "valor_causa": 27945755.5
     },
     {
       "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
@@ -1542,7 +1542,7 @@
       "valor_causa": 48002664.06
     },
     {
-      "nome": "Beatriz Rodrigues Luna(BLU)",
+      "nome": "Bruna do Nascimento Andrade(BNA)",
       "andamento": 252,
       "entradas_mes": 0,
       "saidas_mes": 0,
@@ -3141,12 +3141,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "COLÉGIO VÉRTICE",
-      "andamento": 5,
+      "andamento": 4,
       "entradas_mes": 0,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 394419.81,
+      "valor_causa": 378419.81,
       "alerta_entrada": false
     },
     {
@@ -4216,7 +4216,7 @@
     },
     {
       "grupo": "Grupo B3",
-      "profissional": "Beatriz Rodrigues Luna(BLU)",
+      "profissional": "Bruna do Nascimento Andrade(BNA)",
       "andamento": 252,
       "entradas_mes": 0,
       "saidas_mes": 0,
@@ -4417,12 +4417,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Júlia Priego Lopes da Silva(JPL)",
-      "andamento": 277,
+      "andamento": 276,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
-      "valor_causa": 27961755.5
+      "valor_causa": 27945755.5
     },
     {
       "grupo": "Grupo E1",
@@ -7238,16 +7238,6 @@
     },
     {
       "estado": "SP",
-      "cliente": "COLÉGIO VÉRTICE",
-      "andamento": 5,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 394419.81
-    },
-    {
-      "estado": "SP",
       "cliente": "CEBRACE",
       "andamento": 5,
       "entradas_mes": 0,
@@ -7275,6 +7265,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 3863637.74
+    },
+    {
+      "estado": "SP",
+      "cliente": "COLÉGIO VÉRTICE",
+      "andamento": 4,
+      "entradas_mes": 0,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 378419.81
     },
     {
       "estado": "SP",
