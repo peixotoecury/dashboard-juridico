@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-08T14:15:18",
+  "atualizado_em": "2026-12-08T14:30:19",
   "kpis": {
-    "total_andamento": 8008,
-    "entradas_hoje": 18,
+    "total_andamento": 8009,
+    "entradas_hoje": 19,
     "saidas_hoje": 4,
     "entradas_ontem": 15,
     "saidas_ontem": 11,
-    "entradas_mes": 127,
+    "entradas_mes": 128,
     "saidas_mes": 48,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
     "valor_causa_total": 2003878939.4,
-    "saldo_mes": 79
+    "saldo_mes": 80
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-08",
-      "entradas": 18,
+      "entradas": 19,
       "saidas": 4
     }
   ],
@@ -363,8 +363,8 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 354,
-      "entradas_mes": 9,
+      "andamento": 355,
+      "entradas_mes": 10,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
@@ -455,8 +455,8 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6071,
-      "entradas_mes": 77,
+      "andamento": 6072,
+      "entradas_mes": 78,
       "saidas_mes": 37,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
@@ -700,8 +700,8 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3247,
-      "entradas_mes": 119,
+      "andamento": 3248,
+      "entradas_mes": 120,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
@@ -1010,8 +1010,8 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 217,
-      "entradas_mes": 8,
+      "andamento": 218,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
@@ -1534,8 +1534,8 @@
     },
     {
       "nome": "Erik Mota Coppi(ECO)",
-      "andamento": 252,
-      "entradas_mes": 2,
+      "andamento": 253,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
@@ -2633,6 +2633,17 @@
     {
       "grupo": "Grupo C1",
       "cliente": "SYNGENTA SEEDS NIDER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo C1",
+      "cliente": "McCANN-ERICKSON",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
@@ -4414,8 +4425,8 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Erik Mota Coppi(ECO)",
-      "andamento": 9,
-      "entradas_mes": 1,
+      "andamento": 10,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
@@ -7345,6 +7356,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "McCANN-ERICKSON",
+      "andamento": 12,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5182133.88
+    },
+    {
+      "estado": "SP",
       "cliente": "MULTICEL",
       "andamento": 12,
       "entradas_mes": 0,
@@ -7352,16 +7373,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 718017.06
-    },
-    {
-      "estado": "SP",
-      "cliente": "McCANN-ERICKSON",
-      "andamento": 11,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5182133.88
     },
     {
       "estado": "SP",
