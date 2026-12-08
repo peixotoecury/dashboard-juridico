@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-08T13:00:21",
+  "atualizado_em": "2026-12-08T13:15:19",
   "kpis": {
-    "total_andamento": 7996,
-    "entradas_hoje": 5,
+    "total_andamento": 8000,
+    "entradas_hoje": 9,
     "saidas_hoje": 3,
     "entradas_ontem": 15,
     "saidas_ontem": 11,
-    "entradas_mes": 114,
+    "entradas_mes": 118,
     "saidas_mes": 47,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 2001167894.99,
-    "saldo_mes": 67
+    "valor_causa_total": 2001914255.67,
+    "saldo_mes": 71
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-08",
-      "entradas": 5,
+      "entradas": 9,
       "saidas": 3
     }
   ],
@@ -398,6 +398,15 @@
       "valor_causa": 135074103.84
     },
     {
+      "nome": "Sem grupo",
+      "andamento": 33,
+      "entradas_mes": 27,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 10906413.98
+    },
+    {
       "nome": "Grupo A1",
       "andamento": 29,
       "entradas_mes": 0,
@@ -405,15 +414,6 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
-    },
-    {
-      "nome": "Sem grupo",
-      "andamento": 29,
-      "entradas_mes": 23,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 10160053.3
     },
     {
       "nome": "Grupo A2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6066,
-      "entradas_mes": 72,
+      "andamento": 6069,
+      "entradas_mes": 75,
       "saidas_mes": 37,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1581432317.02
+      "valor_causa": 1582178677.7
     },
     {
       "nome": "MG",
@@ -491,8 +491,8 @@
     },
     {
       "nome": "MS",
-      "andamento": 122,
-      "entradas_mes": 3,
+      "andamento": 123,
+      "entradas_mes": 4,
       "saidas_mes": 1,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 1,
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3234,
-      "entradas_mes": 106,
+      "andamento": 3238,
+      "entradas_mes": 110,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1023409179.18
+      "valor_causa": 1024155539.86
     },
     {
       "nome": "Sentença",
@@ -1060,12 +1060,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 26,
-      "entradas_mes": 23,
+      "andamento": 30,
+      "entradas_mes": 27,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 9183088.03
+      "valor_causa": 9929448.71
     },
     {
       "fase": "Instrução",
@@ -1408,17 +1408,17 @@
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
-      "andamento": 399,
-      "entradas_mes": 4,
+      "andamento": 400,
+      "entradas_mes": 5,
       "saidas_mes": 8,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 34,
-      "valor_causa": 64184912.18
+      "valor_causa": 64206830.79
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
-      "andamento": 358,
-      "entradas_mes": 1,
+      "andamento": 359,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 5,
@@ -1497,6 +1497,15 @@
       "valor_causa": 99594003.84
     },
     {
+      "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
+      "andamento": 277,
+      "entradas_mes": 6,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 6,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 69361993.37
+    },
+    {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
       "andamento": 276,
       "entradas_mes": 0,
@@ -1504,15 +1513,6 @@
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
       "valor_causa": 27945755.5
-    },
-    {
-      "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
-      "andamento": 276,
-      "entradas_mes": 5,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 6,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 68770060.3
     },
     {
       "nome": "Aline Menendes Aponte Moraes(AEM)",
@@ -1651,12 +1651,12 @@
     },
     {
       "nome": "André Alessandro de Paula(AAP)",
-      "andamento": 80,
-      "entradas_mes": 1,
+      "andamento": 81,
+      "entradas_mes": 2,
       "saidas_mes": 2,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 18795011.94
+      "valor_causa": 18927520.94
     },
     {
       "nome": "Thais Catharine Cardozo Esteves(TCE)",
@@ -1790,22 +1790,22 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 751,
-      "entradas_mes": 11,
+      "andamento": 752,
+      "entradas_mes": 12,
       "saidas_mes": 3,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152918322.8,
+      "valor_causa": 153510255.87,
       "alerta_entrada": true
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 694,
-      "entradas_mes": 7,
+      "andamento": 695,
+      "entradas_mes": 8,
       "saidas_mes": 12,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 142508360.32,
+      "valor_causa": 142530278.93,
       "alerta_entrada": true
     },
     {
@@ -1830,8 +1830,8 @@
     },
     {
       "nome": "HERINGER",
-      "andamento": 341,
-      "entradas_mes": 1,
+      "andamento": 342,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
@@ -1880,12 +1880,12 @@
     },
     {
       "nome": "ROBERT BOSCH",
-      "andamento": 188,
-      "entradas_mes": 1,
+      "andamento": 189,
+      "entradas_mes": 2,
       "saidas_mes": 2,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 14911380.56,
+      "valor_causa": 15043889.56,
       "alerta_entrada": false
     },
     {
@@ -3919,6 +3919,28 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 652199.74,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "SYNGENTA PROTEÇÃO DE",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 67996.21,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3963,13 +3985,24 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "EMBRAER",
+      "cliente": "ROBERT BOSCH",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 60266.67,
+      "valor_causa": 132509.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "HERINGER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0,
       "alerta_entrada": false
     },
     {
@@ -3981,17 +4014,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 596026.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 46077.6,
       "alerta_entrada": false
     },
     {
@@ -4800,6 +4822,26 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 652199.74
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Giulia Vendramini Milani(GVM)",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 67996.21
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Beatriz Santiago de Souza(BSO)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4840,16 +4882,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Luiz Vicente de Carvalho(LVC)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 66276.88
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Juliana Perucci (JPE)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4860,13 +4892,33 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
+      "profissional": "Luiz Vicente de Carvalho(LVC)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 60266.67
+      "valor_causa": 66276.88
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "André Alessandro de Paula(AAP)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 132509.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Bianca Bolanhi Camacho(BBO)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0
     },
     {
       "grupo": "Sem grupo",
@@ -4877,16 +4929,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 29420.51
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Giulia Vendramini Milani(GVM)",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 46077.6
     },
     {
       "grupo": "Sócios",
@@ -5833,8 +5875,8 @@
     {
       "estado": "MS",
       "cliente": "HERINGER",
-      "andamento": 22,
-      "entradas_mes": 0,
+      "andamento": 23,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
@@ -6963,22 +7005,22 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 732,
-      "entradas_mes": 10,
+      "andamento": 733,
+      "entradas_mes": 11,
       "saidas_mes": 3,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 151037701.52
+      "valor_causa": 151629634.59
     },
     {
       "estado": "SP",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 590,
-      "entradas_mes": 2,
+      "andamento": 591,
+      "entradas_mes": 3,
       "saidas_mes": 11,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 26,
-      "valor_causa": 127264464.09
+      "valor_causa": 127286382.7
     },
     {
       "estado": "SP",
@@ -7053,12 +7095,12 @@
     {
       "estado": "SP",
       "cliente": "ROBERT BOSCH",
-      "andamento": 183,
-      "entradas_mes": 1,
+      "andamento": 184,
+      "entradas_mes": 2,
       "saidas_mes": 2,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 2,
-      "valor_causa": 14819729.02
+      "valor_causa": 14952238.02
     },
     {
       "estado": "SP",
@@ -8384,22 +8426,22 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 751,
-      "entradas_mes": 11,
+      "andamento": 752,
+      "entradas_mes": 12,
       "saidas_mes": 3,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152918322.8,
+      "valor_causa": 153510255.87,
       "alerta_entrada": true
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 694,
-      "entradas_mes": 7,
+      "andamento": 695,
+      "entradas_mes": 8,
       "saidas_mes": 12,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 142508360.32,
+      "valor_causa": 142530278.93,
       "alerta_entrada": true
     },
     {
@@ -8520,6 +8562,16 @@
       "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
     },
     {
+      "numero_processo": "0012308-03.2026.5.15.0006",
+      "cliente": "EMBRAER",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
+    },
+    {
+      "numero_processo": "0025930-52.2026.5.24.0022",
+      "cliente": "HERINGER",
+      "profissional": "Bianca Bolanhi Camacho(BBO)"
+    },
+    {
       "numero_processo": "0001361-63.2026.5.23.0038",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
@@ -8553,6 +8605,16 @@
       "numero_processo": "0011291-78.2026.5.15.0119",
       "cliente": "PILKINGTON (NSG)",
       "profissional": "Bruno Tanganelli Farah(BTF)"
+    },
+    {
+      "numero_processo": "0012575-05.2026.5.15.0093",
+      "cliente": "ROBERT BOSCH",
+      "profissional": "André Alessandro de Paula(AAP)"
+    },
+    {
+      "numero_processo": "0012789-15.2026.5.15.0022",
+      "cliente": "SYNGENTA PROTEÇÃO DE",
+      "profissional": "Giulia Vendramini Milani(GVM)"
     },
     {
       "numero_processo": "0012653-18.2026.5.15.0022",
