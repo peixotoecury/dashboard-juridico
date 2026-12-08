@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-08T16:45:21",
+  "atualizado_em": "2026-12-08T17:00:20",
   "kpis": {
-    "total_andamento": 8001,
+    "total_andamento": 8000,
     "entradas_hoje": 20,
     "saidas_hoje": 9,
     "entradas_ontem": 15,
@@ -10,7 +10,7 @@
     "saidas_mes": 54,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 216,
-    "valor_causa_total": 2001177831.04,
+    "valor_causa_total": 2001123406.09,
     "saldo_mes": 75
   },
   "serie_diaria": [
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2201,
-      "entradas_mes": 49,
+      "andamento": 2202,
+      "entradas_mes": 50,
       "saidas_mes": 19,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 491933863.55
+      "valor_causa": 492107794.83
     },
     {
       "nome": "Grupo E1",
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 882,
+      "andamento": 881,
       "entradas_mes": 9,
       "saidas_mes": 3,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 11,
-      "valor_causa": 257474466.76
+      "valor_causa": 257420041.81
     },
     {
       "nome": "Grupo B2",
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 360,
-      "entradas_mes": 15,
+      "andamento": 361,
+      "entradas_mes": 16,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
-      "valor_causa": 203845695.06
+      "valor_causa": 204651035.37
     },
     {
       "nome": "Grupo C2",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 16,
-      "entradas_mes": 10,
+      "andamento": 14,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6713898.4
+      "valor_causa": 5734626.81
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6067,
+      "andamento": 6066,
       "entradas_mes": 78,
       "saidas_mes": 39,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 172,
-      "valor_causa": 1580289580.6
+      "valor_causa": 1580235155.65
     },
     {
       "nome": "MG",
@@ -691,21 +691,21 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 459,
-      "entradas_mes": 12,
+      "andamento": 460,
+      "entradas_mes": 13,
       "saidas_mes": 3,
       "entradas_mes_anterior": 69,
       "saidas_mes_anterior": 6,
-      "valor_causa": 106903969.64
+      "valor_causa": 107077900.92
     },
     {
       "nome": "Instrução",
-      "andamento": 3239,
-      "entradas_mes": 114,
+      "andamento": 3238,
+      "entradas_mes": 113,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 70,
-      "valor_causa": 1022706306.06
+      "valor_causa": 1022532374.78
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2935,
+      "andamento": 2934,
       "entradas_mes": 0,
       "saidas_mes": 13,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 686472979.26
+      "valor_causa": 686418554.31
     },
     {
       "nome": "Execução",
@@ -740,12 +740,12 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E2",
-      "andamento": 188,
-      "entradas_mes": 3,
+      "andamento": 189,
+      "entradas_mes": 4,
       "saidas_mes": 1,
       "entradas_mes_anterior": 31,
       "saidas_mes_anterior": 3,
-      "valor_causa": 46750554.92
+      "valor_causa": 46924486.2
     },
     {
       "fase": "Ajuizamento",
@@ -1010,12 +1010,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 223,
-      "entradas_mes": 14,
+      "andamento": 224,
+      "entradas_mes": 15,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125062283.13
+      "valor_causa": 125867623.44
     },
     {
       "fase": "Instrução",
@@ -1059,16 +1059,6 @@
     },
     {
       "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 13,
-      "entradas_mes": 10,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5736933.13
-    },
-    {
-      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1076,6 +1066,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
+    },
+    {
+      "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 11,
+      "entradas_mes": 8,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4757661.54
     },
     {
       "fase": "Instrução",
@@ -1250,12 +1250,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B3",
-      "andamento": 282,
+      "andamento": 281,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 2,
-      "valor_causa": 78116529.43
+      "valor_causa": 78062104.48
     },
     {
       "fase": "Recurso",
@@ -1543,12 +1543,12 @@
     },
     {
       "nome": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 250,
+      "andamento": 249,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128799042.69
+      "valor_causa": 128744617.74
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
@@ -1861,12 +1861,12 @@
     },
     {
       "nome": "LP BENS",
-      "andamento": 250,
+      "andamento": 249,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128799042.69,
+      "valor_causa": 128744617.74,
       "alerta_entrada": false
     },
     {
@@ -2437,12 +2437,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "LP BENS",
-      "andamento": 250,
+      "andamento": 249,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128799042.69,
+      "valor_causa": 128744617.74,
       "alerta_entrada": false
     },
     {
@@ -2569,12 +2569,12 @@
     {
       "grupo": "Grupo C1",
       "cliente": "TELEFONICA BRASIL",
-      "andamento": 215,
-      "entradas_mes": 8,
+      "andamento": 216,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
-      "valor_causa": 176498785.01,
+      "valor_causa": 177304125.32,
       "alerta_entrada": true
     },
     {
@@ -3317,12 +3317,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM SALITRE",
-      "andamento": 176,
-      "entradas_mes": 8,
+      "andamento": 177,
+      "entradas_mes": 9,
       "saidas_mes": 3,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
-      "valor_causa": 40780206.63,
+      "valor_causa": 40954137.91,
       "alerta_entrada": true
     },
     {
@@ -3866,28 +3866,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "EUROCHEM SALITRE",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 539468.54,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 3429817.31,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "PILKINGTON (NSG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3895,6 +3873,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 74835.23,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "EUROCHEM SALITRE",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 365537.26,
       "alerta_entrada": false
     },
     {
@@ -3917,6 +3906,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2624477.0,
       "alerta_entrada": false
     },
     {
@@ -4250,12 +4250,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 250,
+      "andamento": 249,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128799042.69
+      "valor_causa": 128744617.74
     },
     {
       "grupo": "Grupo B3",
@@ -4330,12 +4330,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Vinicius da Silva Cerqueira(VSI)",
-      "andamento": 48,
-      "entradas_mes": 3,
+      "andamento": 49,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 43457467.07
+      "valor_causa": 44262807.38
     },
     {
       "grupo": "Grupo C1",
@@ -4600,12 +4600,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 296,
-      "entradas_mes": 1,
+      "andamento": 297,
+      "entradas_mes": 2,
       "saidas_mes": 2,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 6,
-      "valor_causa": 153965703.34
+      "valor_causa": 154139634.62
     },
     {
       "grupo": "Grupo E2",
@@ -4719,16 +4719,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 435518.36
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4736,16 +4726,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 231080.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Rafael Yepez do Lago(RYL)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 150000.0
     },
     {
       "grupo": "Sem grupo",
@@ -4759,16 +4739,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Vinicius da Silva Cerqueira(VSI)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 805340.31
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Lucas Willott Pereira(LWP)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4776,6 +4746,26 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 103950.18
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 261587.08
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Rafael Yepez do Lago(RYL)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 150000.0
     },
     {
       "grupo": "Sem grupo",
@@ -6962,12 +6952,12 @@
     {
       "estado": "SP",
       "cliente": "LP BENS",
-      "andamento": 250,
+      "andamento": 249,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128799042.69
+      "valor_causa": 128744617.74
     },
     {
       "estado": "SP",
@@ -8404,11 +8394,6 @@
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
     {
-      "numero_processo": "0011578-94.2026.5.03.0080",
-      "cliente": "EUROCHEM SALITRE",
-      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
-    },
-    {
       "numero_processo": "0011597-03.2026.5.03.0080",
       "cliente": "EUROCHEM SALITRE",
       "profissional": "Lucas Willott Pereira(LWP)"
@@ -8457,11 +8442,6 @@
       "numero_processo": "1002002-86.2026.5.02.0048",
       "cliente": "TELEFONICA BRASIL",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
-    },
-    {
-      "numero_processo": "1000196-37.2023.5.02.0075",
-      "cliente": "TELEFONICA BRASIL",
-      "profissional": "Vinicius da Silva Cerqueira(VSI)"
     }
   ]
 }
