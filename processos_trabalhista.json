@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-08T11:45:19",
+  "atualizado_em": "2026-12-08T12:00:26",
   "kpis": {
-    "total_andamento": 7985,
+    "total_andamento": 7986,
     "entradas_hoje": 0,
     "saidas_hoje": 2,
-    "entradas_ontem": 8,
+    "entradas_ontem": 9,
     "saidas_ontem": 11,
-    "entradas_mes": 102,
+    "entradas_mes": 103,
     "saidas_mes": 46,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 215,
-    "valor_causa_total": 1996762870.75,
-    "saldo_mes": 56
+    "valor_causa_total": 1997105415.92,
+    "saldo_mes": 57
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-07",
-      "entradas": 8,
+      "entradas": 9,
       "saidas": 11
     },
     {
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 17,
-      "entradas_mes": 11,
+      "andamento": 18,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5755029.06
+      "valor_causa": 6097574.23
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6055,
-      "entradas_mes": 61,
+      "andamento": 6056,
+      "entradas_mes": 62,
       "saidas_mes": 37,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 171,
-      "valor_causa": 1577231887.52
+      "valor_causa": 1577574432.69
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3222,
-      "entradas_mes": 94,
+      "andamento": 3223,
+      "entradas_mes": 95,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1019004154.94
+      "valor_causa": 1019346700.11
     },
     {
       "nome": "Sentença",
@@ -1060,12 +1060,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 14,
-      "entradas_mes": 11,
+      "andamento": 15,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4778063.79
+      "valor_causa": 5120608.96
     },
     {
       "fase": "Instrução",
@@ -1440,7 +1440,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 8,
-      "valor_causa": 65402790.67
+      "valor_causa": 65420935.84
     },
     {
       "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
@@ -1476,7 +1476,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 1,
-      "valor_causa": 111333215.93
+      "valor_causa": 111657615.93
     },
     {
       "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
@@ -1525,8 +1525,8 @@
     },
     {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 254,
-      "entradas_mes": 11,
+      "andamento": 255,
+      "entradas_mes": 12,
       "saidas_mes": 4,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 15,
@@ -1766,13 +1766,13 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 58,
-      "valor_causa": 347492205.66,
+      "valor_causa": 347510350.83,
       "alerta_entrada": false
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 769,
-      "entradas_mes": 13,
+      "andamento": 770,
+      "entradas_mes": 14,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
@@ -1806,7 +1806,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
-      "valor_causa": 218449823.11,
+      "valor_causa": 218774223.11,
       "alerta_entrada": true
     },
     {
@@ -3850,8 +3850,19 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2750815.82,
+      "valor_causa": 3075215.82,
       "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 150000.0,
+      "alerta_entrada": false
     },
     {
       "grupo": "Sem grupo",
@@ -3872,7 +3883,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 557531.38,
+      "valor_causa": 575676.55,
       "alerta_entrada": false
     },
     {
@@ -3895,17 +3906,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 150000.0,
       "alerta_entrada": false
     },
     {
@@ -4738,17 +4738,27 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Beatriz Santiago de Souza(BSO)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 18145.17
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Rafael Camargo Felisbino(RCF)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
+      "valor_causa": 324400.0
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Beatriz Santiago de Souza(BSO)",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
@@ -6866,7 +6876,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 57,
-      "valor_causa": 335862085.87
+      "valor_causa": 335880231.04
     },
     {
       "estado": "SP",
@@ -6891,8 +6901,8 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 431,
-      "entradas_mes": 9,
+      "andamento": 432,
+      "entradas_mes": 10,
       "saidas_mes": 1,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
@@ -6936,7 +6946,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
-      "valor_causa": 187188313.79
+      "valor_causa": 187512713.79
     },
     {
       "estado": "SP",
@@ -8282,8 +8292,8 @@
   "clientes_com_alerta": [
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 769,
-      "entradas_mes": 13,
+      "andamento": 770,
+      "entradas_mes": 14,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
@@ -8317,7 +8327,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
-      "valor_causa": 218449823.11,
+      "valor_causa": 218774223.11,
       "alerta_entrada": true
     },
     {
@@ -8356,6 +8366,11 @@
       "numero_processo": "0010831-96.2014.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Yepez do Lago(RYL)"
+    },
+    {
+      "numero_processo": "0014110-20.2026.5.15.0076",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)"
     },
     {
       "numero_processo": "0012584-53.2026.5.15.0032",
