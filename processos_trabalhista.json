@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-08T15:15:22",
+  "atualizado_em": "2026-12-08T15:30:24",
   "kpis": {
-    "total_andamento": 8007,
+    "total_andamento": 8006,
     "entradas_hoje": 19,
-    "saidas_hoje": 4,
+    "saidas_hoje": 5,
     "entradas_ontem": 15,
     "saidas_ontem": 11,
     "entradas_mes": 128,
-    "saidas_mes": 49,
+    "saidas_mes": 50,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 216,
     "valor_causa_total": 2003159078.71,
-    "saldo_mes": 79
+    "saldo_mes": 78
   },
   "serie_diaria": [
     {
@@ -312,15 +312,15 @@
     {
       "data": "2026-12-08",
       "entradas": 19,
-      "saidas": 4
+      "saidas": 5
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2199,
+      "andamento": 2198,
       "entradas_mes": 43,
-      "saidas_mes": 15,
+      "saidas_mes": 16,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
       "valor_causa": 491064328.09
@@ -354,12 +354,12 @@
     },
     {
       "nome": "Grupo B2",
-      "andamento": 768,
-      "entradas_mes": 10,
+      "andamento": 769,
+      "entradas_mes": 11,
       "saidas_mes": 3,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
-      "valor_causa": 154923723.92
+      "valor_causa": 155515656.99
     },
     {
       "nome": "Grupo C1",
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 33,
-      "entradas_mes": 27,
+      "andamento": 32,
+      "entradas_mes": 26,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 11870724.08
+      "valor_causa": 11278791.01
     },
     {
       "nome": "Grupo A1",
@@ -527,9 +527,9 @@
     },
     {
       "nome": "MT",
-      "andamento": 71,
+      "andamento": 70,
       "entradas_mes": 5,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
       "valor_causa": 13300466.58
@@ -718,9 +718,9 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2938,
+      "andamento": 2937,
       "entradas_mes": 0,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
       "valor_causa": 686568904.81
@@ -1020,12 +1020,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B2",
-      "andamento": 172,
-      "entradas_mes": 10,
+      "andamento": 173,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 1,
-      "valor_causa": 55508569.18
+      "valor_causa": 56100502.25
     },
     {
       "fase": "Instrução",
@@ -1060,12 +1060,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 30,
-      "entradas_mes": 27,
+      "andamento": 29,
+      "entradas_mes": 26,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 10893758.81
+      "valor_causa": 10301825.74
     },
     {
       "fase": "Instrução",
@@ -1230,9 +1230,9 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E2",
-      "andamento": 603,
+      "andamento": 602,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 6,
       "valor_causa": 187501817.77
@@ -1390,9 +1390,9 @@
     },
     {
       "nome": "Rafael Yepez do Lago(RYL)",
-      "andamento": 423,
+      "andamento": 422,
       "entradas_mes": 10,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
       "valor_causa": 58450680.5
@@ -1929,16 +1929,6 @@
       "alerta_entrada": false
     },
     {
-      "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 104,
-      "entradas_mes": 7,
-      "saidas_mes": 2,
-      "entradas_mes_anterior": 4,
-      "saidas_mes_anterior": 2,
-      "valor_causa": 9392824.11,
-      "alerta_entrada": true
-    },
-    {
       "nome": "T4F ENTRETENIMENTO",
       "andamento": 103,
       "entradas_mes": 0,
@@ -1947,6 +1937,16 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 11570516.27,
       "alerta_entrada": false
+    },
+    {
+      "nome": "EUROCHEM FTO MATRIZ",
+      "andamento": 103,
+      "entradas_mes": 7,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 4,
+      "saidas_mes_anterior": 2,
+      "valor_causa": 9392824.11,
+      "alerta_entrada": true
     },
     {
       "nome": "INPASA SINOP",
@@ -2413,12 +2413,12 @@
     {
       "grupo": "Grupo B2",
       "cliente": "EMBRAER",
-      "andamento": 745,
-      "entradas_mes": 10,
+      "andamento": 746,
+      "entradas_mes": 11,
       "saidas_mes": 3,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
-      "valor_causa": 152858056.13,
+      "valor_causa": 153449989.2,
       "alerta_entrada": true
     },
     {
@@ -3337,9 +3337,9 @@
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 104,
+      "andamento": 103,
       "entradas_mes": 7,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 9392824.11,
@@ -3930,17 +3930,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "EMBRAER",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 652199.74,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3959,6 +3948,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 26752.93,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 60266.67,
       "alerta_entrada": false
     },
     {
@@ -4284,12 +4284,12 @@
     {
       "grupo": "Grupo B2",
       "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
-      "andamento": 187,
-      "entradas_mes": 4,
+      "andamento": 188,
+      "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
-      "valor_causa": 47200404.51
+      "valor_causa": 47792337.58
     },
     {
       "grupo": "Grupo B2",
@@ -4644,9 +4644,9 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Yepez do Lago(RYL)",
-      "andamento": 421,
+      "andamento": 420,
       "entradas_mes": 8,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
       "valor_causa": 58273927.57
@@ -4833,16 +4833,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 652199.74
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Lucas Willott Pereira(LWP)",
       "andamento": 2,
       "entradas_mes": 2,
@@ -4900,6 +4890,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 50650.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 60266.67
     },
     {
       "grupo": "Sem grupo",
@@ -5996,9 +5996,9 @@
     {
       "estado": "MT",
       "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 11,
+      "andamento": 10,
       "entradas_mes": 2,
-      "saidas_mes": 0,
+      "saidas_mes": 1,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1086217.89
@@ -8507,9 +8507,9 @@
     },
     {
       "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 104,
+      "andamento": 103,
       "entradas_mes": 7,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 9392824.11,
@@ -8589,11 +8589,6 @@
     },
     {
       "numero_processo": "0013495-28.2026.5.15.0109",
-      "cliente": "EMBRAER",
-      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
-    },
-    {
-      "numero_processo": "0012308-03.2026.5.15.0006",
       "cliente": "EMBRAER",
       "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
     },
