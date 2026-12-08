@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-07T20:00:20",
+  "atualizado_em": "2026-12-08T08:00:21",
   "kpis": {
     "total_andamento": 7981,
-    "entradas_hoje": 2,
-    "saidas_hoje": 11,
-    "entradas_ontem": 0,
-    "saidas_ontem": 0,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 2,
+    "saidas_ontem": 11,
     "entradas_mes": 96,
     "saidas_mes": 44,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 52
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-09",
-      "entradas": 6,
-      "saidas": 3
-    },
     {
       "data": "2026-10-10",
       "entradas": 0,
@@ -313,6 +308,11 @@
       "data": "2026-12-07",
       "entradas": 2,
       "saidas": 11
+    },
+    {
+      "data": "2026-12-08",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -455,7 +455,7 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6050,
+      "andamento": 6051,
       "entradas_mes": 55,
       "saidas_mes": 35,
       "entradas_mes_anterior": 450,
@@ -536,7 +536,7 @@
     },
     {
       "nome": "—",
-      "andamento": 62,
+      "andamento": 61,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3219,
+      "andamento": 3217,
       "entradas_mes": 88,
       "saidas_mes": 12,
       "entradas_mes_anterior": 413,
       "saidas_mes_anterior": 69,
-      "valor_causa": 1019226022.15
+      "valor_causa": 1018454394.23
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2935,
+      "andamento": 2936,
       "entradas_mes": 0,
       "saidas_mes": 10,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 685797276.89
+      "valor_causa": 686568904.81
     },
     {
       "nome": "Execução",
@@ -735,7 +735,7 @@
       "valor_causa": 147851022.08
     }
   ],
-  "por_fase_outras": 404,
+  "por_fase_outras": 405,
   "por_fase_grupo": [
     {
       "fase": "Ajuizamento",
@@ -970,12 +970,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 928,
+      "andamento": 927,
       "entradas_mes": 39,
       "saidas_mes": 6,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 197081568.95
+      "valor_causa": 196309941.03
     },
     {
       "fase": "Instrução",
@@ -1080,7 +1080,7 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo A1",
-      "andamento": 4,
+      "andamento": 3,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
@@ -1160,7 +1160,7 @@
     {
       "fase": "Outras",
       "grupo": "Grupo A1",
-      "andamento": 17,
+      "andamento": 18,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
@@ -1230,12 +1230,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E2",
-      "andamento": 602,
+      "andamento": 603,
       "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 6,
-      "valor_causa": 186730189.85
+      "valor_causa": 187501817.77
     },
     {
       "fase": "Recurso",
@@ -1897,7 +1897,7 @@
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
       "valor_causa": 40764377.44,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "SYNGENTA SEEDS NIDER",
@@ -3312,7 +3312,7 @@
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
       "valor_causa": 40764377.44,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo E2",
@@ -6829,7 +6829,7 @@
     {
       "estado": "SP",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 590,
+      "andamento": 591,
       "entradas_mes": 2,
       "saidas_mes": 10,
       "entradas_mes_anterior": 15,
@@ -8208,16 +8208,6 @@
     },
     {
       "estado": "—",
-      "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
-    },
-    {
-      "estado": "—",
       "cliente": "BRIDGESTONE",
       "andamento": 1,
       "entradas_mes": 0,
@@ -8286,16 +8276,6 @@
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
       "valor_causa": 71779225.86,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "EUROCHEM SALITRE",
-      "andamento": 177,
-      "entradas_mes": 7,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 18,
-      "saidas_mes_anterior": 7,
-      "valor_causa": 40764377.44,
       "alerta_entrada": true
     },
     {
