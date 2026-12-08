@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-08T17:00:20",
+  "atualizado_em": "2026-12-08T17:15:22",
   "kpis": {
-    "total_andamento": 8000,
+    "total_andamento": 7999,
     "entradas_hoje": 20,
     "saidas_hoje": 9,
     "entradas_ontem": 15,
@@ -10,7 +10,7 @@
     "saidas_mes": 54,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 216,
-    "valor_causa_total": 2001123406.09,
+    "valor_causa_total": 2000421052.94,
     "saldo_mes": 75
   },
   "serie_diaria": [
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2202,
-      "entradas_mes": 50,
+      "andamento": 2203,
+      "entradas_mes": 51,
       "saidas_mes": 19,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 492107794.83
+      "valor_causa": 492153209.55
     },
     {
       "nome": "Grupo E1",
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 881,
+      "andamento": 880,
       "entradas_mes": 9,
       "saidas_mes": 3,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 11,
-      "valor_causa": 257420041.81
+      "valor_causa": 256717688.66
     },
     {
       "nome": "Grupo B2",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 14,
-      "entradas_mes": 8,
+      "andamento": 13,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5734626.81
+      "valor_causa": 5689212.09
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6066,
+      "andamento": 6065,
       "entradas_mes": 78,
       "saidas_mes": 39,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 172,
-      "valor_causa": 1580235155.65
+      "valor_causa": 1579532802.5
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3238,
+      "andamento": 3237,
       "entradas_mes": 113,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 70,
-      "valor_causa": 1022532374.78
+      "valor_causa": 1021830021.63
     },
     {
       "nome": "Sentença",
@@ -970,12 +970,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 933,
-      "entradas_mes": 46,
+      "andamento": 934,
+      "entradas_mes": 47,
       "saidas_mes": 7,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 196616901.52
+      "valor_causa": 196662316.24
     },
     {
       "fase": "Instrução",
@@ -990,12 +990,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 430,
+      "andamento": 429,
       "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 279,
       "saidas_mes_anterior": 1,
-      "valor_causa": 158965527.48
+      "valor_causa": 158263174.33
     },
     {
       "fase": "Instrução",
@@ -1070,12 +1070,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 11,
-      "entradas_mes": 8,
+      "andamento": 10,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4757661.54
+      "valor_causa": 4712246.82
     },
     {
       "fase": "Instrução",
@@ -1542,15 +1542,6 @@
       "valor_causa": 48002664.06
     },
     {
-      "nome": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 249,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 252,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 128744617.74
-    },
-    {
       "nome": "Paloma da Silva Santos(PSI)",
       "andamento": 248,
       "entradas_mes": 3,
@@ -1558,6 +1549,15 @@
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 18,
       "valor_causa": 56951684.77
+    },
+    {
+      "nome": "Bruna do Nascimento Andrade(BNA)",
+      "andamento": 248,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 252,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 128042264.59
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
@@ -1861,12 +1861,12 @@
     },
     {
       "nome": "LP BENS",
-      "andamento": 249,
+      "andamento": 248,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128744617.74,
+      "valor_causa": 128042264.59,
       "alerta_entrada": false
     },
     {
@@ -2437,12 +2437,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "LP BENS",
-      "andamento": 249,
+      "andamento": 248,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128744617.74,
+      "valor_causa": 128042264.59,
       "alerta_entrada": false
     },
     {
@@ -3350,12 +3350,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "PILKINGTON (NSG)",
-      "andamento": 75,
-      "entradas_mes": 0,
+      "andamento": 76,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 12150305.53,
+      "valor_causa": 12195720.25,
       "alerta_entrada": false
     },
     {
@@ -3866,17 +3866,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "PILKINGTON (NSG)",
-      "andamento": 2,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 74835.23,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "EUROCHEM SALITRE",
       "andamento": 2,
       "entradas_mes": 2,
@@ -3939,6 +3928,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 596026.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "PILKINGTON (NSG)",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 29420.51,
       "alerta_entrada": false
     },
     {
@@ -4250,12 +4250,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 249,
+      "andamento": 248,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128744617.74
+      "valor_causa": 128042264.59
     },
     {
       "grupo": "Grupo B3",
@@ -4640,12 +4640,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 104,
-      "entradas_mes": 6,
+      "andamento": 105,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 13840123.83
+      "valor_causa": 13885538.55
     },
     {
       "grupo": "Grupo E2",
@@ -4706,16 +4706,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 976965.27
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 753537.79
     },
     {
       "grupo": "Sem grupo",
@@ -4786,6 +4776,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 708123.07
     },
     {
       "grupo": "Sem grupo",
@@ -6952,12 +6952,12 @@
     {
       "estado": "SP",
       "cliente": "LP BENS",
-      "andamento": 249,
+      "andamento": 248,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 128744617.74
+      "valor_causa": 128042264.59
     },
     {
       "estado": "SP",
@@ -8422,11 +8422,6 @@
       "numero_processo": "1000731-54.2021.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
-    },
-    {
-      "numero_processo": "0011425-08.2026.5.15.0119",
-      "cliente": "PILKINGTON (NSG)",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
     {
       "numero_processo": "0011291-78.2026.5.15.0119",
