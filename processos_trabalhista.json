@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-08T15:45:22",
+  "atualizado_em": "2026-12-08T16:00:21",
   "kpis": {
-    "total_andamento": 8006,
+    "total_andamento": 8005,
     "entradas_hoje": 20,
-    "saidas_hoje": 6,
+    "saidas_hoje": 7,
     "entradas_ontem": 15,
     "saidas_ontem": 11,
     "entradas_mes": 129,
-    "saidas_mes": 51,
+    "saidas_mes": 52,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 216,
-    "valor_causa_total": 2003728078.71,
-    "saldo_mes": 78
+    "valor_causa_total": 2003648633.16,
+    "saldo_mes": 77
   },
   "serie_diaria": [
     {
@@ -312,45 +312,45 @@
     {
       "data": "2026-12-08",
       "entradas": 20,
-      "saidas": 6
+      "saidas": 7
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2199,
+      "andamento": 2198,
       "entradas_mes": 45,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 491257992.07
+      "valor_causa": 491178546.52
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1762,
-      "entradas_mes": 18,
+      "andamento": 1763,
+      "entradas_mes": 19,
       "saidas_mes": 23,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 310191459.02
+      "valor_causa": 310257735.9
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1400,
-      "entradas_mes": 10,
+      "andamento": 1401,
+      "entradas_mes": 11,
       "saidas_mes": 4,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346232958.76
+      "valor_causa": 346251343.16
     },
     {
       "nome": "Grupo B3",
-      "andamento": 883,
-      "entradas_mes": 8,
+      "andamento": 884,
+      "entradas_mes": 9,
       "saidas_mes": 3,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 11,
-      "valor_causa": 259768843.98
+      "valor_causa": 259848843.98
     },
     {
       "nome": "Grupo B2",
@@ -408,12 +408,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 29,
-      "entradas_mes": 23,
+      "andamento": 26,
+      "entradas_mes": 20,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 11311581.86
+      "valor_causa": 11146920.58
     },
     {
       "nome": "Grupo A2",
@@ -464,12 +464,12 @@
     },
     {
       "nome": "MG",
-      "andamento": 567,
+      "andamento": 566,
       "entradas_mes": 19,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 143285271.1
+      "valor_causa": 143205825.55
     },
     {
       "nome": "PR",
@@ -691,21 +691,21 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 457,
-      "entradas_mes": 8,
+      "andamento": 458,
+      "entradas_mes": 9,
       "saidas_mes": 2,
       "entradas_mes_anterior": 69,
       "saidas_mes_anterior": 6,
-      "valor_causa": 106160405.54
+      "valor_causa": 106240405.54
     },
     {
       "nome": "Instrução",
-      "andamento": 3245,
-      "entradas_mes": 118,
+      "andamento": 3244,
+      "entradas_mes": 117,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 70,
-      "valor_causa": 1025904192.28
+      "valor_causa": 1025824192.28
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2936,
+      "andamento": 2935,
       "entradas_mes": 0,
-      "saidas_mes": 12,
+      "saidas_mes": 13,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 686568904.81
+      "valor_causa": 686489459.26
     },
     {
       "nome": "Execução",
@@ -819,6 +819,16 @@
     },
     {
       "fase": "Ajuizamento",
+      "grupo": "Grupo B3",
+      "andamento": 3,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 140000.0
+    },
+    {
+      "fase": "Ajuizamento",
       "grupo": "Grupo A2",
       "andamento": 2,
       "entradas_mes": 0,
@@ -826,16 +836,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
-    },
-    {
-      "fase": "Ajuizamento",
-      "grupo": "Grupo B3",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 60000.0
     },
     {
       "fase": "Ajuizamento",
@@ -980,12 +980,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 721,
-      "entradas_mes": 8,
+      "andamento": 722,
+      "entradas_mes": 9,
       "saidas_mes": 5,
       "entradas_mes_anterior": 23,
       "saidas_mes_anterior": 27,
-      "valor_causa": 158678347.34
+      "valor_causa": 158744624.22
     },
     {
       "fase": "Instrução",
@@ -1000,12 +1000,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 391,
-      "entradas_mes": 10,
+      "andamento": 392,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 145409557.68
+      "valor_causa": 145427942.08
     },
     {
       "fase": "Instrução",
@@ -1060,12 +1060,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 26,
-      "entradas_mes": 23,
+      "andamento": 23,
+      "entradas_mes": 20,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 10334616.59
+      "valor_causa": 10169955.31
     },
     {
       "fase": "Instrução",
@@ -1230,12 +1230,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E2",
-      "andamento": 601,
+      "andamento": 600,
       "entradas_mes": 0,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 6,
-      "valor_causa": 187501817.77
+      "valor_causa": 187422372.22
     },
     {
       "fase": "Recurso",
@@ -1381,12 +1381,12 @@
   "por_profissional": [
     {
       "nome": "Lucas Willott Pereira(LWP)",
-      "andamento": 425,
+      "andamento": 424,
       "entradas_mes": 10,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 12,
-      "valor_causa": 49578568.57
+      "valor_causa": 49499123.02
     },
     {
       "nome": "Rafael Yepez do Lago(RYL)",
@@ -1570,12 +1570,12 @@
     },
     {
       "nome": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 225,
-      "entradas_mes": 0,
+      "andamento": 226,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 5,
-      "valor_causa": 40219073.09
+      "valor_causa": 40285349.97
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
@@ -1729,15 +1729,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 334512.23
-    },
-    {
-      "nome": "Luiz Vicente de Carvalho(LVC)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 66276.88
     },
     {
       "nome": "Vinicius da Silva Cerqueira(VSI) ; Antonio Carlos Aguiar(ACA)",
@@ -1940,12 +1931,12 @@
     },
     {
       "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 103,
+      "andamento": 102,
       "entradas_mes": 7,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 9392824.11,
+      "valor_causa": 9313378.56,
       "alerta_entrada": true
     },
     {
@@ -2402,12 +2393,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1400,
-      "entradas_mes": 10,
+      "andamento": 1401,
+      "entradas_mes": 11,
       "saidas_mes": 4,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346232958.76,
+      "valor_causa": 346251343.16,
       "alerta_entrada": false
     },
     {
@@ -2435,12 +2426,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 291,
-      "entradas_mes": 8,
+      "andamento": 292,
+      "entradas_mes": 9,
       "saidas_mes": 2,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 44309219.26,
+      "valor_causa": 44389219.26,
       "alerta_entrada": false
     },
     {
@@ -3062,12 +3053,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 260,
-      "entradas_mes": 1,
+      "andamento": 261,
+      "entradas_mes": 2,
       "saidas_mes": 1,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 24031923.07,
+      "valor_causa": 24098199.95,
       "alerta_entrada": false
     },
     {
@@ -3337,12 +3328,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 103,
+      "andamento": 102,
       "entradas_mes": 7,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 9392824.11,
+      "valor_causa": 9313378.56,
       "alerta_entrada": true
     },
     {
@@ -3864,17 +3855,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 835617.98,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "TELEFONICA BRASIL",
       "andamento": 4,
       "entradas_mes": 4,
@@ -3894,6 +3874,17 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 435674.74,
       "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 817233.58,
+      "alerta_entrada": true
     },
     {
       "grupo": "Sem grupo",
@@ -3974,17 +3965,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 80000.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "ROBERT BOSCH",
       "andamento": 1,
       "entradas_mes": 1,
@@ -3992,17 +3972,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 132509.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "MAHLE METAL - SBC",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 66276.88,
       "alerta_entrada": false
     },
     {
@@ -4204,12 +4173,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 241,
-      "entradas_mes": 1,
+      "andamento": 242,
+      "entradas_mes": 2,
       "saidas_mes": 2,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 0,
-      "valor_causa": 59189056.61
+      "valor_causa": 59207441.01
     },
     {
       "grupo": "Grupo B1",
@@ -4304,12 +4273,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 404,
-      "entradas_mes": 7,
+      "andamento": 405,
+      "entradas_mes": 8,
       "saidas_mes": 2,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 78313983.05
+      "valor_causa": 78393983.05
     },
     {
       "grupo": "Grupo B3",
@@ -4544,12 +4513,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 225,
-      "entradas_mes": 0,
+      "andamento": 226,
+      "entradas_mes": 1,
       "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 5,
-      "valor_causa": 40219073.09
+      "valor_causa": 40285349.97
     },
     {
       "grupo": "Grupo E1",
@@ -4634,12 +4603,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Lucas Willott Pereira(LWP)",
-      "andamento": 423,
+      "andamento": 422,
       "entradas_mes": 9,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 12,
-      "valor_causa": 49296080.31
+      "valor_causa": 49216634.76
     },
     {
       "grupo": "Grupo E2",
@@ -4763,16 +4732,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 784967.38
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 3,
       "entradas_mes": 2,
@@ -4843,6 +4802,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Guilherme Silva Morimoto(GSM)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 766582.98
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Juliana Perucci (JPE)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4860,16 +4829,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 60266.67
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 80000.0
     },
     {
       "grupo": "Sem grupo",
@@ -4900,16 +4859,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 103950.18
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Luiz Vicente de Carvalho(LVC)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 66276.88
     },
     {
       "grupo": "Sem grupo",
@@ -5605,16 +5554,6 @@
     },
     {
       "estado": "MG",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 25,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 1506625.47
-    },
-    {
-      "estado": "MG",
       "cliente": "LOCALIZA RENT A CAR",
       "andamento": 24,
       "entradas_mes": 0,
@@ -5622,6 +5561,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "MG",
+      "cliente": "EUROCHEM FTO MATRIZ",
+      "andamento": 24,
+      "entradas_mes": 2,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 1427179.92
     },
     {
       "estado": "MG",
@@ -8487,12 +8436,12 @@
     },
     {
       "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 103,
+      "andamento": 102,
       "entradas_mes": 7,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 9392824.11,
+      "valor_causa": 9313378.56,
       "alerta_entrada": true
     },
     {
@@ -8518,11 +8467,6 @@
       "profissional": "Rafael Yepez do Lago(RYL)"
     },
     {
-      "numero_processo": "1002439-36.2026.5.02.0434",
-      "cliente": "BRIDGESTONE",
-      "profissional": "Guilherme Silva Morimoto(GSM)"
-    },
-    {
       "numero_processo": "0012637-68.2026.5.15.0053",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
@@ -8536,11 +8480,6 @@
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
-    },
-    {
-      "numero_processo": "1001878-81.2026.5.02.0411",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
       "numero_processo": "0001860-75.2026.5.07.0011",
@@ -8596,11 +8535,6 @@
       "numero_processo": "0012455-28.2026.5.15.0071",
       "cliente": "MAHLE METAL - MOGI",
       "profissional": "Paloma da Silva Santos(PSI)"
-    },
-    {
-      "numero_processo": "1002045-30.2026.5.02.0466",
-      "cliente": "MAHLE METAL - SBC",
-      "profissional": "Luiz Vicente de Carvalho(LVC)"
     },
     {
       "numero_processo": "1001047-77.2015.5.02.0521",
