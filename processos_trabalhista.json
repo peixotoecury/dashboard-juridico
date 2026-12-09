@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "2026-12-09T10:30:26",
+  "atualizado_em": "2026-12-09T10:45:20",
   "kpis": {
     "total_andamento": 7979,
-    "entradas_hoje": 2,
-    "saidas_hoje": 9,
+    "entradas_hoje": 5,
+    "saidas_hoje": 11,
     "entradas_ontem": 20,
     "saidas_ontem": 9,
-    "entradas_mes": 131,
-    "saidas_mes": 63,
+    "entradas_mes": 133,
+    "saidas_mes": 65,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 216,
-    "valor_causa_total": 1991480991.66,
+    "valor_causa_total": 1992429939.57,
     "saldo_mes": 68
   },
   "serie_diaria": [
@@ -276,7 +276,7 @@
     },
     {
       "data": "2026-12-02",
-      "entradas": 13,
+      "entradas": 12,
       "saidas": 8
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "data": "2026-12-09",
-      "entradas": 2,
-      "saidas": 9
+      "entradas": 5,
+      "saidas": 11
     }
   ],
   "por_grupo": [
@@ -336,12 +336,12 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1394,
-      "entradas_mes": 13,
-      "saidas_mes": 13,
+      "andamento": 1391,
+      "entradas_mes": 12,
+      "saidas_mes": 15,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 345628200.66
+      "valor_causa": 345497017.23
     },
     {
       "nome": "Grupo B3",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 13,
-      "entradas_mes": 7,
+      "andamento": 16,
+      "entradas_mes": 10,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5497415.64
+      "valor_causa": 6577546.98
     },
     {
       "nome": "Sócios",
@@ -456,20 +456,20 @@
     {
       "nome": "SP",
       "andamento": 6046,
-      "entradas_mes": 80,
-      "saidas_mes": 47,
+      "entradas_mes": 82,
+      "saidas_mes": 49,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 172,
-      "valor_causa": 1570629837.9
+      "valor_causa": 1571523164.1
     },
     {
       "nome": "MG",
-      "andamento": 565,
-      "entradas_mes": 19,
+      "andamento": 566,
+      "entradas_mes": 20,
       "saidas_mes": 5,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 143168728.87
+      "valor_causa": 143224350.58
     },
     {
       "nome": "PR",
@@ -563,8 +563,8 @@
     },
     {
       "nome": "SC",
-      "andamento": 42,
-      "entradas_mes": 1,
+      "andamento": 41,
+      "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3225,
-      "entradas_mes": 115,
-      "saidas_mes": 15,
+      "andamento": 3226,
+      "entradas_mes": 117,
+      "saidas_mes": 16,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 70,
-      "valor_causa": 1013442299.35
+      "valor_causa": 1014400430.69
     },
     {
       "nome": "Sentença",
@@ -727,12 +727,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 937,
+      "andamento": 936,
       "entradas_mes": 0,
-      "saidas_mes": 13,
+      "saidas_mes": 14,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 147202889.06
+      "valor_causa": 147193705.63
     }
   ],
   "por_fase_outras": 405,
@@ -890,12 +890,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo B1",
-      "andamento": 163,
+      "andamento": 162,
       "entradas_mes": 0,
-      "saidas_mes": 5,
+      "saidas_mes": 6,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 17,
-      "valor_causa": 25079744.85
+      "valor_causa": 25070561.42
     },
     {
       "fase": "Execução",
@@ -1000,12 +1000,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 393,
-      "entradas_mes": 13,
-      "saidas_mes": 2,
+      "andamento": 391,
+      "entradas_mes": 12,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 145357138.58
+      "valor_causa": 145235138.58
     },
     {
       "fase": "Instrução",
@@ -1059,6 +1059,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 13,
+      "entradas_mes": 10,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5600581.71
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1066,16 +1076,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 10,
-      "entradas_mes": 7,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4520450.37
     },
     {
       "fase": "Instrução",
@@ -1399,12 +1399,12 @@
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
-      "andamento": 399,
-      "entradas_mes": 5,
+      "andamento": 400,
+      "entradas_mes": 6,
       "saidas_mes": 9,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 34,
-      "valor_causa": 64125350.79
+      "valor_causa": 64180972.5
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
@@ -1489,21 +1489,21 @@
     },
     {
       "nome": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 280,
+      "andamento": 278,
       "entradas_mes": 3,
-      "saidas_mes": 4,
+      "saidas_mes": 6,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 15,
-      "valor_causa": 99349674.39
+      "valor_causa": 99218490.96
     },
     {
       "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
-      "andamento": 277,
-      "entradas_mes": 6,
+      "andamento": 278,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 1,
-      "valor_causa": 69361993.37
+      "valor_causa": 70004685.37
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
@@ -1543,12 +1543,12 @@
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
-      "andamento": 249,
-      "entradas_mes": 4,
+      "andamento": 250,
+      "entradas_mes": 5,
       "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 18,
-      "valor_causa": 57124425.58
+      "valor_causa": 57506243.21
     },
     {
       "nome": "Bruna do Nascimento Andrade(BNA)",
@@ -1579,8 +1579,8 @@
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 202,
-      "entradas_mes": 3,
+      "andamento": 201,
+      "entradas_mes": 2,
       "saidas_mes": 4,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 16,
@@ -1761,12 +1761,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1396,
-      "entradas_mes": 15,
-      "saidas_mes": 13,
+      "andamento": 1393,
+      "entradas_mes": 14,
+      "saidas_mes": 15,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346185732.04,
+      "valor_causa": 346054548.61,
       "alerta_entrada": false
     },
     {
@@ -1791,12 +1791,12 @@
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 695,
-      "entradas_mes": 9,
+      "andamento": 696,
+      "entradas_mes": 10,
       "saidas_mes": 13,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 142930079.43,
+      "valor_causa": 142985701.14,
       "alerta_entrada": true
     },
     {
@@ -1811,12 +1811,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 349,
-      "entradas_mes": 5,
+      "andamento": 350,
+      "entradas_mes": 6,
       "saidas_mes": 3,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 71951966.67,
+      "valor_causa": 72333784.3,
       "alerta_entrada": true
     },
     {
@@ -1921,12 +1921,12 @@
     },
     {
       "nome": "T4F ENTRETENIMENTO",
-      "andamento": 103,
-      "entradas_mes": 0,
+      "andamento": 104,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 11570516.27,
+      "valor_causa": 12213208.27,
       "alerta_entrada": false
     },
     {
@@ -2393,12 +2393,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1394,
-      "entradas_mes": 13,
-      "saidas_mes": 13,
+      "andamento": 1391,
+      "entradas_mes": 12,
+      "saidas_mes": 15,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 345628200.66,
+      "valor_causa": 345497017.23,
       "alerta_entrada": false
     },
     {
@@ -3867,12 +3867,23 @@
     {
       "grupo": "Sem grupo",
       "cliente": "MAHLE METAL - MOGI",
+      "andamento": 3,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1150584.44,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "SYNGENTA PROTEÇÃO DE",
       "andamento": 2,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 768766.81,
+      "valor_causa": 101699.31,
       "alerta_entrada": false
     },
     {
@@ -3932,6 +3943,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "T4F ENTRETENIMENTO",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 642692.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "PILKINGTON (NSG)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -3939,17 +3961,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 29420.51,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 46077.6,
       "alerta_entrada": false
     },
     {
@@ -4120,12 +4131,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 280,
+      "andamento": 278,
       "entradas_mes": 3,
-      "saidas_mes": 4,
+      "saidas_mes": 6,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 15,
-      "valor_causa": 99349674.39
+      "valor_causa": 99218490.96
     },
     {
       "grupo": "Grupo B1",
@@ -4170,8 +4181,8 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 40,
-      "entradas_mes": 1,
+      "andamento": 39,
+      "entradas_mes": 0,
       "saidas_mes": 1,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 14,
@@ -4700,12 +4711,22 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 4,
+      "andamento": 5,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1531523.71
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Giulia Vendramini Milani(GVM)",
+      "andamento": 2,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1149706.08
+      "valor_causa": 101699.31
     },
     {
       "grupo": "Sem grupo",
@@ -4749,6 +4770,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 642692.0
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Bruno Tanganelli Farah(BTF)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4756,16 +4787,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 29420.51
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Giulia Vendramini Milani(GVM)",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 46077.6
     },
     {
       "grupo": "Sem grupo",
@@ -5452,12 +5473,12 @@
     {
       "estado": "MG",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 30,
-      "entradas_mes": 1,
+      "andamento": 31,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
-      "valor_causa": 2921559.75
+      "valor_causa": 2977181.46
     },
     {
       "estado": "MG",
@@ -6711,16 +6732,6 @@
     },
     {
       "estado": "SC",
-      "cliente": "BRIDGESTONE",
-      "andamento": 5,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2945577.15
-    },
-    {
-      "estado": "SC",
       "cliente": "TELEFONICA BRASIL",
       "andamento": 4,
       "entradas_mes": 0,
@@ -6738,6 +6749,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 142000.0
+    },
+    {
+      "estado": "SC",
+      "cliente": "BRIDGESTONE",
+      "andamento": 4,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2945577.15
     },
     {
       "estado": "SC",
@@ -6852,12 +6873,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1371,
+      "andamento": 1369,
       "entradas_mes": 14,
-      "saidas_mes": 12,
+      "saidas_mes": 14,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 334592708.93
+      "valor_causa": 334461525.5
     },
     {
       "estado": "SP",
@@ -6892,12 +6913,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 348,
-      "entradas_mes": 4,
+      "andamento": 349,
+      "entradas_mes": 5,
       "saidas_mes": 3,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 23,
-      "valor_causa": 71944270.54
+      "valor_causa": 72326088.17
     },
     {
       "estado": "SP",
@@ -6972,12 +6993,12 @@
     {
       "estado": "SP",
       "cliente": "T4F ENTRETENIMENTO",
-      "andamento": 82,
-      "entradas_mes": 0,
+      "andamento": 83,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 9772654.64
+      "valor_causa": 10415346.64
     },
     {
       "estado": "SP",
@@ -8293,12 +8314,12 @@
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 695,
-      "entradas_mes": 9,
+      "andamento": 696,
+      "entradas_mes": 10,
       "saidas_mes": 13,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 142930079.43,
+      "valor_causa": 142985701.14,
       "alerta_entrada": true
     },
     {
@@ -8313,12 +8334,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 349,
-      "entradas_mes": 5,
+      "andamento": 350,
+      "entradas_mes": 6,
       "saidas_mes": 3,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 71951966.67,
+      "valor_causa": 72333784.3,
       "alerta_entrada": true
     },
     {
@@ -8399,6 +8420,11 @@
       "profissional": "Paloma da Silva Santos(PSI)"
     },
     {
+      "numero_processo": "0012663-12.2026.5.15.0071",
+      "cliente": "MAHLE METAL - MOGI",
+      "profissional": "Paloma da Silva Santos(PSI)"
+    },
+    {
       "numero_processo": "0012455-28.2026.5.15.0071",
       "cliente": "MAHLE METAL - MOGI",
       "profissional": "Paloma da Silva Santos(PSI)"
@@ -8419,9 +8445,19 @@
       "profissional": "Bruno Tanganelli Farah(BTF)"
     },
     {
+      "numero_processo": "0012145-42.2026.5.03.0043",
+      "cliente": "SYNGENTA PROTEÇÃO DE",
+      "profissional": "Giulia Vendramini Milani(GVM)"
+    },
+    {
       "numero_processo": "0012653-18.2026.5.15.0022",
       "cliente": "SYNGENTA PROTEÇÃO DE",
       "profissional": "Giulia Vendramini Milani(GVM)"
+    },
+    {
+      "numero_processo": "1001914-59.2026.5.02.0012",
+      "cliente": "T4F ENTRETENIMENTO",
+      "profissional": "Anna Carolina Balbino Gatti Baani(ANB)"
     },
     {
       "numero_processo": "1002002-86.2026.5.02.0048",
