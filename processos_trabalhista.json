@@ -1,24 +1,19 @@
 {
-  "atualizado_em": "2026-12-08T20:00:20",
+  "atualizado_em": "2026-12-09T08:00:21",
   "kpis": {
-    "total_andamento": 7994,
-    "entradas_hoje": 20,
-    "saidas_hoje": 9,
-    "entradas_ontem": 15,
-    "saidas_ontem": 11,
+    "total_andamento": 7986,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 20,
+    "saidas_ontem": 9,
     "entradas_mes": 129,
     "saidas_mes": 54,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 216,
-    "valor_causa_total": 1997967413.82,
+    "valor_causa_total": 1992190095.55,
     "saldo_mes": 75
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-10",
-      "entradas": 0,
-      "saidas": 5
-    },
     {
       "data": "2026-10-11",
       "entradas": 0,
@@ -313,6 +308,11 @@
       "data": "2026-12-08",
       "entradas": 20,
       "saidas": 9
+    },
+    {
+      "data": "2026-12-09",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 875,
+      "andamento": 867,
       "entradas_mes": 9,
       "saidas_mes": 3,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 11,
-      "valor_causa": 254264049.54
+      "valor_causa": 248486731.27
     },
     {
       "nome": "Grupo B2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6060,
+      "andamento": 6052,
       "entradas_mes": 78,
       "saidas_mes": 39,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 172,
-      "valor_causa": 1577079163.38
+      "valor_causa": 1571301845.11
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3232,
+      "andamento": 3224,
       "entradas_mes": 113,
       "saidas_mes": 13,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 70,
-      "valor_causa": 1019376382.51
+      "valor_causa": 1013599064.24
     },
     {
       "nome": "Sentença",
@@ -990,12 +990,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 424,
+      "andamento": 416,
       "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 279,
       "saidas_mes_anterior": 1,
-      "valor_causa": 155809535.21
+      "valor_causa": 150032216.94
     },
     {
       "fase": "Instrução",
@@ -1552,12 +1552,12 @@
     },
     {
       "nome": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 243,
+      "andamento": 235,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125588625.47
+      "valor_causa": 119811307.2
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
@@ -1817,7 +1817,7 @@
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
       "valor_causa": 71779225.86,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "HERINGER",
@@ -1861,12 +1861,12 @@
     },
     {
       "nome": "LP BENS",
-      "andamento": 243,
+      "andamento": 235,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125588625.47,
+      "valor_causa": 119811307.2,
       "alerta_entrada": false
     },
     {
@@ -2437,12 +2437,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "LP BENS",
-      "andamento": 243,
+      "andamento": 235,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125588625.47,
+      "valor_causa": 119811307.2,
       "alerta_entrada": false
     },
     {
@@ -4239,12 +4239,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 243,
+      "andamento": 235,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125588625.47
+      "valor_causa": 119811307.2
     },
     {
       "grupo": "Grupo B3",
@@ -6921,12 +6921,12 @@
     {
       "estado": "SP",
       "cliente": "LP BENS",
-      "andamento": 243,
+      "andamento": 235,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125588625.47
+      "valor_causa": 119811307.2
     },
     {
       "estado": "SP",
@@ -8288,16 +8288,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
       "valor_causa": 222717760.06,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "MAHLE METAL - MOGI",
-      "andamento": 348,
-      "entradas_mes": 4,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 24,
-      "valor_causa": 71779225.86,
       "alerta_entrada": true
     },
     {
