@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T11:15:21",
+  "atualizado_em": "2026-12-10T11:30:21",
   "kpis": {
     "total_andamento": 7968,
     "entradas_hoje": 8,
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2203,
-      "entradas_mes": 52,
+      "andamento": 2204,
+      "entradas_mes": 53,
       "saidas_mes": 20,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 492386237.81
+      "valor_causa": 492513272.32
     },
     {
       "nome": "Grupo E1",
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 363,
-      "entradas_mes": 18,
+      "andamento": 364,
+      "entradas_mes": 19,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
-      "valor_causa": 204651035.37
+      "valor_causa": 205874093.37
     },
     {
       "nome": "Grupo C2",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 15,
-      "entradas_mes": 9,
+      "andamento": 13,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6798494.92
+      "valor_causa": 5448402.41
     },
     {
       "nome": "Sócios",
@@ -970,12 +970,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 935,
-      "entradas_mes": 49,
+      "andamento": 936,
+      "entradas_mes": 50,
       "saidas_mes": 8,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 197027853.5
+      "valor_causa": 197154888.01
     },
     {
       "fase": "Instrução",
@@ -1010,12 +1010,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 226,
-      "entradas_mes": 17,
+      "andamento": 227,
+      "entradas_mes": 18,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
-      "valor_causa": 125867623.44
+      "valor_causa": 127090681.44
     },
     {
       "fase": "Instrução",
@@ -1070,12 +1070,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 12,
-      "entradas_mes": 9,
+      "andamento": 10,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5821529.65
+      "valor_causa": 4471437.14
     },
     {
       "fase": "Instrução",
@@ -2569,12 +2569,12 @@
     {
       "grupo": "Grupo C1",
       "cliente": "TELEFONICA BRASIL",
-      "andamento": 217,
-      "entradas_mes": 10,
+      "andamento": 218,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
-      "valor_causa": 177304125.32,
+      "valor_causa": 178527183.32,
       "alerta_entrada": true
     },
     {
@@ -3350,12 +3350,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 95,
-      "entradas_mes": 11,
+      "andamento": 96,
+      "entradas_mes": 12,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 17608299.51,
+      "valor_causa": 17735334.02,
       "alerta_entrada": false
     },
     {
@@ -3866,28 +3866,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 893360.04,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 3847535.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "BRIDGESTONE",
       "andamento": 2,
       "entradas_mes": 2,
@@ -3895,6 +3873,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 624056.5,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 766325.53,
       "alerta_entrada": false
     },
     {
@@ -3917,6 +3906,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2624477.0,
       "alerta_entrada": false
     },
     {
@@ -4299,12 +4299,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 149,
-      "entradas_mes": 5,
+      "andamento": 150,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 122013981.74
+      "valor_causa": 123237039.74
     },
     {
       "grupo": "Grupo C1",
@@ -4629,12 +4629,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 105,
-      "entradas_mes": 7,
+      "andamento": 106,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 13885538.55
+      "valor_causa": 14012573.06
     },
     {
       "grupo": "Grupo E2",
@@ -4688,16 +4688,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 893360.04
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 3,
       "entradas_mes": 0,
@@ -4708,13 +4698,13 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
       "andamento": 2,
       "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 3847535.0
+      "valor_causa": 766325.53
     },
     {
       "grupo": "Sem grupo",
@@ -4725,6 +4715,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 231080.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2624477.0
     },
     {
       "grupo": "Sem grupo",
@@ -8388,11 +8388,6 @@
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
     {
-      "numero_processo": "0001367-73.2026.5.23.0037",
-      "cliente": "INPASA SINOP",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
-    },
-    {
       "numero_processo": "0012597-25.2026.5.15.0041",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
@@ -8429,11 +8424,6 @@
     },
     {
       "numero_processo": "1002002-86.2026.5.02.0048",
-      "cliente": "TELEFONICA BRASIL",
-      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
-    },
-    {
-      "numero_processo": "1002070-06.2026.5.02.0058",
       "cliente": "TELEFONICA BRASIL",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
     }
