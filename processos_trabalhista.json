@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T11:00:24",
+  "atualizado_em": "2026-12-10T11:15:21",
   "kpis": {
     "total_andamento": 7968,
     "entradas_hoje": 8,
@@ -336,12 +336,12 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1394,
-      "entradas_mes": 17,
+      "andamento": 1395,
+      "entradas_mes": 18,
       "saidas_mes": 17,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 345995607.48
+      "valor_causa": 346005607.48
     },
     {
       "nome": "Grupo B3",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 16,
-      "entradas_mes": 10,
+      "andamento": 15,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6808494.92
+      "valor_causa": 6798494.92
     },
     {
       "nome": "Sócios",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3222,
+      "andamento": 3221,
       "entradas_mes": 131,
       "saidas_mes": 20,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 71,
-      "valor_causa": 1012404277.13
+      "valor_causa": 1012338553.68
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2926,
+      "andamento": 2927,
       "entradas_mes": 0,
       "saidas_mes": 20,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 685425720.38
+      "valor_causa": 685491443.83
     },
     {
       "nome": "Execução",
@@ -980,12 +980,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 725,
+      "andamento": 724,
       "entradas_mes": 12,
       "saidas_mes": 5,
       "entradas_mes_anterior": 23,
       "saidas_mes_anterior": 27,
-      "valor_causa": 159354804.37
+      "valor_causa": 159289080.92
     },
     {
       "fase": "Instrução",
@@ -1000,12 +1000,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 395,
-      "entradas_mes": 17,
+      "andamento": 396,
+      "entradas_mes": 18,
       "saidas_mes": 4,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 145812728.83
+      "valor_causa": 145822728.83
     },
     {
       "fase": "Instrução",
@@ -1059,16 +1059,6 @@
     },
     {
       "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 13,
-      "entradas_mes": 10,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5831529.65
-    },
-    {
-      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1076,6 +1066,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
+    },
+    {
+      "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 12,
+      "entradas_mes": 9,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5821529.65
     },
     {
       "fase": "Instrução",
@@ -1220,12 +1220,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 710,
+      "andamento": 711,
       "entradas_mes": 0,
       "saidas_mes": 7,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 31,
-      "valor_causa": 107800425.08
+      "valor_causa": 107866148.53
     },
     {
       "fase": "Recurso",
@@ -2393,12 +2393,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1394,
-      "entradas_mes": 17,
+      "andamento": 1395,
+      "entradas_mes": 18,
       "saidas_mes": 17,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 345995607.48,
+      "valor_causa": 346005607.48,
       "alerta_entrada": false
     },
     {
@@ -3866,17 +3866,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 634056.5,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "INPASA SINOP",
       "andamento": 3,
       "entradas_mes": 3,
@@ -3895,6 +3884,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 3847535.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 624056.5,
       "alerta_entrada": false
     },
     {
@@ -4109,12 +4109,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 277,
-      "entradas_mes": 4,
+      "andamento": 278,
+      "entradas_mes": 5,
       "saidas_mes": 8,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 15,
-      "valor_causa": 99254430.51
+      "valor_causa": 99264430.51
     },
     {
       "grupo": "Grupo B1",
@@ -4735,16 +4735,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 150000.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 10000.0
     },
     {
       "grupo": "Sem grupo",
@@ -8376,11 +8366,6 @@
       "numero_processo": "0010831-96.2014.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Yepez do Lago(RYL)"
-    },
-    {
-      "numero_processo": "1002260-11.2026.5.02.0432",
-      "cliente": "BRIDGESTONE",
-      "profissional": "Rafael Rocha Ferreira(RFE)"
     },
     {
       "numero_processo": "0012623-58.2026.5.15.0094",
