@@ -1,24 +1,19 @@
 {
-  "atualizado_em": "2026-12-09T20:00:23",
+  "atualizado_em": "2026-12-10T08:00:27",
   "kpis": {
-    "total_andamento": 7962,
-    "entradas_hoje": 10,
-    "saidas_hoje": 18,
-    "entradas_ontem": 20,
-    "saidas_ontem": 9,
+    "total_andamento": 7960,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 10,
+    "saidas_ontem": 20,
     "entradas_mes": 138,
-    "saidas_mes": 72,
+    "saidas_mes": 74,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 1988505982.15,
-    "saldo_mes": 66
+    "valor_causa_total": 1988465157.15,
+    "saldo_mes": 64
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-11",
-      "entradas": 0,
-      "saidas": 2
-    },
     {
       "data": "2026-10-12",
       "entradas": 0,
@@ -312,7 +307,12 @@
     {
       "data": "2026-12-09",
       "entradas": 10,
-      "saidas": 18
+      "saidas": 20
+    },
+    {
+      "data": "2026-12-10",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -327,12 +327,12 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1762,
+      "andamento": 1761,
       "entradas_mes": 22,
-      "saidas_mes": 26,
+      "saidas_mes": 27,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 310354433.48
+      "valor_causa": 310313608.48
     },
     {
       "nome": "Grupo B1",
@@ -345,9 +345,9 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 854,
+      "andamento": 853,
       "entradas_mes": 10,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 12,
       "valor_causa": 245249920.01
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6031,
+      "andamento": 6030,
       "entradas_mes": 87,
-      "saidas_mes": 55,
+      "saidas_mes": 56,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1567600206.68
+      "valor_causa": 1567559381.68
     },
     {
       "nome": "MG",
@@ -482,9 +482,9 @@
     },
     {
       "nome": "RS",
-      "andamento": 243,
+      "andamento": 242,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
       "valor_causa": 60000385.94
@@ -700,9 +700,9 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3214,
+      "andamento": 3213,
       "entradas_mes": 122,
-      "saidas_mes": 19,
+      "saidas_mes": 20,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 71,
       "valor_causa": 1010987475.84
@@ -727,12 +727,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 936,
+      "andamento": 935,
       "entradas_mes": 0,
-      "saidas_mes": 14,
+      "saidas_mes": 15,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 147193705.63
+      "valor_causa": 147152880.63
     }
   ],
   "por_fase_outras": 404,
@@ -880,12 +880,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 192,
+      "andamento": 191,
       "entradas_mes": 0,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 17,
-      "valor_causa": 22030046.82
+      "valor_causa": 21989221.82
     },
     {
       "fase": "Execução",
@@ -990,9 +990,9 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 403,
+      "andamento": 402,
       "entradas_mes": 9,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 279,
       "saidas_mes_anterior": 2,
       "valor_causa": 146795405.68
@@ -1390,9 +1390,9 @@
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 405,
+      "andamento": 404,
       "entradas_mes": 8,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
       "valor_causa": 78393983.05
@@ -1552,12 +1552,12 @@
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 229,
+      "andamento": 228,
       "entradas_mes": 5,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
-      "valor_causa": 30662729.53
+      "valor_causa": 30621904.53
     },
     {
       "nome": "Vinícius Ronchi Arruda(VRO)",
@@ -1767,7 +1767,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346442097.02,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "BP BIOENERGIA",
@@ -1811,12 +1811,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 350,
+      "andamento": 349,
       "entradas_mes": 6,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72333784.3,
+      "valor_causa": 72292959.3,
       "alerta_entrada": true
     },
     {
@@ -1911,9 +1911,9 @@
     },
     {
       "nome": "CBC MONTENEGRO",
-      "andamento": 138,
+      "andamento": 137,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
       "valor_causa": 36230426.24,
@@ -1947,7 +1947,7 @@
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
       "valor_causa": 18316422.58,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "WHIRLPOOL S.A.",
@@ -2448,9 +2448,9 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC MONTENEGRO",
-      "andamento": 138,
+      "andamento": 137,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
       "valor_causa": 36230426.24,
@@ -3042,12 +3042,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 349,
+      "andamento": 348,
       "entradas_mes": 6,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 24,
-      "valor_causa": 71737758.3,
+      "valor_causa": 71696933.3,
       "alerta_entrada": true
     },
     {
@@ -3345,7 +3345,7 @@
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
       "valor_causa": 17608299.51,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo E2",
@@ -4229,9 +4229,9 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 405,
+      "andamento": 404,
       "entradas_mes": 8,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
       "valor_causa": 78393983.05
@@ -4459,12 +4459,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 229,
+      "andamento": 228,
       "entradas_mes": 5,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
-      "valor_causa": 30662729.53
+      "valor_causa": 30621904.53
     },
     {
       "grupo": "Grupo E1",
@@ -6501,9 +6501,9 @@
     {
       "estado": "RS",
       "cliente": "CBC MONTENEGRO",
-      "andamento": 121,
+      "andamento": 120,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
       "valor_causa": 32310531.64
@@ -6861,12 +6861,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 349,
+      "andamento": 348,
       "entradas_mes": 5,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 23,
-      "valor_causa": 72326088.17
+      "valor_causa": 72285263.17
     },
     {
       "estado": "SP",
@@ -8241,16 +8241,6 @@
   ],
   "clientes_com_alerta": [
     {
-      "nome": "BRIDGESTONE",
-      "andamento": 1395,
-      "entradas_mes": 18,
-      "saidas_mes": 17,
-      "entradas_mes_anterior": 39,
-      "saidas_mes_anterior": 59,
-      "valor_causa": 346442097.02,
-      "alerta_entrada": true
-    },
-    {
       "nome": "BP BIOENERGIA",
       "andamento": 770,
       "entradas_mes": 14,
@@ -8292,12 +8282,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 350,
+      "andamento": 349,
       "entradas_mes": 6,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72333784.3,
+      "valor_causa": 72292959.3,
       "alerta_entrada": true
     },
     {
@@ -8328,16 +8318,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 9313378.56,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "INPASA SINOP",
-      "andamento": 96,
-      "entradas_mes": 12,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 24,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 18316422.58,
       "alerta_entrada": true
     }
   ],
