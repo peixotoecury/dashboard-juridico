@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-11T10:15:21",
+  "atualizado_em": "2026-12-11T10:30:22",
   "kpis": {
-    "total_andamento": 7966,
-    "entradas_hoje": 0,
+    "total_andamento": 7968,
+    "entradas_hoje": 2,
     "saidas_hoje": 4,
     "entradas_ontem": 13,
     "saidas_ontem": 3,
-    "entradas_mes": 151,
+    "entradas_mes": 153,
     "saidas_mes": 81,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 1994110982.99,
-    "saldo_mes": 70
+    "valor_causa_total": 1994216101.93,
+    "saldo_mes": 72
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-11",
-      "entradas": 0,
+      "entradas": 2,
       "saidas": 4
     }
   ],
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 13,
-      "entradas_mes": 7,
+      "andamento": 15,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 10086928.65
+      "valor_causa": 10192047.59
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6034,
-      "entradas_mes": 94,
+      "andamento": 6036,
+      "entradas_mes": 96,
       "saidas_mes": 59,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1568593335.99
+      "valor_causa": 1568698454.93
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3215,
-      "entradas_mes": 136,
+      "andamento": 3216,
+      "entradas_mes": 138,
       "saidas_mes": 23,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 71,
-      "valor_causa": 1014794467.82
+      "valor_causa": 1014577280.02
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2932,
+      "andamento": 2933,
       "entradas_mes": 0,
       "saidas_mes": 21,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 687906936.58
+      "valor_causa": 688229243.32
     },
     {
       "nome": "Execução",
@@ -1000,12 +1000,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 395,
+      "andamento": 394,
       "entradas_mes": 19,
       "saidas_mes": 4,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 144227976.21
+      "valor_causa": 143905669.47
     },
     {
       "fase": "Instrução",
@@ -1070,12 +1070,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 10,
-      "entradas_mes": 7,
+      "andamento": 12,
+      "entradas_mes": 9,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 9109963.38
+      "valor_causa": 9215082.32
     },
     {
       "fase": "Instrução",
@@ -1210,12 +1210,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 828,
+      "andamento": 829,
       "entradas_mes": 0,
       "saidas_mes": 6,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 24,
-      "valor_causa": 174631359.22
+      "valor_causa": 174953665.96
     },
     {
       "fase": "Recurso",
@@ -1417,12 +1417,12 @@
     },
     {
       "nome": "Lucas Willott Pereira(LWP)",
-      "andamento": 353,
-      "entradas_mes": 6,
+      "andamento": 355,
+      "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 12,
-      "valor_causa": 37625348.24
+      "valor_causa": 37730467.18
     },
     {
       "nome": "Joice Ramos Miranda(JRM)",
@@ -1761,22 +1761,22 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1398,
-      "entradas_mes": 21,
+      "andamento": 1399,
+      "entradas_mes": 22,
       "saidas_mes": 17,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346629663.98,
-      "alerta_entrada": false
+      "valor_causa": 346679663.98,
+      "alerta_entrada": true
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 773,
-      "entradas_mes": 17,
+      "andamento": 774,
+      "entradas_mes": 18,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 225870575.07,
+      "valor_causa": 225925694.01,
       "alerta_entrada": true
     },
     {
@@ -3867,12 +3867,23 @@
     {
       "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4498118.94,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
       "andamento": 2,
       "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4443000.0,
+      "valor_causa": 607531.38,
       "alerta_entrada": false
     },
     {
@@ -3961,17 +3972,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 557531.38,
       "alerta_entrada": false
     },
     {
@@ -4706,6 +4706,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 976965.27
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Lucas Willott Pereira(LWP)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 105118.94
     },
     {
       "grupo": "Sem grupo",
@@ -6842,12 +6852,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1374,
-      "entradas_mes": 21,
+      "andamento": 1375,
+      "entradas_mes": 22,
       "saidas_mes": 16,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 335036640.87
+      "valor_causa": 335086640.87
     },
     {
       "estado": "SP",
@@ -6872,12 +6882,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 432,
-      "entradas_mes": 10,
+      "andamento": 433,
+      "entradas_mes": 11,
       "saidas_mes": 1,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 107485190.76
+      "valor_causa": 107540309.7
     },
     {
       "estado": "SP",
@@ -8272,13 +8282,23 @@
   ],
   "clientes_com_alerta": [
     {
+      "nome": "BRIDGESTONE",
+      "andamento": 1399,
+      "entradas_mes": 22,
+      "saidas_mes": 17,
+      "entradas_mes_anterior": 39,
+      "saidas_mes_anterior": 59,
+      "valor_causa": 346679663.98,
+      "alerta_entrada": true
+    },
+    {
       "nome": "BP BIOENERGIA",
-      "andamento": 773,
-      "entradas_mes": 17,
+      "andamento": 774,
+      "entradas_mes": 18,
       "saidas_mes": 2,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 225870575.07,
+      "valor_causa": 225925694.01,
       "alerta_entrada": true
     },
     {
@@ -8364,6 +8384,11 @@
   ],
   "sem_grupo_processos": [
     {
+      "numero_processo": "0013021-82.2026.5.15.0133",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Lucas Willott Pereira(LWP)"
+    },
+    {
       "numero_processo": "0010831-96.2014.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Yepez do Lago(RYL)"
@@ -8372,6 +8397,11 @@
       "numero_processo": "0001030-61.2026.5.18.0122",
       "cliente": "BP BIOENERGIA",
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "1002479-24.2026.5.02.0432",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Lucas Willott Pereira(LWP)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
