@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-11T13:30:20",
+  "atualizado_em": "2026-12-11T13:45:19",
   "kpis": {
-    "total_andamento": 7964,
+    "total_andamento": 7962,
     "entradas_hoje": 6,
-    "saidas_hoje": 12,
+    "saidas_hoje": 14,
     "entradas_ontem": 13,
     "saidas_ontem": 3,
     "entradas_mes": 157,
-    "saidas_mes": 89,
+    "saidas_mes": 91,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 1994318546.63,
-    "saldo_mes": 68
+    "valor_causa_total": 1994208278.93,
+    "saldo_mes": 66
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-11",
       "entradas": 6,
-      "saidas": 12
+      "saidas": 14
     }
   ],
   "por_grupo": [
@@ -327,12 +327,12 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1755,
+      "andamento": 1753,
       "entradas_mes": 23,
-      "saidas_mes": 34,
+      "saidas_mes": 36,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 310009033.34
+      "valor_causa": 309898765.64
     },
     {
       "nome": "Grupo B1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6031,
+      "andamento": 6029,
       "entradas_mes": 98,
-      "saidas_mes": 66,
+      "saidas_mes": 68,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1568416454.5
+      "valor_causa": 1568306186.8
     },
     {
       "nome": "MG",
@@ -718,21 +718,21 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2938,
+      "andamento": 2937,
       "entradas_mes": 0,
-      "saidas_mes": 21,
+      "saidas_mes": 22,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 64,
-      "valor_causa": 690869028.22
+      "valor_causa": 690815906.92
     },
     {
       "nome": "Execução",
-      "andamento": 929,
+      "andamento": 928,
       "entradas_mes": 0,
-      "saidas_mes": 22,
+      "saidas_mes": 23,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 146459670.71
+      "valor_causa": 146402524.31
     }
   ],
   "por_fase_outras": 406,
@@ -880,12 +880,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 187,
+      "andamento": 186,
       "entradas_mes": 0,
-      "saidas_mes": 9,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 17,
-      "valor_causa": 21709769.87
+      "valor_causa": 21652623.47
     },
     {
       "fase": "Execução",
@@ -1220,12 +1220,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 716,
+      "andamento": 715,
       "entradas_mes": 0,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 31,
-      "valor_causa": 108861516.73
+      "valor_causa": 108808395.43
     },
     {
       "fase": "Recurso",
@@ -1552,21 +1552,21 @@
     },
     {
       "nome": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 225,
+      "andamento": 224,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 5,
-      "valor_causa": 40285349.97
+      "valor_causa": 40232228.67
     },
     {
       "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 224,
+      "andamento": 223,
       "entradas_mes": 5,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
-      "valor_causa": 30342452.58
+      "valor_causa": 30285306.18
     },
     {
       "nome": "Bruna do Nascimento Andrade(BNA)",
@@ -1851,12 +1851,12 @@
     },
     {
       "nome": "MAHLE METAL - SBC",
-      "andamento": 257,
+      "andamento": 255,
       "entradas_mes": 2,
-      "saidas_mes": 5,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 23818748.0,
+      "valor_causa": 23708480.3,
       "alerta_entrada": false
     },
     {
@@ -3064,12 +3064,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 257,
+      "andamento": 255,
       "entradas_mes": 2,
-      "saidas_mes": 5,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 23818748.0,
+      "valor_causa": 23708480.3,
       "alerta_entrada": false
     },
     {
@@ -4470,22 +4470,22 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 225,
+      "andamento": 224,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 5,
-      "valor_causa": 40285349.97
+      "valor_causa": 40232228.67
     },
     {
       "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 224,
+      "andamento": 223,
       "entradas_mes": 5,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
-      "valor_causa": 30342452.58
+      "valor_causa": 30285306.18
     },
     {
       "grupo": "Grupo E1",
@@ -6952,12 +6952,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 257,
+      "andamento": 255,
       "entradas_mes": 2,
-      "saidas_mes": 5,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 23818748.0
+      "valor_causa": 23708480.3
     },
     {
       "estado": "SP",
