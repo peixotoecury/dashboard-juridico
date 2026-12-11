@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-11T16:00:20",
+  "atualizado_em": "2026-12-11T16:15:20",
   "kpis": {
-    "total_andamento": 7963,
-    "entradas_hoje": 7,
+    "total_andamento": 8025,
+    "entradas_hoje": 69,
     "saidas_hoje": 14,
     "entradas_ontem": 13,
     "saidas_ontem": 3,
-    "entradas_mes": 158,
+    "entradas_mes": 220,
     "saidas_mes": 91,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 1994208278.93,
-    "saldo_mes": 67
+    "valor_causa_total": 2016575376.45,
+    "saldo_mes": 129
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-11",
-      "entradas": 7,
+      "entradas": 69,
       "saidas": 14
     }
   ],
@@ -398,6 +398,15 @@
       "valor_causa": 135074103.84
     },
     {
+      "nome": "Sem grupo",
+      "andamento": 73,
+      "entradas_mes": 67,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 27690772.35
+    },
+    {
       "nome": "Grupo A1",
       "andamento": 29,
       "entradas_mes": 0,
@@ -414,15 +423,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 2,
       "valor_causa": 10695821.76
-    },
-    {
-      "nome": "Sem grupo",
-      "andamento": 11,
-      "entradas_mes": 5,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5323674.83
     },
     {
       "nome": "Sócios",
@@ -455,39 +455,39 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6029,
-      "entradas_mes": 98,
+      "andamento": 6067,
+      "entradas_mes": 136,
       "saidas_mes": 68,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1568306186.8
+      "valor_causa": 1579612361.07
     },
     {
       "nome": "MG",
-      "andamento": 565,
-      "entradas_mes": 23,
+      "andamento": 566,
+      "entradas_mes": 24,
       "saidas_mes": 8,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 143525848.1
+      "valor_causa": 144194108.8
     },
     {
       "nome": "PR",
-      "andamento": 257,
-      "entradas_mes": 3,
+      "andamento": 262,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 6,
-      "valor_causa": 53739175.49
+      "valor_causa": 54711722.08
     },
     {
       "nome": "RS",
-      "andamento": 241,
-      "entradas_mes": 0,
+      "andamento": 245,
+      "entradas_mes": 4,
       "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
-      "valor_causa": 59759232.75
+      "valor_causa": 61355472.41
     },
     {
       "nome": "MS",
@@ -500,12 +500,12 @@
     },
     {
       "nome": "RJ",
-      "andamento": 115,
-      "entradas_mes": 1,
+      "andamento": 116,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 9344227.25
+      "valor_causa": 9456194.85
     },
     {
       "nome": "GO",
@@ -553,6 +553,15 @@
       "valor_causa": 8243128.51
     },
     {
+      "nome": "SC",
+      "andamento": 43,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 15099346.1
+    },
+    {
       "nome": "TO",
       "andamento": 43,
       "entradas_mes": 1,
@@ -562,31 +571,22 @@
       "valor_causa": 17716870.49
     },
     {
-      "nome": "SC",
-      "andamento": 41,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 13942813.72
-    },
-    {
-      "nome": "ES",
-      "andamento": 30,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4431626.13
-    },
-    {
       "nome": "DF",
-      "andamento": 29,
-      "entradas_mes": 0,
+      "andamento": 33,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 2,
-      "valor_causa": 15833333.57
+      "valor_causa": 18141316.08
+    },
+    {
+      "nome": "ES",
+      "andamento": 31,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5131688.09
     },
     {
       "nome": "MA",
@@ -599,12 +599,12 @@
     },
     {
       "nome": "AL",
-      "andamento": 15,
-      "entradas_mes": 0,
+      "andamento": 18,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 705648.57
+      "valor_causa": 1426875.7
     },
     {
       "nome": "PA",
@@ -614,6 +614,15 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7474476.61
+    },
+    {
+      "nome": "PE",
+      "andamento": 10,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 3763353.21
     },
     {
       "nome": "PI",
@@ -632,15 +641,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1030222.54
-    },
-    {
-      "nome": "PE",
-      "andamento": 9,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2910112.32
     },
     {
       "nome": "RN",
@@ -670,6 +670,15 @@
       "valor_causa": 500000.0
     },
     {
+      "nome": "Paulina",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1972863.83
+    },
+    {
       "nome": "AM",
       "andamento": 2,
       "entradas_mes": 0,
@@ -691,51 +700,51 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 456,
-      "entradas_mes": 15,
+      "andamento": 474,
+      "entradas_mes": 33,
       "saidas_mes": 6,
       "entradas_mes_anterior": 69,
       "saidas_mes_anterior": 6,
-      "valor_causa": 106990185.16
+      "valor_causa": 115989272.4
     },
     {
       "nome": "Instrução",
-      "andamento": 3210,
-      "entradas_mes": 140,
+      "andamento": 3208,
+      "entradas_mes": 141,
       "saidas_mes": 25,
       "entradas_mes_anterior": 412,
       "saidas_mes_anterior": 71,
-      "valor_causa": 1012106975.52
+      "valor_causa": 1011266545.6
     },
     {
       "nome": "Sentença",
-      "andamento": 24,
-      "entradas_mes": 1,
+      "andamento": 28,
+      "entradas_mes": 5,
       "saidas_mes": 5,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 7,
-      "valor_causa": 28316922.87
+      "valor_causa": 28693732.65
     },
     {
       "nome": "Recurso",
-      "andamento": 2939,
-      "entradas_mes": 0,
+      "andamento": 2965,
+      "entradas_mes": 23,
       "saidas_mes": 22,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 64,
-      "valor_causa": 690816906.92
+      "valor_causa": 700343365.12
     },
     {
       "nome": "Execução",
-      "andamento": 928,
-      "entradas_mes": 0,
+      "andamento": 934,
+      "entradas_mes": 6,
       "saidas_mes": 23,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 146402524.31
+      "valor_causa": 147421558.73
     }
   ],
-  "por_fase_outras": 406,
+  "por_fase_outras": 416,
   "por_fase_grupo": [
     {
       "fase": "Ajuizamento",
@@ -786,6 +795,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 0.0
+    },
+    {
+      "fase": "Ajuizamento",
+      "grupo": "Sem grupo",
+      "andamento": 19,
+      "entradas_mes": 18,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 9595113.24
     },
     {
       "fase": "Ajuizamento",
@@ -858,16 +877,6 @@
       "valor_causa": 1454217.0
     },
     {
-      "fase": "Ajuizamento",
-      "grupo": "Sem grupo",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 596026.0
-    },
-    {
       "fase": "Execução",
       "grupo": "Grupo E2",
       "andamento": 328,
@@ -929,6 +938,16 @@
     },
     {
       "fase": "Execução",
+      "grupo": "Sem grupo",
+      "andamento": 8,
+      "entradas_mes": 6,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1399973.69
+    },
+    {
+      "fase": "Execução",
       "grupo": "Grupo C1",
       "andamento": 3,
       "entradas_mes": 0,
@@ -946,16 +965,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 63329.08
-    },
-    {
-      "fase": "Execução",
-      "grupo": "Sem grupo",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 380939.27
     },
     {
       "fase": "Execução",
@@ -1000,12 +1009,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 394,
+      "andamento": 391,
       "entradas_mes": 22,
       "saidas_mes": 4,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 142921093.39
+      "valor_causa": 141876756.24
     },
     {
       "fase": "Instrução",
@@ -1070,12 +1079,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 8,
-      "entradas_mes": 5,
+      "andamento": 9,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4346709.56
+      "valor_causa": 4550616.79
     },
     {
       "fase": "Instrução",
@@ -1169,6 +1178,16 @@
     },
     {
       "fase": "Outras",
+      "grupo": "Sem grupo",
+      "andamento": 10,
+      "entradas_mes": 10,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 3286137.8
+    },
+    {
+      "fase": "Outras",
       "grupo": "Grupo C1",
       "andamento": 4,
       "entradas_mes": 1,
@@ -1210,12 +1229,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 833,
+      "andamento": 836,
       "entradas_mes": 0,
       "saidas_mes": 6,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 24,
-      "valor_causa": 176395112.63
+      "valor_causa": 177439449.78
     },
     {
       "fase": "Recurso",
@@ -1279,6 +1298,16 @@
     },
     {
       "fase": "Recurso",
+      "grupo": "Sem grupo",
+      "andamento": 23,
+      "entradas_mes": 23,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 8482121.05
+    },
+    {
+      "fase": "Recurso",
       "grupo": "Grupo A3",
       "andamento": 14,
       "entradas_mes": 0,
@@ -1326,6 +1355,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 4,
       "valor_causa": 1048635.05
+    },
+    {
+      "fase": "Sentença",
+      "grupo": "Sem grupo",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 376809.78
     },
     {
       "fase": "Sentença",
@@ -1425,6 +1464,15 @@
       "valor_causa": 37680467.18
     },
     {
+      "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
+      "andamento": 316,
+      "entradas_mes": 20,
+      "saidas_mes": 2,
+      "entradas_mes_anterior": 8,
+      "saidas_mes_anterior": 6,
+      "valor_causa": 171239669.5
+    },
+    {
       "nome": "Joice Ramos Miranda(JRM)",
       "andamento": 312,
       "entradas_mes": 3,
@@ -1441,15 +1489,6 @@
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 9,
       "valor_causa": 65099595.73
-    },
-    {
-      "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 301,
-      "entradas_mes": 5,
-      "saidas_mes": 2,
-      "entradas_mes_anterior": 8,
-      "saidas_mes_anterior": 6,
-      "valor_causa": 158013732.21
     },
     {
       "nome": "Bruna Cembranelli Fazenda (BCF)",
@@ -1632,6 +1671,15 @@
       "valor_causa": 133817596.62
     },
     {
+      "nome": "Cassio Mortari(CMO)",
+      "andamento": 117,
+      "entradas_mes": 52,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 21164502.34
+    },
+    {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
       "andamento": 109,
       "entradas_mes": 11,
@@ -1657,15 +1705,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 18927520.94
-    },
-    {
-      "nome": "Cassio Mortari(CMO)",
-      "andamento": 70,
-      "entradas_mes": 5,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 12023342.11
     },
     {
       "nome": "Thais Catharine Cardozo Esteves(TCE)",
@@ -3866,6 +3905,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 62,
+      "entradas_mes": 62,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 22367097.52,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4688,6 +4738,26 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Cassio Mortari(CMO)",
+      "andamento": 47,
+      "entradas_mes": 47,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 9141160.23
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
+      "andamento": 15,
+      "entradas_mes": 15,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 13225937.29
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 3,
       "entradas_mes": 0,
@@ -4827,6 +4897,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 137106.34
+    },
+    {
+      "estado": "AL",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 721227.13
     },
     {
       "estado": "AL",
@@ -5050,6 +5130,16 @@
     },
     {
       "estado": "DF",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2307982.51
+    },
+    {
+      "estado": "DF",
       "cliente": "SYNGENTA PROTEÇÃO DE",
       "andamento": 3,
       "entradas_mes": 0,
@@ -5217,6 +5307,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "ES",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 700061.96
     },
     {
       "estado": "ES",
@@ -5537,6 +5637,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 296571.85
+    },
+    {
+      "estado": "MG",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 668260.7
     },
     {
       "estado": "MG",
@@ -5950,6 +6060,16 @@
     },
     {
       "estado": "PE",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 853240.89
+    },
+    {
+      "estado": "PE",
       "cliente": "ROBERT BOSCH",
       "andamento": 1,
       "entradas_mes": 0,
@@ -6100,6 +6220,16 @@
     },
     {
       "estado": "PR",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 5,
+      "entradas_mes": 5,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 972546.59
+    },
+    {
+      "estado": "PR",
       "cliente": "BRIDGESTONE",
       "andamento": 5,
       "entradas_mes": 0,
@@ -6217,6 +6347,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 91651.54
+    },
+    {
+      "estado": "Paulina",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1972863.83
     },
     {
       "estado": "RJ",
@@ -6337,6 +6477,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 214284.8
+    },
+    {
+      "estado": "RJ",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 111967.6
     },
     {
       "estado": "RJ",
@@ -6570,6 +6720,16 @@
     },
     {
       "estado": "RS",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1596239.66
+    },
+    {
+      "estado": "RS",
       "cliente": "CBC CARTUCHOS BRASIL",
       "andamento": 4,
       "entradas_mes": 0,
@@ -6717,6 +6877,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 105783.63
+    },
+    {
+      "estado": "SC",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1156532.38
     },
     {
       "estado": "SC",
@@ -7007,6 +7177,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 7240089.71
+    },
+    {
+      "estado": "SP",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 40,
+      "entradas_mes": 38,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 11306174.27
     },
     {
       "estado": "SP",
@@ -7481,16 +7661,6 @@
     {
       "estado": "SP",
       "cliente": "STELLA TONANNI",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
-    },
-    {
-      "estado": "SP",
-      "cliente": "MARJAN INDUSTRIA",
       "andamento": 2,
       "entradas_mes": 0,
       "saidas_mes": 0,
@@ -8349,6 +8519,16 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 18501659.55,
       "alerta_entrada": true
+    },
+    {
+      "nome": "MARJAN INDUSTRIA",
+      "andamento": 65,
+      "entradas_mes": 62,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 22403949.52,
+      "alerta_entrada": true
     }
   ],
   "sem_grupo_processos": [
@@ -8391,6 +8571,316 @@
       "numero_processo": "1000731-54.2021.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
+    },
+    {
+      "numero_processo": "0000164-31.2022.5.08.0006",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0001636-97.2025.5.12.0023",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0001639-52.2025.5.12.0023",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0011745-46.2025.5.15.0005",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0010243-77.2026.5.15.0089",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0000507-95.2020.5.08.0006",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0000814-40.2026.5.10.0020",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0000755-97.2026.5.10.0005",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0000916-22.2026.5.10.0001",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0001323-31.2026.5.17.0131",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0010743-47.2020.5.15.0092",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0011838-88.2026.5.15.0032",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0011753-13.2026.5.15.0094",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0001209-53.2019.5.09.0651",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0000522-67.2025.5.09.0004",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0000580-34.2019.5.09.0084",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0001164-19.2025.5.09.0011",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0000496-24.2019.5.09.0863",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0001213-11.2025.5.19.0002",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0001306-71.2025.5.19.0002",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0000092-35.2022.5.19.0007",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0020605-05.2025.5.04.0664",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0021184-09.2019.5.04.0002",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0021019-25.2020.5.04.0002",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0021686-56.2017.5.04.0021",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0000749-14.2025.5.06.0013",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0012348-88.2026.5.15.0004",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0012438-04.2026.5.15.0067",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "0101093-28.2022.5.01.0019",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000991-45.2026.5.02.0008",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001656-16.2026.5.02.0702",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000984-63.2026.5.02.0716",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001040-98.2023.5.02.0717",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001081-60.2026.5.02.0717",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001390-14.2026.5.02.0707",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000779-49.2026.5.02.0711",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "1001487-71.2022.5.02.0701",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000542-71.2024.5.02.0715",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001048-18.2026.5.02.0702",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000945-02.2026.5.02.0705",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000450-09.2022.5.02.0022",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001048-09.2026.5.02.0705",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001153-54.2024.5.02.0705",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000013-84.2026.5.02.0714",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000752-38.2022.5.02.0022",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000046-14.2025.5.02.0713",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001016-65.2026.5.02.0717",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001248-10.2026.5.02.0707",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001782-12.2026.5.02.0720",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001958-88.2026.5.02.0720",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001671-76.2026.5.02.0704",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "1001820-48.2026.5.02.0712",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1000253-82.2026.5.02.0711",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001240-97.2026.5.02.0718",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001778-05.2026.5.02.0710",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1002039-88.2026.5.02.070",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1002073-24.2026.5.02.0716",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1002096-85.2026.5.02.0710",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0010506-94.2023.5.03.0042",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
+    },
+    {
+      "numero_processo": "1002330-40.2026.5.02.0719",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1002327-39.2026.5.02.0702",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0001620-23.2026.5.10.0005",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
     },
     {
       "numero_processo": "0011291-78.2026.5.15.0119",
