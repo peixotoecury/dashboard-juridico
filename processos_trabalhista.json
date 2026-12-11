@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-11T11:00:25",
+  "atualizado_em": "2026-12-11T11:15:23",
   "kpis": {
-    "total_andamento": 7971,
+    "total_andamento": 7970,
     "entradas_hoje": 6,
-    "saidas_hoje": 5,
+    "saidas_hoje": 6,
     "entradas_ontem": 13,
     "saidas_ontem": 3,
     "entradas_mes": 157,
-    "saidas_mes": 82,
+    "saidas_mes": 83,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 1994958312.65,
-    "saldo_mes": 75
+    "valor_causa_total": 1994598998.58,
+    "saldo_mes": 74
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-11",
       "entradas": 6,
-      "saidas": 5
+      "saidas": 6
     }
   ],
   "por_grupo": [
@@ -336,12 +336,12 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1396,
+      "andamento": 1395,
       "entradas_mes": 19,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346072132.6
+      "valor_causa": 345712818.53
     },
     {
       "nome": "Grupo B3",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6038,
+      "andamento": 6037,
       "entradas_mes": 98,
-      "saidas_mes": 59,
+      "saidas_mes": 60,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1569056220.52
+      "valor_causa": 1568696906.45
     },
     {
       "nome": "MG",
@@ -691,21 +691,21 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 455,
+      "andamento": 454,
       "entradas_mes": 12,
       "saidas_mes": 5,
       "entradas_mes_anterior": 69,
       "saidas_mes_anterior": 6,
-      "valor_causa": 106419454.84
+      "valor_causa": 106370349.84
     },
     {
       "nome": "Instrução",
-      "andamento": 3216,
+      "andamento": 3217,
       "entradas_mes": 142,
       "saidas_mes": 24,
       "entradas_mes_anterior": 412,
       "saidas_mes_anterior": 71,
-      "valor_causa": 1012901508.36
+      "valor_causa": 1012950613.36
     },
     {
       "nome": "Sentença",
@@ -727,12 +727,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 934,
+      "andamento": 933,
       "entradas_mes": 0,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 147098436.73
+      "valor_causa": 146739122.66
     }
   ],
   "por_fase_outras": 406,
@@ -789,16 +789,6 @@
     },
     {
       "fase": "Ajuizamento",
-      "grupo": "Grupo B1",
-      "andamento": 10,
-      "entradas_mes": 0,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 6,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2142235.75
-    },
-    {
-      "fase": "Ajuizamento",
       "grupo": "Grupo C2",
       "andamento": 9,
       "entradas_mes": 0,
@@ -806,6 +796,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1292666.9
+    },
+    {
+      "fase": "Ajuizamento",
+      "grupo": "Grupo B1",
+      "andamento": 9,
+      "entradas_mes": 0,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 6,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2093130.75
     },
     {
       "fase": "Ajuizamento",
@@ -890,12 +890,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo B1",
-      "andamento": 162,
+      "andamento": 161,
       "entradas_mes": 0,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 17,
-      "valor_causa": 25070561.42
+      "valor_causa": 24711247.35
     },
     {
       "fase": "Execução",
@@ -1000,12 +1000,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 393,
+      "andamento": 394,
       "entradas_mes": 19,
       "saidas_mes": 4,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 142687025.32
+      "valor_causa": 142736130.32
     },
     {
       "fase": "Instrução",
@@ -1462,12 +1462,12 @@
     },
     {
       "nome": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 291,
+      "andamento": 290,
       "entradas_mes": 3,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 3,
-      "valor_causa": 80868318.29
+      "valor_causa": 80509004.22
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
@@ -1761,12 +1761,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 24,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 347037429.57,
+      "valor_causa": 346678115.5,
       "alerta_entrada": true
     },
     {
@@ -2393,12 +2393,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1396,
+      "andamento": 1395,
       "entradas_mes": 19,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346072132.6,
+      "valor_causa": 345712818.53,
       "alerta_entrada": false
     },
     {
@@ -4140,12 +4140,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 241,
+      "andamento": 240,
       "entradas_mes": 2,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 0,
-      "valor_causa": 59207441.01
+      "valor_causa": 58848126.94
     },
     {
       "grupo": "Grupo B1",
@@ -6872,12 +6872,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1377,
+      "andamento": 1376,
       "entradas_mes": 24,
-      "saidas_mes": 16,
+      "saidas_mes": 17,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 335444406.46
+      "valor_causa": 335085092.39
     },
     {
       "estado": "SP",
@@ -8303,12 +8303,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1401,
+      "andamento": 1400,
       "entradas_mes": 24,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 347037429.57,
+      "valor_causa": 346678115.5,
       "alerta_entrada": true
     },
     {
@@ -8409,14 +8409,14 @@
       "profissional": "Lucas Willott Pereira(LWP)"
     },
     {
-      "numero_processo": "0024921-20.2026.5.24.0066",
-      "cliente": "BP BIOENERGIA",
-      "profissional": "Rafael Yepez do Lago(RYL)"
-    },
-    {
       "numero_processo": "0011443-12.2026.5.03.0168",
       "cliente": "BP BIOENERGIA",
       "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
+      "numero_processo": "0024921-20.2026.5.24.0066",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Rafael Yepez do Lago(RYL)"
     },
     {
       "numero_processo": "0010831-96.2014.5.15.0027",
