@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-11T10:30:22",
+  "atualizado_em": "2026-12-11T10:45:21",
   "kpis": {
-    "total_andamento": 7968,
-    "entradas_hoje": 2,
+    "total_andamento": 7970,
+    "entradas_hoje": 4,
     "saidas_hoje": 4,
     "entradas_ontem": 13,
     "saidas_ontem": 3,
-    "entradas_mes": 153,
+    "entradas_mes": 155,
     "saidas_mes": 81,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 1994216101.93,
-    "saldo_mes": 72
+    "valor_causa_total": 1994573867.52,
+    "saldo_mes": 74
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-11",
-      "entradas": 2,
+      "entradas": 4,
       "saidas": 4
     }
   ],
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 15,
-      "entradas_mes": 9,
+      "andamento": 17,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 10192047.59
+      "valor_causa": 10549813.18
     },
     {
       "nome": "Sócios",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6036,
-      "entradas_mes": 96,
+      "andamento": 6038,
+      "entradas_mes": 98,
       "saidas_mes": 59,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1568698454.93
+      "valor_causa": 1569056220.52
     },
     {
       "nome": "MG",
@@ -700,12 +700,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3216,
-      "entradas_mes": 138,
+      "andamento": 3217,
+      "entradas_mes": 140,
       "saidas_mes": 23,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 71,
-      "valor_causa": 1014577280.02
+      "valor_causa": 1013716401.46
     },
     {
       "nome": "Sentença",
@@ -718,12 +718,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2933,
+      "andamento": 2934,
       "entradas_mes": 0,
       "saidas_mes": 21,
       "entradas_mes_anterior": 36,
       "saidas_mes_anterior": 64,
-      "valor_causa": 688229243.32
+      "valor_causa": 689447887.47
     },
     {
       "nome": "Execução",
@@ -1000,12 +1000,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 394,
+      "andamento": 393,
       "entradas_mes": 19,
       "saidas_mes": 4,
       "entradas_mes_anterior": 30,
       "saidas_mes_anterior": 18,
-      "valor_causa": 143905669.47
+      "valor_causa": 142687025.32
     },
     {
       "fase": "Instrução",
@@ -1059,6 +1059,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 14,
+      "entradas_mes": 11,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 9572847.91
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1066,16 +1076,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 12,
-      "entradas_mes": 9,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 9215082.32
     },
     {
       "fase": "Instrução",
@@ -1210,12 +1210,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 829,
+      "andamento": 830,
       "entradas_mes": 0,
       "saidas_mes": 6,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 24,
-      "valor_causa": 174953665.96
+      "valor_causa": 176172310.11
     },
     {
       "fase": "Recurso",
@@ -1588,12 +1588,12 @@
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
-      "andamento": 198,
-      "entradas_mes": 3,
+      "andamento": 200,
+      "entradas_mes": 5,
       "saidas_mes": 1,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 3,
-      "valor_causa": 31231360.92
+      "valor_causa": 31589126.51
     },
     {
       "nome": "Thiago Frid Figueiredo Rossi(TFR)",
@@ -1761,12 +1761,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1399,
-      "entradas_mes": 22,
+      "andamento": 1401,
+      "entradas_mes": 24,
       "saidas_mes": 17,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346679663.98,
+      "valor_causa": 347037429.57,
       "alerta_entrada": true
     },
     {
@@ -3866,6 +3866,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 965296.97,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 3,
       "entradas_mes": 3,
@@ -3874,17 +3885,6 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 4498118.94,
       "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 607531.38,
-      "alerta_entrada": false
     },
     {
       "grupo": "Sem grupo",
@@ -4716,6 +4716,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 105118.94
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Thais Amaral Rocca(TAR)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 357765.59
     },
     {
       "grupo": "Sem grupo",
@@ -6852,12 +6862,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1375,
-      "entradas_mes": 22,
+      "andamento": 1377,
+      "entradas_mes": 24,
       "saidas_mes": 16,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 335086640.87
+      "valor_causa": 335444406.46
     },
     {
       "estado": "SP",
@@ -8283,12 +8293,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1399,
-      "entradas_mes": 22,
+      "andamento": 1401,
+      "entradas_mes": 24,
       "saidas_mes": 17,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 346679663.98,
+      "valor_causa": 347037429.57,
       "alerta_entrada": true
     },
     {
@@ -8399,9 +8409,19 @@
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
     },
     {
+      "numero_processo": "1002283-37.2026.5.02.0373",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Thais Amaral Rocca(TAR)"
+    },
+    {
       "numero_processo": "1002479-24.2026.5.02.0432",
       "cliente": "BRIDGESTONE",
       "profissional": "Lucas Willott Pereira(LWP)"
+    },
+    {
+      "numero_processo": "1002488-77.2026.5.02.0434",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Thais Amaral Rocca(TAR)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
