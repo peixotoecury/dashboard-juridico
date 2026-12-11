@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-11T16:30:20",
+  "atualizado_em": "2026-12-11T16:45:21",
   "kpis": {
-    "total_andamento": 8028,
-    "entradas_hoje": 72,
+    "total_andamento": 8029,
+    "entradas_hoje": 73,
     "saidas_hoje": 14,
     "entradas_ontem": 13,
     "saidas_ontem": 3,
-    "entradas_mes": 223,
+    "entradas_mes": 224,
     "saidas_mes": 91,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2016793558.55,
-    "saldo_mes": 132
+    "valor_causa_total": 2016797378.57,
+    "saldo_mes": 133
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-11",
-      "entradas": 72,
+      "entradas": 73,
       "saidas": 14
     }
   ],
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 76,
-      "entradas_mes": 70,
+      "andamento": 77,
+      "entradas_mes": 71,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 27908954.45
+      "valor_causa": 27912774.47
     },
     {
       "nome": "Grupo A1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6069,
-      "entradas_mes": 138,
+      "andamento": 6070,
+      "entradas_mes": 139,
       "saidas_mes": 68,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1579787515.17
+      "valor_causa": 1579791335.19
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3208,
-      "entradas_mes": 144,
+      "andamento": 3209,
+      "entradas_mes": 145,
       "saidas_mes": 25,
       "entradas_mes_anterior": 412,
       "saidas_mes_anterior": 71,
-      "valor_causa": 1010969331.12
+      "valor_causa": 1010973151.14
     },
     {
       "nome": "Sentença",
@@ -1068,6 +1068,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 13,
+      "entradas_mes": 10,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4772618.91
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1075,16 +1085,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 12,
-      "entradas_mes": 9,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4768798.89
     },
     {
       "fase": "Instrução",
@@ -1447,12 +1447,12 @@
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
-      "andamento": 356,
-      "entradas_mes": 2,
+      "andamento": 357,
+      "entradas_mes": 3,
       "saidas_mes": 3,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 5,
-      "valor_causa": 42053135.95
+      "valor_causa": 42056955.97
     },
     {
       "nome": "Lucas Willott Pereira(LWP)",
@@ -1860,12 +1860,12 @@
     },
     {
       "nome": "HERINGER",
-      "andamento": 339,
-      "entradas_mes": 3,
+      "andamento": 340,
+      "entradas_mes": 4,
       "saidas_mes": 4,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
-      "valor_causa": 48954428.88,
+      "valor_causa": 48958248.9,
       "alerta_entrada": true
     },
     {
@@ -3916,17 +3916,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 175154.1,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "SYNGENTA PROTEÇÃO DE",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3934,6 +3923,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 89105.6,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 175154.1,
       "alerta_entrada": false
     },
     {
@@ -3956,6 +3956,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "HERINGER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 3820.02,
       "alerta_entrada": false
     },
     {
@@ -4779,16 +4790,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 175154.1
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Giulia Vendramini Milani(GVM)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4799,6 +4800,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 175154.1
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4806,6 +4817,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 231080.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Bianca Bolanhi Camacho(BBO)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 3820.02
     },
     {
       "grupo": "Sem grupo",
@@ -7122,12 +7143,12 @@
     {
       "estado": "SP",
       "cliente": "HERINGER",
-      "andamento": 107,
-      "entradas_mes": 1,
+      "andamento": 108,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 3,
-      "valor_causa": 13689667.2
+      "valor_causa": 13693487.22
     },
     {
       "estado": "SP",
@@ -8503,12 +8524,12 @@
     },
     {
       "nome": "HERINGER",
-      "andamento": 339,
-      "entradas_mes": 3,
+      "andamento": 340,
+      "entradas_mes": 4,
       "saidas_mes": 4,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
-      "valor_causa": 48954428.88,
+      "valor_causa": 48958248.9,
       "alerta_entrada": true
     },
     {
@@ -8582,6 +8603,11 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
+    },
+    {
+      "numero_processo": "0010013-31.2020.5.15.0126",
+      "cliente": "HERINGER",
+      "profissional": "Bianca Bolanhi Camacho(BBO)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
