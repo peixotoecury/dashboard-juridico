@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-11T20:00:20",
+  "atualizado_em": "2026-12-12T08:00:25",
   "kpis": {
     "total_andamento": 8032,
-    "entradas_hoje": 76,
-    "saidas_hoje": 14,
-    "entradas_ontem": 13,
-    "saidas_ontem": 3,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 76,
+    "saidas_ontem": 14,
     "entradas_mes": 227,
     "saidas_mes": 91,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 136
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-13",
-      "entradas": 34,
-      "saidas": 8
-    },
     {
       "data": "2026-10-14",
       "entradas": 8,
@@ -313,6 +308,11 @@
       "data": "2026-12-11",
       "entradas": 76,
       "saidas": 14
+    },
+    {
+      "data": "2026-12-12",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -1986,7 +1986,7 @@
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
       "valor_causa": 18501659.55,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "WHIRLPOOL S.A.",
@@ -2438,7 +2438,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346120584.12,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo B2",
@@ -8550,16 +8550,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 9783632.38,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "INPASA SINOP",
-      "andamento": 98,
-      "entradas_mes": 14,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 24,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 18501659.55,
       "alerta_entrada": true
     },
     {
