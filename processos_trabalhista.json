@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-12T20:00:20",
+  "atualizado_em": "2026-12-13T08:00:26",
   "kpis": {
     "total_andamento": 8032,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
-    "entradas_ontem": 76,
-    "saidas_ontem": 14,
+    "entradas_ontem": 0,
+    "saidas_ontem": 0,
     "entradas_mes": 227,
     "saidas_mes": 91,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 136
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-14",
-      "entradas": 8,
-      "saidas": 23
-    },
     {
       "data": "2026-10-15",
       "entradas": 25,
@@ -311,6 +306,11 @@
     },
     {
       "data": "2026-12-12",
+      "entradas": 0,
+      "saidas": 0
+    },
+    {
+      "data": "2026-12-13",
       "entradas": 0,
       "saidas": 0
     }
@@ -1806,7 +1806,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346678115.5,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "BP BIOENERGIA",
@@ -1836,7 +1836,7 @@
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
       "valor_causa": 142597726.57,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "TELEFONICA BRASIL",
@@ -1936,7 +1936,7 @@
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
       "valor_causa": 41319675.17,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "SYNGENTA SEEDS NIDER",
@@ -3373,7 +3373,7 @@
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
       "valor_causa": 41319675.17,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo E2",
@@ -8463,16 +8463,6 @@
   ],
   "clientes_com_alerta": [
     {
-      "nome": "BRIDGESTONE",
-      "andamento": 1400,
-      "entradas_mes": 24,
-      "saidas_mes": 18,
-      "entradas_mes_anterior": 39,
-      "saidas_mes_anterior": 59,
-      "valor_causa": 346678115.5,
-      "alerta_entrada": true
-    },
-    {
       "nome": "BP BIOENERGIA",
       "andamento": 776,
       "entradas_mes": 20,
@@ -8490,16 +8480,6 @@
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
       "valor_causa": 154466105.12,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 695,
-      "entradas_mes": 11,
-      "saidas_mes": 15,
-      "entradas_mes_anterior": 17,
-      "saidas_mes_anterior": 32,
-      "valor_causa": 142597726.57,
       "alerta_entrada": true
     },
     {
@@ -8530,16 +8510,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
       "valor_causa": 48958248.9,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "EUROCHEM SALITRE",
-      "andamento": 179,
-      "entradas_mes": 11,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 18,
-      "saidas_mes_anterior": 7,
-      "valor_causa": 41319675.17,
       "alerta_entrada": true
     },
     {
