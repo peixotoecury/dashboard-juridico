@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-14T17:15:20",
+  "atualizado_em": "2026-12-14T17:30:20",
   "kpis": {
-    "total_andamento": 8042,
-    "entradas_hoje": 13,
+    "total_andamento": 8044,
+    "entradas_hoje": 15,
     "saidas_hoje": 4,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 240,
+    "entradas_mes": 242,
     "saidas_mes": 95,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2020094939.33,
-    "saldo_mes": 145
+    "valor_causa_total": 2020177307.34,
+    "saldo_mes": 147
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-14",
-      "entradas": 13,
+      "entradas": 15,
       "saidas": 4
     }
   ],
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 76,
-      "entradas_mes": 70,
+      "andamento": 78,
+      "entradas_mes": 72,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 28538595.87
+      "valor_causa": 28620963.88
     },
     {
       "nome": "Grupo A1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6084,
-      "entradas_mes": 155,
+      "andamento": 6086,
+      "entradas_mes": 157,
       "saidas_mes": 71,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1583180547.49
+      "valor_causa": 1583262915.5
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3229,
-      "entradas_mes": 161,
+      "andamento": 3231,
+      "entradas_mes": 163,
       "saidas_mes": 25,
       "entradas_mes_anterior": 416,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1015262672.66
+      "valor_causa": 1015345040.67
     },
     {
       "nome": "Sentença",
@@ -1058,6 +1058,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 14,
+      "entradas_mes": 11,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5480808.32
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1065,16 +1075,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 12,
-      "entradas_mes": 9,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5398440.31
     },
     {
       "fase": "Instrução",
@@ -1635,12 +1635,12 @@
     },
     {
       "nome": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 173,
-      "entradas_mes": 7,
+      "andamento": 174,
+      "entradas_mes": 8,
       "saidas_mes": 1,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 3,
-      "valor_causa": 42188160.89
+      "valor_causa": 42188160.9
     },
     {
       "nome": "Bruno Tanganelli Farah(BTF)",
@@ -1689,12 +1689,12 @@
     },
     {
       "nome": "André Alessandro de Paula(AAP)",
-      "andamento": 80,
-      "entradas_mes": 2,
+      "andamento": 81,
+      "entradas_mes": 3,
       "saidas_mes": 3,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 18835869.4
+      "valor_causa": 18918237.4
     },
     {
       "nome": "Thais Catharine Cardozo Esteves(TCE)",
@@ -1900,22 +1900,22 @@
     },
     {
       "nome": "ROBERT BOSCH",
-      "andamento": 188,
-      "entradas_mes": 2,
+      "andamento": 189,
+      "entradas_mes": 3,
       "saidas_mes": 3,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
-      "valor_causa": 14952238.02,
-      "alerta_entrada": false
+      "valor_causa": 15034606.02,
+      "alerta_entrada": true
     },
     {
       "nome": "COMPANHIA AIX",
-      "andamento": 183,
-      "entradas_mes": 7,
+      "andamento": 184,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 1,
-      "valor_causa": 40151993.62,
+      "valor_causa": 40151993.63,
       "alerta_entrada": false
     },
     {
@@ -3906,6 +3906,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "COMPANHIA AIX",
+      "andamento": 3,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.01,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE METAL - MOGI",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3913,17 +3924,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 629712.11,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "COMPANHIA AIX",
-      "andamento": 2,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 231080.0,
       "alerta_entrada": false
     },
     {
@@ -3979,6 +3979,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1000.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "ROBERT BOSCH",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 82368.0,
       "alerta_entrada": false
     },
     {
@@ -4781,12 +4792,12 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 2,
-      "entradas_mes": 1,
+      "andamento": 3,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 231080.0
+      "valor_causa": 231080.01
     },
     {
       "grupo": "Sem grupo",
@@ -4827,6 +4838,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1000.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "André Alessandro de Paula(AAP)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 82368.0
     },
     {
       "grupo": "Sem grupo",
@@ -7113,12 +7134,12 @@
     {
       "estado": "SP",
       "cliente": "ROBERT BOSCH",
-      "andamento": 184,
-      "entradas_mes": 2,
+      "andamento": 185,
+      "entradas_mes": 3,
       "saidas_mes": 2,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 2,
-      "valor_causa": 14952238.02
+      "valor_causa": 15034606.02
     },
     {
       "estado": "SP",
@@ -7353,12 +7374,12 @@
     {
       "estado": "SP",
       "cliente": "COMPANHIA AIX",
-      "andamento": 9,
-      "entradas_mes": 2,
+      "andamento": 10,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 855200.05
+      "valor_causa": 855200.06
     },
     {
       "estado": "SP",
@@ -8483,6 +8504,16 @@
       "alerta_entrada": true
     },
     {
+      "nome": "ROBERT BOSCH",
+      "andamento": 189,
+      "entradas_mes": 3,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 4,
+      "saidas_mes_anterior": 2,
+      "valor_causa": 15034606.02,
+      "alerta_entrada": true
+    },
+    {
       "nome": "EUROCHEM FTO MATRIZ",
       "andamento": 102,
       "entradas_mes": 7,
@@ -8513,6 +8544,11 @@
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
+    },
+    {
+      "numero_processo": "1002181-61.2026.5.02.0002",
+      "cliente": "COMPANHIA AIX",
+      "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
@@ -8868,6 +8904,11 @@
       "numero_processo": "0011291-78.2026.5.15.0119",
       "cliente": "PILKINGTON (NSG)",
       "profissional": "Bruno Tanganelli Farah(BTF)"
+    },
+    {
+      "numero_processo": "0012649-44.2026.5.15.0001",
+      "cliente": "ROBERT BOSCH",
+      "profissional": "André Alessandro de Paula(AAP)"
     },
     {
       "numero_processo": "0012653-18.2026.5.15.0022",
