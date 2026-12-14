@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T20:00:19",
+  "atualizado_em": "2026-12-14T08:00:26",
   "kpis": {
     "total_andamento": 8032,
     "entradas_hoje": 0,
@@ -14,11 +14,6 @@
     "saldo_mes": 136
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-15",
-      "entradas": 25,
-      "saidas": 3
-    },
     {
       "data": "2026-10-16",
       "entradas": 33,
@@ -311,6 +306,11 @@
     },
     {
       "data": "2026-12-13",
+      "entradas": 0,
+      "saidas": 0
+    },
+    {
+      "data": "2026-12-14",
       "entradas": 0,
       "saidas": 0
     }
@@ -1826,7 +1826,7 @@
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
       "valor_causa": 154466105.12,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
@@ -1856,7 +1856,7 @@
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
       "valor_causa": 72292959.3,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "HERINGER",
@@ -2449,7 +2449,7 @@
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
       "valor_causa": 153511255.87,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo B2",
@@ -8473,16 +8473,6 @@
       "alerta_entrada": true
     },
     {
-      "nome": "EMBRAER",
-      "andamento": 753,
-      "entradas_mes": 14,
-      "saidas_mes": 4,
-      "entradas_mes_anterior": 21,
-      "saidas_mes_anterior": 2,
-      "valor_causa": 154466105.12,
-      "alerta_entrada": true
-    },
-    {
       "nome": "TELEFONICA BRASIL",
       "andamento": 385,
       "entradas_mes": 12,
@@ -8490,16 +8480,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
       "valor_causa": 223940818.06,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "MAHLE METAL - MOGI",
-      "andamento": 348,
-      "entradas_mes": 6,
-      "saidas_mes": 5,
-      "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 24,
-      "valor_causa": 72292959.3,
       "alerta_entrada": true
     },
     {
