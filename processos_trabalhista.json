@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-14T13:00:20",
+  "atualizado_em": "2026-12-14T13:15:21",
   "kpis": {
-    "total_andamento": 8038,
+    "total_andamento": 8037,
     "entradas_hoje": 6,
-    "saidas_hoje": 1,
+    "saidas_hoje": 2,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
     "entradas_mes": 233,
-    "saidas_mes": 92,
+    "saidas_mes": 93,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
     "valor_causa_total": 2018535984.95,
-    "saldo_mes": 141
+    "saldo_mes": 140
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-14",
       "entradas": 6,
-      "saidas": 1
+      "saidas": 2
     }
   ],
   "por_grupo": [
@@ -327,9 +327,9 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1754,
+      "andamento": 1753,
       "entradas_mes": 24,
-      "saidas_mes": 36,
+      "saidas_mes": 37,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
       "valor_causa": 309941793.64
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 863,
-      "entradas_mes": 20,
+      "andamento": 864,
+      "entradas_mes": 21,
       "saidas_mes": 4,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 12,
-      "valor_causa": 245853868.01
+      "valor_causa": 245986770.6
     },
     {
       "nome": "Grupo B2",
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 74,
-      "entradas_mes": 68,
+      "andamento": 73,
+      "entradas_mes": 67,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 27823674.94
+      "valor_causa": 27690772.35
     },
     {
       "nome": "Grupo A1",
@@ -455,9 +455,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6079,
+      "andamento": 6078,
       "entradas_mes": 148,
-      "saidas_mes": 69,
+      "saidas_mes": 70,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
       "valor_causa": 1581529941.57
@@ -736,9 +736,9 @@
     },
     {
       "nome": "Execução",
-      "andamento": 935,
+      "andamento": 934,
       "entradas_mes": 6,
-      "saidas_mes": 24,
+      "saidas_mes": 25,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
       "valor_causa": 147535635.73
@@ -879,9 +879,9 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 186,
+      "andamento": 185,
       "entradas_mes": 0,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 17,
       "valor_causa": 21652623.47
@@ -989,12 +989,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 409,
-      "entradas_mes": 20,
+      "andamento": 410,
+      "entradas_mes": 21,
       "saidas_mes": 2,
       "entradas_mes_anterior": 276,
       "saidas_mes_anterior": 2,
-      "valor_causa": 145212228.21
+      "valor_causa": 145345130.8
     },
     {
       "fase": "Instrução",
@@ -1069,12 +1069,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 10,
-      "entradas_mes": 7,
+      "andamento": 9,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4683519.38
+      "valor_causa": 4550616.79
     },
     {
       "fase": "Instrução",
@@ -1589,15 +1589,6 @@
       "valor_causa": 40232228.67
     },
     {
-      "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 223,
-      "entradas_mes": 5,
-      "saidas_mes": 8,
-      "entradas_mes_anterior": 10,
-      "saidas_mes_anterior": 16,
-      "valor_causa": 30285306.18
-    },
-    {
       "nome": "Bruna do Nascimento Andrade(BNA)",
       "andamento": 223,
       "entradas_mes": 2,
@@ -1605,6 +1596,15 @@
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
       "valor_causa": 116148734.52
+    },
+    {
+      "nome": "Tamires Lins Costa(TLI)",
+      "andamento": 222,
+      "entradas_mes": 5,
+      "saidas_mes": 9,
+      "entradas_mes_anterior": 10,
+      "saidas_mes_anterior": 16,
+      "valor_causa": 30285306.18
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
@@ -1880,9 +1880,9 @@
     },
     {
       "nome": "MAHLE METAL - SBC",
-      "andamento": 255,
+      "andamento": 254,
       "entradas_mes": 2,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
       "valor_causa": 23708480.3,
@@ -2466,12 +2466,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "LP BENS",
-      "andamento": 222,
-      "entradas_mes": 1,
+      "andamento": 223,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116015831.93,
+      "valor_causa": 116148734.52,
       "alerta_entrada": false
     },
     {
@@ -3093,9 +3093,9 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 255,
+      "andamento": 254,
       "entradas_mes": 2,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
       "valor_causa": 23708480.3,
@@ -3939,17 +3939,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "LP BENS",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 132902.59,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4290,12 +4279,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 222,
-      "entradas_mes": 1,
+      "andamento": 223,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116015831.93
+      "valor_causa": 116148734.52
     },
     {
       "grupo": "Grupo B3",
@@ -4520,9 +4509,9 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 223,
+      "andamento": 222,
       "entradas_mes": 5,
-      "saidas_mes": 8,
+      "saidas_mes": 9,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
       "valor_causa": 30285306.18
@@ -4786,16 +4775,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 2624477.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Bruna do Nascimento Andrade(BNA)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 132902.59
     },
     {
       "grupo": "Sem grupo",
@@ -7082,9 +7061,9 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 255,
+      "andamento": 254,
       "entradas_mes": 2,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
       "valor_causa": 23708480.3
@@ -8507,11 +8486,6 @@
       "numero_processo": "0001361-63.2026.5.23.0038",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
-    },
-    {
-      "numero_processo": "1002120-26.2026.5.02.0060",
-      "cliente": "LP BENS",
-      "profissional": "Bruna do Nascimento Andrade(BNA)"
     },
     {
       "numero_processo": "0012455-28.2026.5.15.0071",
