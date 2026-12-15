@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15T12:30:19",
+  "atualizado_em": "2026-12-15T12:45:24",
   "kpis": {
     "total_andamento": 8040,
     "entradas_hoje": 0,
@@ -318,12 +318,12 @@
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2206,
-      "entradas_mes": 64,
+      "andamento": 2207,
+      "entradas_mes": 65,
       "saidas_mes": 30,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 495274492.99
+      "valor_causa": 495315741.47
     },
     {
       "nome": "Grupo E1",
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 77,
-      "entradas_mes": 71,
+      "andamento": 76,
+      "entradas_mes": 70,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 28109520.84
+      "valor_causa": 28068272.36
     },
     {
       "nome": "Grupo A1",
@@ -700,21 +700,21 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 465,
+      "andamento": 464,
       "entradas_mes": 33,
       "saidas_mes": 6,
       "entradas_mes_anterior": 64,
       "saidas_mes_anterior": 6,
-      "valor_causa": 113896141.65
+      "valor_causa": 113872192.86
     },
     {
       "nome": "Instrução",
-      "andamento": 3228,
+      "andamento": 3229,
       "entradas_mes": 167,
       "saidas_mes": 28,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1013798526.86
+      "valor_causa": 1013822475.65
     },
     {
       "nome": "Sentença",
@@ -749,12 +749,12 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E2",
-      "andamento": 185,
+      "andamento": 184,
       "entradas_mes": 3,
       "saidas_mes": 3,
       "entradas_mes_anterior": 31,
       "saidas_mes_anterior": 3,
-      "valor_causa": 46283038.76
+      "valor_causa": 46259089.97
     },
     {
       "fase": "Ajuizamento",
@@ -969,12 +969,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 940,
-      "entradas_mes": 61,
+      "andamento": 942,
+      "entradas_mes": 62,
       "saidas_mes": 9,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 203040023.99
+      "valor_causa": 203105221.26
     },
     {
       "fase": "Instrução",
@@ -1058,16 +1058,6 @@
     },
     {
       "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 13,
-      "entradas_mes": 10,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4969365.28
-    },
-    {
-      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1075,6 +1065,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
+    },
+    {
+      "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 12,
+      "entradas_mes": 9,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4928116.8
     },
     {
       "fase": "Instrução",
@@ -3379,12 +3379,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 97,
-      "entradas_mes": 13,
+      "andamento": 98,
+      "entradas_mes": 14,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 17793536.48,
+      "valor_causa": 17834784.96,
       "alerta_entrada": false
     },
     {
@@ -3917,17 +3917,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 749371.55,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3990,6 +3979,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 708123.07,
       "alerta_entrada": false
     },
     {
@@ -4669,12 +4669,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 107,
-      "entradas_mes": 9,
+      "andamento": 108,
+      "entradas_mes": 10,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 14025360.8
+      "valor_causa": 14066609.28
     },
     {
       "grupo": "Grupo E2",
@@ -4768,16 +4768,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 749371.55
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4815,6 +4805,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 708123.07
     },
     {
       "grupo": "Sem grupo",
@@ -8506,11 +8506,6 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
-      "numero_processo": "0001395-25.2026.5.23.0107",
-      "cliente": "INPASA SINOP",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
