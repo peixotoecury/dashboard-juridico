@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-15T16:30:28",
+  "atualizado_em": "2026-12-15T16:45:19",
   "kpis": {
-    "total_andamento": 8041,
+    "total_andamento": 8040,
     "entradas_hoje": 4,
-    "saidas_hoje": 8,
+    "saidas_hoje": 9,
     "entradas_ontem": 19,
     "saidas_ontem": 7,
     "entradas_mes": 250,
-    "saidas_mes": 106,
+    "saidas_mes": 107,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
     "valor_causa_total": 2018342104.21,
-    "saldo_mes": 144
+    "saldo_mes": 143
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-15",
       "entradas": 4,
-      "saidas": 8
+      "saidas": 9
     }
   ],
   "por_grupo": [
@@ -336,9 +336,9 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1395,
+      "andamento": 1394,
       "entradas_mes": 22,
-      "saidas_mes": 21,
+      "saidas_mes": 22,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346120584.12
@@ -455,9 +455,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6081,
+      "andamento": 6080,
       "entradas_mes": 162,
-      "saidas_mes": 81,
+      "saidas_mes": 82,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
       "valor_causa": 1583527354.22
@@ -736,9 +736,9 @@
     },
     {
       "nome": "Execução",
-      "andamento": 931,
+      "andamento": 930,
       "entradas_mes": 6,
-      "saidas_mes": 28,
+      "saidas_mes": 29,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
       "valor_causa": 144495378.89
@@ -889,9 +889,9 @@
     {
       "fase": "Execução",
       "grupo": "Grupo B1",
-      "andamento": 162,
+      "andamento": 161,
       "entradas_mes": 0,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 17,
       "valor_causa": 24862324.35
@@ -1460,15 +1460,6 @@
       "valor_causa": 49230192.75
     },
     {
-      "nome": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 291,
-      "entradas_mes": 3,
-      "saidas_mes": 4,
-      "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 3,
-      "valor_causa": 80509004.22
-    },
-    {
       "nome": "Rafael Camargo Felisbino(RCF)",
       "andamento": 290,
       "entradas_mes": 12,
@@ -1476,6 +1467,15 @@
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 1,
       "valor_causa": 111953096.59
+    },
+    {
+      "nome": "Guilherme Silva Morimoto(GSM)",
+      "andamento": 290,
+      "entradas_mes": 3,
+      "saidas_mes": 5,
+      "entradas_mes_anterior": 9,
+      "saidas_mes_anterior": 3,
+      "valor_causa": 80509004.22
     },
     {
       "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
@@ -1760,9 +1760,9 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1397,
+      "andamento": 1396,
       "entradas_mes": 24,
-      "saidas_mes": 21,
+      "saidas_mes": 22,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346678115.5,
@@ -2392,9 +2392,9 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1395,
+      "andamento": 1394,
       "entradas_mes": 22,
-      "saidas_mes": 21,
+      "saidas_mes": 22,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346120584.12,
@@ -4150,9 +4150,9 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 241,
+      "andamento": 240,
       "entradas_mes": 2,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 0,
       "valor_causa": 58848126.94
@@ -6942,9 +6942,9 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1373,
+      "andamento": 1372,
       "entradas_mes": 24,
-      "saidas_mes": 20,
+      "saidas_mes": 21,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
       "valor_causa": 335085092.39
