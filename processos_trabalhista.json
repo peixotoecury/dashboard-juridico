@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-15T13:30:19",
+  "atualizado_em": "2026-12-15T13:45:19",
   "kpis": {
-    "total_andamento": 8040,
-    "entradas_hoje": 0,
+    "total_andamento": 8044,
+    "entradas_hoje": 4,
     "saidas_hoje": 5,
     "entradas_ontem": 19,
     "saidas_ontem": 7,
-    "entradas_mes": 246,
+    "entradas_mes": 250,
     "saidas_mes": 103,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2017631461.88,
-    "saldo_mes": 143
+    "valor_causa_total": 2018772319.18,
+    "saldo_mes": 147
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-15",
-      "entradas": 0,
+      "entradas": 4,
       "saidas": 5
     }
   ],
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 73,
-      "entradas_mes": 67,
+      "andamento": 77,
+      "entradas_mes": 71,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 27690772.35
+      "valor_causa": 28831629.65
     },
     {
       "nome": "Grupo A1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6080,
-      "entradas_mes": 158,
+      "andamento": 6084,
+      "entradas_mes": 162,
       "saidas_mes": 78,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1582816711.89
+      "valor_causa": 1583957569.19
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3229,
-      "entradas_mes": 167,
+      "andamento": 3233,
+      "entradas_mes": 171,
       "saidas_mes": 28,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1013822475.65
+      "valor_causa": 1014963332.95
     },
     {
       "nome": "Sentença",
@@ -1058,6 +1058,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 13,
+      "entradas_mes": 10,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5691474.09
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1065,16 +1075,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 9,
-      "entradas_mes": 6,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4550616.79
     },
     {
       "fase": "Instrução",
@@ -1410,8 +1410,8 @@
   "por_profissional": [
     {
       "nome": "Rafael Yepez do Lago(RYL)",
-      "andamento": 425,
-      "entradas_mes": 13,
+      "andamento": 426,
+      "entradas_mes": 14,
       "saidas_mes": 7,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
@@ -1464,12 +1464,12 @@
     },
     {
       "nome": "Joice Ramos Miranda(JRM)",
-      "andamento": 312,
-      "entradas_mes": 3,
+      "andamento": 313,
+      "entradas_mes": 4,
       "saidas_mes": 6,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 3,
-      "valor_causa": 78604744.95
+      "valor_causa": 79130344.65
     },
     {
       "nome": "Beatriz Santiago de Souza(BSO)",
@@ -1572,12 +1572,12 @@
     },
     {
       "nome": "Paloma da Silva Santos(PSI)",
-      "andamento": 251,
-      "entradas_mes": 6,
+      "andamento": 252,
+      "entradas_mes": 7,
       "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 18,
-      "valor_causa": 57539929.32
+      "valor_causa": 58096984.46
     },
     {
       "nome": "Bruna do Nascimento Andrade(BNA)",
@@ -1671,12 +1671,12 @@
     },
     {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 109,
-      "entradas_mes": 11,
+      "andamento": 110,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 14774732.35
+      "valor_causa": 14832934.81
     },
     {
       "nome": "Vinicius da Silva Cerqueira(VSI)",
@@ -1820,12 +1820,12 @@
     },
     {
       "nome": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 694,
-      "entradas_mes": 11,
+      "andamento": 695,
+      "entradas_mes": 12,
       "saidas_mes": 16,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 32,
-      "valor_causa": 142597726.57,
+      "valor_causa": 143123326.27,
       "alerta_entrada": false
     },
     {
@@ -1840,12 +1840,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 349,
-      "entradas_mes": 7,
+      "andamento": 350,
+      "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72326645.41,
+      "valor_causa": 72883700.55,
       "alerta_entrada": true
     },
     {
@@ -1960,8 +1960,8 @@
     },
     {
       "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 102,
-      "entradas_mes": 7,
+      "andamento": 103,
+      "entradas_mes": 8,
       "saidas_mes": 4,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
@@ -1970,12 +1970,12 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 99,
-      "entradas_mes": 15,
+      "andamento": 100,
+      "entradas_mes": 16,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 18542908.03,
+      "valor_causa": 18601110.49,
       "alerta_entrada": false
     },
     {
@@ -3917,6 +3917,39 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "SYNGENTA PROTEÇÃO DE",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 571677.3,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "MAHLE METAL - MOGI",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1153081.14,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 766325.53,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3950,6 +3983,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "EUROCHEM FTO MATRIZ",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 0.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 1,
       "entradas_mes": 1,
@@ -3961,17 +4005,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "MAHLE METAL - MOGI",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 596026.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "PILKINGTON (NSG)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -3979,28 +4012,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 29420.51,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 46077.6,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 708123.07,
       "alerta_entrada": false
     },
     {
@@ -4770,12 +4781,32 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 3,
-      "entradas_mes": 0,
+      "andamento": 4,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 976965.27
+      "valor_causa": 1534020.41
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Rafael Yepez do Lago(RYL)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 150000.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 766325.53
     },
     {
       "grupo": "Sem grupo",
@@ -4799,13 +4830,13 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Rafael Yepez do Lago(RYL)",
+      "profissional": "Joice Ramos Miranda(JRM)",
       "andamento": 1,
       "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 150000.0
+      "valor_causa": 525599.7
     },
     {
       "grupo": "Sem grupo",
@@ -4826,16 +4857,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 708123.07
     },
     {
       "grupo": "Sem grupo",
@@ -7012,12 +7033,12 @@
     {
       "estado": "SP",
       "cliente": "SYNGENTA PROTEÇÃO DE",
-      "andamento": 588,
-      "entradas_mes": 4,
+      "andamento": 589,
+      "entradas_mes": 5,
       "saidas_mes": 15,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 26,
-      "valor_causa": 127255180.63
+      "valor_causa": 127780780.33
     },
     {
       "estado": "SP",
@@ -7032,12 +7053,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 348,
-      "entradas_mes": 6,
+      "andamento": 349,
+      "entradas_mes": 7,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 23,
-      "valor_causa": 72318949.28
+      "valor_causa": 72876004.42
     },
     {
       "estado": "SP",
@@ -7281,6 +7302,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "EUROCHEM FTO MATRIZ",
+      "andamento": 14,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2302241.82
+    },
+    {
+      "estado": "SP",
       "cliente": "FERRERO DO BRASIL",
       "andamento": 13,
       "entradas_mes": 0,
@@ -7288,16 +7319,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 1,
       "valor_causa": 7219642.23
-    },
-    {
-      "estado": "SP",
-      "cliente": "EUROCHEM FTO MATRIZ",
-      "andamento": 13,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2302241.82
     },
     {
       "estado": "SP",
@@ -7511,6 +7532,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "INPASA SINOP",
+      "andamento": 4,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 714137.86
+    },
+    {
+      "estado": "SP",
       "cliente": "EDUARDO RUDGE",
       "andamento": 4,
       "entradas_mes": 0,
@@ -7578,16 +7609,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 905667.83
-    },
-    {
-      "estado": "SP",
-      "cliente": "INPASA SINOP",
-      "andamento": 3,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 655935.4
     },
     {
       "estado": "SP",
@@ -8443,12 +8464,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 349,
-      "entradas_mes": 7,
+      "andamento": 350,
+      "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72326645.41,
+      "valor_causa": 72883700.55,
       "alerta_entrada": true
     },
     {
@@ -8473,8 +8494,8 @@
     },
     {
       "nome": "EUROCHEM FTO MATRIZ",
-      "andamento": 102,
-      "entradas_mes": 7,
+      "andamento": 103,
+      "entradas_mes": 8,
       "saidas_mes": 4,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
@@ -8514,9 +8535,24 @@
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
     {
+      "numero_processo": "0002228-76.2026.5.18.0141",
+      "cliente": "EUROCHEM FTO MATRIZ",
+      "profissional": "Rafael Yepez do Lago(RYL)"
+    },
+    {
+      "numero_processo": "0011862-25.2026.5.15.0030",
+      "cliente": "INPASA SINOP",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
       "numero_processo": "0001361-63.2026.5.23.0038",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
+      "numero_processo": "0012692-62.2026.5.15.0071",
+      "cliente": "MAHLE METAL - MOGI",
+      "profissional": "Paloma da Silva Santos(PSI)"
     },
     {
       "numero_processo": "0012455-28.2026.5.15.0071",
@@ -8635,11 +8671,6 @@
     },
     {
       "numero_processo": "0000092-35.2022.5.19.0007",
-      "cliente": "MARJAN INDUSTRIA",
-      "profissional": "Cassio Mortari(CMO)"
-    },
-    {
-      "numero_processo": "0020605-05.2025.5.04.0664",
       "cliente": "MARJAN INDUSTRIA",
       "profissional": "Cassio Mortari(CMO)"
     },
@@ -8844,9 +8875,19 @@
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
     },
     {
+      "numero_processo": "0020605-05.2025.5.04.0664",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
       "numero_processo": "0011291-78.2026.5.15.0119",
       "cliente": "PILKINGTON (NSG)",
       "profissional": "Bruno Tanganelli Farah(BTF)"
+    },
+    {
+      "numero_processo": "0012001-77.2026.5.15.0126",
+      "cliente": "SYNGENTA PROTEÇÃO DE",
+      "profissional": "Joice Ramos Miranda(JRM)"
     },
     {
       "numero_processo": "0012653-18.2026.5.15.0022",
