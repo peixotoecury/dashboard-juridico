@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-15T14:45:22",
+  "atualizado_em": "2026-12-15T15:00:29",
   "kpis": {
-    "total_andamento": 8044,
+    "total_andamento": 8043,
     "entradas_hoje": 4,
-    "saidas_hoje": 5,
+    "saidas_hoje": 6,
     "entradas_ontem": 19,
     "saidas_ontem": 7,
     "entradas_mes": 250,
-    "saidas_mes": 103,
+    "saidas_mes": 104,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2018772319.18,
-    "saldo_mes": 147
+    "valor_causa_total": 2018342104.21,
+    "saldo_mes": 146
   },
   "serie_diaria": [
     {
@@ -312,18 +312,18 @@
     {
       "data": "2026-12-15",
       "entradas": 4,
-      "saidas": 5
+      "saidas": 6
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
       "andamento": 2208,
-      "entradas_mes": 66,
-      "saidas_mes": 30,
+      "entradas_mes": 67,
+      "saidas_mes": 31,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 495315741.47
+      "valor_causa": 494943728.96
     },
     {
       "nome": "Grupo E1",
@@ -399,12 +399,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 74,
-      "entradas_mes": 68,
+      "andamento": 73,
+      "entradas_mes": 67,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 27748974.81
+      "valor_causa": 27690772.35
     },
     {
       "nome": "Grupo A1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6084,
+      "andamento": 6083,
       "entradas_mes": 162,
-      "saidas_mes": 78,
+      "saidas_mes": 79,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1583957569.19
+      "valor_causa": 1583527354.22
     },
     {
       "nome": "MG",
@@ -736,12 +736,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 932,
+      "andamento": 931,
       "entradas_mes": 6,
-      "saidas_mes": 27,
+      "saidas_mes": 28,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 144925593.86
+      "valor_causa": 144495378.89
     }
   ],
   "por_fase_outras": 416,
@@ -869,12 +869,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E2",
-      "andamento": 327,
+      "andamento": 326,
       "entradas_mes": 0,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 15,
-      "valor_causa": 52166228.19
+      "valor_causa": 51736013.22
     },
     {
       "fase": "Execução",
@@ -969,12 +969,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 943,
-      "entradas_mes": 63,
+      "andamento": 944,
+      "entradas_mes": 64,
       "saidas_mes": 9,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 203105221.26
+      "valor_causa": 203163423.72
     },
     {
       "fase": "Instrução",
@@ -1069,12 +1069,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 10,
-      "entradas_mes": 7,
+      "andamento": 9,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4608819.25
+      "valor_causa": 4550616.79
     },
     {
       "fase": "Instrução",
@@ -1446,12 +1446,12 @@
     },
     {
       "nome": "Lucas Willott Pereira(LWP)",
-      "andamento": 353,
+      "andamento": 352,
       "entradas_mes": 8,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 12,
-      "valor_causa": 37857150.18
+      "valor_causa": 37426935.21
     },
     {
       "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
@@ -1800,12 +1800,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 775,
+      "andamento": 774,
       "entradas_mes": 22,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224168550.13,
+      "valor_causa": 223738335.16,
       "alerta_entrada": true
     },
     {
@@ -3335,12 +3335,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 774,
+      "andamento": 773,
       "entradas_mes": 21,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224018550.13,
+      "valor_causa": 223588335.16,
       "alerta_entrada": true
     },
     {
@@ -3390,12 +3390,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "INPASA SINOP",
-      "andamento": 98,
-      "entradas_mes": 14,
+      "andamento": 99,
+      "entradas_mes": 15,
       "saidas_mes": 1,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 17834784.96,
+      "valor_causa": 17892987.42,
       "alerta_entrada": false
     },
     {
@@ -3917,17 +3917,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "INPASA SINOP",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 766325.53,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4001,6 +3990,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "INPASA SINOP",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 708123.07,
       "alerta_entrada": false
     },
     {
@@ -4640,12 +4640,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Lucas Willott Pereira(LWP)",
-      "andamento": 352,
+      "andamento": 351,
       "entradas_mes": 8,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 12,
-      "valor_causa": 37678612.1
+      "valor_causa": 37248397.13
     },
     {
       "grupo": "Grupo E2",
@@ -4690,12 +4690,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 108,
-      "entradas_mes": 10,
+      "andamento": 109,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 14066609.28
+      "valor_causa": 14124811.74
     },
     {
       "grupo": "Grupo E2",
@@ -4779,16 +4779,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 766325.53
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4836,6 +4826,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 708123.07
     },
     {
       "grupo": "Sem grupo",
@@ -7022,12 +7022,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 433,
+      "andamento": 432,
       "entradas_mes": 13,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 107852677.42
+      "valor_causa": 107422462.45
     },
     {
       "estado": "SP",
@@ -8423,12 +8423,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 775,
+      "andamento": 774,
       "entradas_mes": 22,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224168550.13,
+      "valor_causa": 223738335.16,
       "alerta_entrada": true
     },
     {
@@ -8512,11 +8512,6 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
-      "numero_processo": "0011862-25.2026.5.15.0030",
-      "cliente": "INPASA SINOP",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
@@ -8794,11 +8789,6 @@
       "profissional": "Cassio Mortari(CMO)"
     },
     {
-      "numero_processo": "1002039-88.2026.5.02.070",
-      "cliente": "MARJAN INDUSTRIA",
-      "profissional": "Cassio Mortari(CMO)"
-    },
-    {
       "numero_processo": "1002073-24.2026.5.02.0716",
       "cliente": "MARJAN INDUSTRIA",
       "profissional": "Cassio Mortari(CMO)"
@@ -8845,6 +8835,11 @@
     },
     {
       "numero_processo": "0000522-67.2025.5.09.0004",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1001819-78.2026.5.02.0028",
       "cliente": "MARJAN INDUSTRIA",
       "profissional": "Cassio Mortari(CMO)"
     },
