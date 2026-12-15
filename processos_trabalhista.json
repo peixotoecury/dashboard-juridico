@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-15T15:15:19",
+  "atualizado_em": "2026-12-15T15:30:19",
   "kpis": {
-    "total_andamento": 8043,
+    "total_andamento": 8042,
     "entradas_hoje": 4,
-    "saidas_hoje": 6,
+    "saidas_hoje": 7,
     "entradas_ontem": 19,
     "saidas_ontem": 7,
     "entradas_mes": 250,
-    "saidas_mes": 104,
+    "saidas_mes": 105,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
     "valor_causa_total": 2018342104.21,
-    "saldo_mes": 146
+    "saldo_mes": 145
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-15",
       "entradas": 4,
-      "saidas": 6
+      "saidas": 7
     }
   ],
   "por_grupo": [
@@ -336,9 +336,9 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1396,
+      "andamento": 1395,
       "entradas_mes": 22,
-      "saidas_mes": 20,
+      "saidas_mes": 21,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346120584.12
@@ -455,9 +455,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6083,
+      "andamento": 6082,
       "entradas_mes": 162,
-      "saidas_mes": 79,
+      "saidas_mes": 80,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
       "valor_causa": 1583527354.22
@@ -727,9 +727,9 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2971,
+      "andamento": 2970,
       "entradas_mes": 23,
-      "saidas_mes": 26,
+      "saidas_mes": 27,
       "entradas_mes_anterior": 41,
       "saidas_mes_anterior": 63,
       "valor_causa": 703456564.91
@@ -1219,9 +1219,9 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 836,
+      "andamento": 835,
       "entradas_mes": 0,
-      "saidas_mes": 8,
+      "saidas_mes": 9,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 23,
       "valor_causa": 177803769.36
@@ -1607,15 +1607,6 @@
       "valor_causa": 30346452.58
     },
     {
-      "nome": "Thais Amaral Rocca(TAR)",
-      "andamento": 201,
-      "entradas_mes": 6,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 3,
-      "valor_causa": 31639126.51
-    },
-    {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
       "andamento": 200,
       "entradas_mes": 2,
@@ -1623,6 +1614,15 @@
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 16,
       "valor_causa": 38081049.49
+    },
+    {
+      "nome": "Thais Amaral Rocca(TAR)",
+      "andamento": 200,
+      "entradas_mes": 6,
+      "saidas_mes": 2,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 3,
+      "valor_causa": 31639126.51
     },
     {
       "nome": "Thiago Frid Figueiredo Rossi(TFR)",
@@ -1790,9 +1790,9 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1398,
+      "andamento": 1397,
       "entradas_mes": 24,
-      "saidas_mes": 20,
+      "saidas_mes": 21,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346678115.5,
@@ -2422,9 +2422,9 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1396,
+      "andamento": 1395,
       "entradas_mes": 22,
-      "saidas_mes": 20,
+      "saidas_mes": 21,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 346120584.12,
@@ -4190,9 +4190,9 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Thais Amaral Rocca(TAR)",
-      "andamento": 201,
+      "andamento": 200,
       "entradas_mes": 6,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 3,
       "valor_causa": 31639126.51
@@ -6992,9 +6992,9 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1374,
+      "andamento": 1373,
       "entradas_mes": 24,
-      "saidas_mes": 19,
+      "saidas_mes": 20,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
       "valor_causa": 335085092.39
@@ -8534,6 +8534,11 @@
       "profissional": "Paloma da Silva Santos(PSI)"
     },
     {
+      "numero_processo": "1002330-40.2026.5.02.0719",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
       "numero_processo": "0000164-31.2022.5.08.0006",
       "cliente": "MARJAN INDUSTRIA",
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
@@ -8802,11 +8807,6 @@
       "numero_processo": "0010506-94.2023.5.03.0042",
       "cliente": "MARJAN INDUSTRIA",
       "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
-    },
-    {
-      "numero_processo": "1002330-40.2026.5.02.0719",
-      "cliente": "MARJAN INDUSTRIA",
-      "profissional": "Cassio Mortari(CMO)"
     },
     {
       "numero_processo": "1002327-39.2026.5.02.0702",
