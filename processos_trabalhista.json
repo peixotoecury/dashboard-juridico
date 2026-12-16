@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-16T16:00:22",
+  "atualizado_em": "2026-12-16T16:15:23",
   "kpis": {
-    "total_andamento": 8042,
+    "total_andamento": 8043,
     "entradas_hoje": 0,
     "saidas_hoje": 7,
     "entradas_ontem": 19,
@@ -10,7 +10,7 @@
     "saidas_mes": 123,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2012641899.66,
+    "valor_causa_total": 2014657905.55,
     "saldo_mes": 142
   },
   "serie_diaria": [
@@ -323,7 +323,7 @@
       "saidas_mes": 38,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 516318883.71
+      "valor_causa": 517172124.6
     },
     {
       "nome": "Grupo E1",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 12,
+      "andamento": 13,
       "entradas_mes": 5,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5323674.83
+      "valor_causa": 6486439.83
     },
     {
       "nome": "Sócios",
@@ -464,12 +464,12 @@
     },
     {
       "nome": "MG",
-      "andamento": 564,
+      "andamento": 565,
       "entradas_mes": 24,
       "saidas_mes": 11,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 141400138.07
+      "valor_causa": 142562903.07
     },
     {
       "nome": "PR",
@@ -622,7 +622,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 2910112.32
+      "valor_causa": 3763353.21
     },
     {
       "nome": "PI",
@@ -732,16 +732,16 @@
       "saidas_mes": 31,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 63,
-      "valor_causa": 705993135.01
+      "valor_causa": 706846375.9
     },
     {
       "nome": "Execução",
-      "andamento": 926,
+      "andamento": 927,
       "entradas_mes": 6,
       "saidas_mes": 35,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 55,
-      "valor_causa": 143840878.8
+      "valor_causa": 145003643.8
     }
   ],
   "por_fase_outras": 416,
@@ -938,6 +938,16 @@
     },
     {
       "fase": "Execução",
+      "grupo": "Sem grupo",
+      "andamento": 3,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1543704.27
+    },
+    {
+      "fase": "Execução",
       "grupo": "Grupo C3",
       "andamento": 2,
       "entradas_mes": 0,
@@ -945,16 +955,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 63329.08
-    },
-    {
-      "fase": "Execução",
-      "grupo": "Sem grupo",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 380939.27
     },
     {
       "fase": "Execução",
@@ -1234,7 +1234,7 @@
       "saidas_mes": 7,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 6,
-      "valor_causa": 195611109.74
+      "valor_causa": 196464350.63
     },
     {
       "fase": "Recurso",
@@ -1439,7 +1439,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 6,
-      "valor_causa": 166827934.64
+      "valor_causa": 167681175.53
     },
     {
       "nome": "Beatriz Santiago de Souza(BSO)",
@@ -1449,6 +1449,15 @@
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 9,
       "valor_causa": 65325640.84
+    },
+    {
+      "nome": "Rafael Camargo Felisbino(RCF)",
+      "andamento": 291,
+      "entradas_mes": 12,
+      "saidas_mes": 2,
+      "entradas_mes_anterior": 13,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 113115861.59
     },
     {
       "nome": "Guilherme Silva Morimoto(GSM)",
@@ -1467,15 +1476,6 @@
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
       "valor_causa": 48919981.04
-    },
-    {
-      "nome": "Rafael Camargo Felisbino(RCF)",
-      "andamento": 290,
-      "entradas_mes": 12,
-      "saidas_mes": 2,
-      "entradas_mes_anterior": 13,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 111953096.59
     },
     {
       "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
@@ -1770,12 +1770,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 771,
+      "andamento": 772,
       "entradas_mes": 22,
       "saidas_mes": 10,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 223377791.33,
+      "valor_causa": 224540556.33,
       "alerta_entrada": true
     },
     {
@@ -3387,7 +3387,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 21513856.63,
+      "valor_causa": 22367097.52,
       "alerta_entrada": true
     },
     {
@@ -3887,6 +3887,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1312765.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3927,17 +3938,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 2624477.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 150000.0,
       "alerta_entrada": false
     },
     {
@@ -4625,7 +4625,7 @@
       "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 6,
-      "valor_causa": 166790388.92
+      "valor_causa": 167643629.81
     },
     {
       "grupo": "Grupo E2",
@@ -4756,6 +4756,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 150000.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Rafael Camargo Felisbino(RCF)",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1162765.0
     },
     {
       "grupo": "Sem grupo",
@@ -5452,12 +5462,12 @@
     {
       "estado": "MG",
       "cliente": "BP BIOENERGIA",
-      "andamento": 218,
+      "andamento": 219,
       "entradas_mes": 5,
       "saidas_mes": 2,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 8,
-      "valor_causa": 81438994.63
+      "valor_causa": 82601759.63
     },
     {
       "estado": "MG",
@@ -6037,7 +6047,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
+      "valor_causa": 853240.89
     },
     {
       "estado": "PE",
@@ -8373,12 +8383,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 771,
+      "andamento": 772,
       "entradas_mes": 22,
       "saidas_mes": 10,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 223377791.33,
+      "valor_causa": 224540556.33,
       "alerta_entrada": true
     },
     {
@@ -8438,7 +8448,7 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 21550708.63,
+      "valor_causa": 22403949.52,
       "alerta_entrada": true
     }
   ],
@@ -8447,6 +8457,11 @@
       "numero_processo": "0010831-96.2014.5.15.0027",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Yepez do Lago(RYL)"
+    },
+    {
+      "numero_processo": "0010641-63.2021.5.03.0176",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Rafael Camargo Felisbino(RCF)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
