@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-16T12:00:22",
+  "atualizado_em": "2026-12-16T12:15:21",
   "kpis": {
-    "total_andamento": 8043,
+    "total_andamento": 8045,
     "entradas_hoje": 0,
     "saidas_hoje": 4,
     "entradas_ontem": 19,
@@ -10,7 +10,7 @@
     "saidas_mes": 120,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2012912119.43,
+    "valor_causa_total": 2012952111.37,
     "saldo_mes": 145
   },
   "serie_diaria": [
@@ -327,12 +327,12 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1753,
+      "andamento": 1754,
       "entradas_mes": 29,
       "saidas_mes": 43,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 310956253.22
+      "valor_causa": 310996245.16
     },
     {
       "nome": "Grupo B1",
@@ -408,7 +408,7 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 23,
+      "andamento": 24,
       "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6085,
+      "andamento": 6087,
       "entradas_mes": 176,
       "saidas_mes": 91,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1579170237.54
+      "valor_causa": 1579210229.48
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3228,
+      "andamento": 3230,
       "entradas_mes": 185,
       "saidas_mes": 31,
       "entradas_mes_anterior": 407,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1007892343.77
+      "valor_causa": 1007932335.71
     },
     {
       "nome": "Sentença",
@@ -979,12 +979,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 711,
+      "andamento": 712,
       "entradas_mes": 14,
       "saidas_mes": 10,
       "entradas_mes_anterior": 23,
       "saidas_mes_anterior": 27,
-      "valor_causa": 158151479.15
+      "valor_causa": 158191471.09
     },
     {
       "fase": "Instrução",
@@ -1059,7 +1059,7 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 20,
+      "andamento": 21,
       "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
@@ -1532,6 +1532,15 @@
       "valor_causa": 67936591.31
     },
     {
+      "nome": "Paloma da Silva Santos(PSI)",
+      "andamento": 254,
+      "entradas_mes": 7,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 8,
+      "saidas_mes_anterior": 18,
+      "valor_causa": 58136976.4
+    },
+    {
       "nome": "Erik Mota Coppi(ECO)",
       "andamento": 253,
       "entradas_mes": 3,
@@ -1539,15 +1548,6 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
       "valor_causa": 48002664.06
-    },
-    {
-      "nome": "Paloma da Silva Santos(PSI)",
-      "andamento": 252,
-      "entradas_mes": 7,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 8,
-      "saidas_mes_anterior": 18,
-      "valor_causa": 58096984.46
     },
     {
       "nome": "Bruna do Nascimento Andrade(BNA)",
@@ -1810,12 +1810,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 350,
+      "andamento": 352,
       "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72883700.55,
+      "valor_causa": 72923692.49,
       "alerta_entrada": true
     },
     {
@@ -3052,12 +3052,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 349,
+      "andamento": 350,
       "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72287674.55,
+      "valor_causa": 72327666.49,
       "alerta_entrada": true
     },
     {
@@ -3920,6 +3920,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "MAHLE METAL - MOGI",
+      "andamento": 2,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 596026.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE THERMAL",
       "andamento": 2,
       "entradas_mes": 0,
@@ -3971,17 +3982,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 114246.54,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "MAHLE METAL - MOGI",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 596026.0,
       "alerta_entrada": false
     },
     {
@@ -4492,12 +4492,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 249,
+      "andamento": 250,
       "entradas_mes": 7,
       "saidas_mes": 3,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 18,
-      "valor_causa": 57120019.19
+      "valor_causa": 57160011.13
     },
     {
       "grupo": "Grupo E1",
@@ -4752,7 +4752,7 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
-      "andamento": 3,
+      "andamento": 4,
       "entradas_mes": 0,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
@@ -7054,12 +7054,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 349,
+      "andamento": 351,
       "entradas_mes": 7,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 23,
-      "valor_causa": 72876004.42
+      "valor_causa": 72915996.36
     },
     {
       "estado": "SP",
@@ -8465,12 +8465,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 350,
+      "andamento": 352,
       "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72883700.55,
+      "valor_causa": 72923692.49,
       "alerta_entrada": true
     },
     {
@@ -8597,6 +8597,11 @@
     },
     {
       "numero_processo": "0012455-28.2026.5.15.0071",
+      "cliente": "MAHLE METAL - MOGI",
+      "profissional": "Paloma da Silva Santos(PSI)"
+    },
+    {
+      "numero_processo": "0001463-67.2010.5.15.0071",
       "cliente": "MAHLE METAL - MOGI",
       "profissional": "Paloma da Silva Santos(PSI)"
     },
