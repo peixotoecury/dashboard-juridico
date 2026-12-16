@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-16T17:00:23",
+  "atualizado_em": "2026-12-16T17:15:26",
   "kpis": {
-    "total_andamento": 8042,
-    "entradas_hoje": 3,
-    "saidas_hoje": 11,
+    "total_andamento": 8040,
+    "entradas_hoje": 4,
+    "saidas_hoje": 13,
     "entradas_ontem": 19,
     "saidas_ontem": 18,
-    "entradas_mes": 268,
-    "saidas_mes": 127,
+    "entradas_mes": 269,
+    "saidas_mes": 129,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2016296445.85,
-    "saldo_mes": 141
+    "valor_causa_total": 2014846398.88,
+    "saldo_mes": 140
   },
   "serie_diaria": [
     {
@@ -311,14 +311,14 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 3,
-      "saidas": 11
+      "entradas": 4,
+      "saidas": 13
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2264,
+      "andamento": 2263,
       "entradas_mes": 133,
       "saidas_mes": 41,
       "entradas_mes_anterior": 94,
@@ -327,12 +327,12 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1753,
+      "andamento": 1751,
       "entradas_mes": 29,
-      "saidas_mes": 44,
+      "saidas_mes": 46,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
-      "valor_causa": 310910322.49
+      "valor_causa": 309460275.52
     },
     {
       "nome": "Grupo B1",
@@ -354,8 +354,8 @@
     },
     {
       "nome": "Grupo B2",
-      "andamento": 767,
-      "entradas_mes": 14,
+      "andamento": 768,
+      "entradas_mes": 15,
       "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
@@ -455,16 +455,16 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6081,
-      "entradas_mes": 177,
-      "saidas_mes": 98,
+      "andamento": 6080,
+      "entradas_mes": 178,
+      "saidas_mes": 100,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1578793557.6
+      "valor_causa": 1577343510.63
     },
     {
       "nome": "MG",
-      "andamento": 566,
+      "andamento": 565,
       "entradas_mes": 25,
       "saidas_mes": 11,
       "entradas_mes_anterior": 29,
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3229,
-      "entradas_mes": 188,
-      "saidas_mes": 35,
+      "andamento": 3228,
+      "entradas_mes": 189,
+      "saidas_mes": 37,
       "entradas_mes_anterior": 407,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1009570876.01
+      "valor_causa": 1008120829.04
     },
     {
       "nome": "Sentença",
@@ -744,7 +744,7 @@
       "valor_causa": 145003643.8
     }
   ],
-  "por_fase_outras": 416,
+  "por_fase_outras": 415,
   "por_fase_grupo": [
     {
       "fase": "Ajuizamento",
@@ -979,12 +979,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 711,
+      "andamento": 709,
       "entradas_mes": 14,
-      "saidas_mes": 11,
+      "saidas_mes": 13,
       "entradas_mes_anterior": 23,
       "saidas_mes_anterior": 27,
-      "valor_causa": 158105548.42
+      "valor_causa": 156655501.45
     },
     {
       "fase": "Instrução",
@@ -1019,8 +1019,8 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B2",
-      "andamento": 174,
-      "entradas_mes": 14,
+      "andamento": 175,
+      "entradas_mes": 15,
       "saidas_mes": 2,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 1,
@@ -1099,7 +1099,7 @@
     {
       "fase": "Outras",
       "grupo": "Grupo E2",
-      "andamento": 147,
+      "andamento": 146,
       "entradas_mes": 10,
       "saidas_mes": 1,
       "entradas_mes_anterior": 10,
@@ -1416,7 +1416,7 @@
     },
     {
       "nome": "Lucas Willott Pereira(LWP)",
-      "andamento": 349,
+      "andamento": 348,
       "entradas_mes": 8,
       "saidas_mes": 11,
       "entradas_mes_anterior": 16,
@@ -1451,6 +1451,15 @@
       "valor_causa": 65325640.84
     },
     {
+      "nome": "Bruna Cembranelli Fazenda (BCF)",
+      "andamento": 292,
+      "entradas_mes": 5,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 8,
+      "saidas_mes_anterior": 3,
+      "valor_causa": 48919981.04
+    },
+    {
       "nome": "Rafael Camargo Felisbino(RCF)",
       "andamento": 291,
       "entradas_mes": 12,
@@ -1467,15 +1476,6 @@
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 3,
       "valor_causa": 80564570.04
-    },
-    {
-      "nome": "Bruna Cembranelli Fazenda (BCF)",
-      "andamento": 291,
-      "entradas_mes": 4,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 8,
-      "saidas_mes_anterior": 3,
-      "valor_causa": 48919981.04
     },
     {
       "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
@@ -1506,12 +1506,12 @@
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
-      "andamento": 272,
+      "andamento": 270,
       "entradas_mes": 0,
-      "saidas_mes": 6,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
-      "valor_causa": 27678521.75
+      "valor_causa": 26228474.78
     },
     {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
@@ -1559,22 +1559,22 @@
       "valor_causa": 116611589.88
     },
     {
-      "nome": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 223,
-      "entradas_mes": 1,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 5,
-      "valor_causa": 40171082.27
-    },
-    {
       "nome": "Tamires Lins Costa(TLI)",
-      "andamento": 223,
+      "andamento": 224,
       "entradas_mes": 5,
       "saidas_mes": 9,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
       "valor_causa": 30346452.58
+    },
+    {
+      "nome": "Vinícius Ronchi Arruda(VRO)",
+      "andamento": 222,
+      "entradas_mes": 1,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 5,
+      "valor_causa": 40171082.27
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
@@ -1770,7 +1770,7 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 770,
+      "andamento": 769,
       "entradas_mes": 23,
       "saidas_mes": 13,
       "entradas_mes_anterior": 25,
@@ -1780,8 +1780,8 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 749,
-      "entradas_mes": 14,
+      "andamento": 750,
+      "entradas_mes": 15,
       "saidas_mes": 8,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
@@ -2403,8 +2403,8 @@
     {
       "grupo": "Grupo B2",
       "cliente": "EMBRAER",
-      "andamento": 744,
-      "entradas_mes": 14,
+      "andamento": 745,
+      "entradas_mes": 15,
       "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
@@ -3096,12 +3096,12 @@
     {
       "grupo": "Grupo E1",
       "cliente": "DELL COMPUTADORES",
-      "andamento": 81,
+      "andamento": 79,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 8,
-      "valor_causa": 11027102.33,
+      "valor_causa": 9577055.36,
       "alerta_entrada": false
     },
     {
@@ -3305,7 +3305,7 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 768,
+      "andamento": 767,
       "entradas_mes": 22,
       "saidas_mes": 13,
       "entradas_mes_anterior": 25,
@@ -4231,8 +4231,8 @@
     {
       "grupo": "Grupo B2",
       "profissional": "Bruna Cembranelli Fazenda (BCF)",
-      "andamento": 222,
-      "entradas_mes": 3,
+      "andamento": 223,
+      "entradas_mes": 4,
       "saidas_mes": 2,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 0,
@@ -4471,12 +4471,12 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Júlia Priego Lopes da Silva(JPL)",
-      "andamento": 272,
+      "andamento": 270,
       "entradas_mes": 0,
-      "saidas_mes": 6,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
-      "valor_causa": 27678521.75
+      "valor_causa": 26228474.78
     },
     {
       "grupo": "Grupo E1",
@@ -4490,23 +4490,23 @@
     },
     {
       "grupo": "Grupo E1",
-      "profissional": "Vinícius Ronchi Arruda(VRO)",
-      "andamento": 223,
-      "entradas_mes": 1,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 5,
-      "valor_causa": 40171082.27
-    },
-    {
-      "grupo": "Grupo E1",
       "profissional": "Tamires Lins Costa(TLI)",
-      "andamento": 223,
+      "andamento": 224,
       "entradas_mes": 5,
       "saidas_mes": 9,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 16,
       "valor_causa": 30346452.58
+    },
+    {
+      "grupo": "Grupo E1",
+      "profissional": "Vinícius Ronchi Arruda(VRO)",
+      "andamento": 222,
+      "entradas_mes": 1,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 5,
+      "valor_causa": 40171082.27
     },
     {
       "grupo": "Grupo E1",
@@ -4621,7 +4621,7 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Lucas Willott Pereira(LWP)",
-      "andamento": 348,
+      "andamento": 347,
       "entradas_mes": 8,
       "saidas_mes": 11,
       "entradas_mes_anterior": 15,
@@ -5483,7 +5483,7 @@
     {
       "estado": "MG",
       "cliente": "BP BIOENERGIA",
-      "andamento": 220,
+      "andamento": 219,
       "entradas_mes": 6,
       "saidas_mes": 2,
       "entradas_mes_anterior": 4,
@@ -6983,8 +6983,8 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 730,
-      "entradas_mes": 13,
+      "andamento": 731,
+      "entradas_mes": 14,
       "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
@@ -7103,12 +7103,12 @@
     {
       "estado": "SP",
       "cliente": "DELL COMPUTADORES",
-      "andamento": 78,
+      "andamento": 76,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 7,
-      "valor_causa": 10894316.43
+      "valor_causa": 9444269.46
     },
     {
       "estado": "SP",
@@ -8404,7 +8404,7 @@
   "clientes_com_alerta": [
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 770,
+      "andamento": 769,
       "entradas_mes": 23,
       "saidas_mes": 13,
       "entradas_mes_anterior": 25,
