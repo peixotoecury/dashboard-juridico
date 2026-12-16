@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-16T18:30:22",
+  "atualizado_em": "2026-12-16T18:45:18",
   "kpis": {
-    "total_andamento": 8038,
+    "total_andamento": 8037,
     "entradas_hoje": 6,
-    "saidas_hoje": 17,
+    "saidas_hoje": 18,
     "entradas_ontem": 19,
     "saidas_ontem": 18,
     "entradas_mes": 271,
-    "saidas_mes": 133,
+    "saidas_mes": 134,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2014605074.88,
-    "saldo_mes": 138
+    "valor_causa_total": 2013429254.88,
+    "saldo_mes": 137
   },
   "serie_diaria": [
     {
@@ -312,18 +312,18 @@
     {
       "data": "2026-12-16",
       "entradas": 6,
-      "saidas": 17
+      "saidas": 18
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2259,
+      "andamento": 2258,
       "entradas_mes": 133,
-      "saidas_mes": 45,
+      "saidas_mes": 46,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 518396295.05
+      "valor_causa": 517220475.05
     },
     {
       "nome": "Grupo E1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6081,
+      "andamento": 6080,
       "entradas_mes": 180,
-      "saidas_mes": 101,
+      "saidas_mes": 102,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1577309397.15
+      "valor_causa": 1576133577.15
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3228,
+      "andamento": 3227,
       "entradas_mes": 190,
-      "saidas_mes": 38,
+      "saidas_mes": 39,
       "entradas_mes_anterior": 407,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1007716137.18
+      "valor_causa": 1006540317.18
     },
     {
       "nome": "Sentença",
@@ -969,12 +969,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 944,
+      "andamento": 943,
       "entradas_mes": 69,
-      "saidas_mes": 14,
+      "saidas_mes": 15,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 205340905.7
+      "valor_causa": 204165085.7
     },
     {
       "fase": "Instrução",
@@ -1380,12 +1380,12 @@
   "por_profissional": [
     {
       "nome": "Rafael Yepez do Lago(RYL)",
-      "andamento": 423,
+      "andamento": 422,
       "entradas_mes": 14,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
-      "valor_causa": 59117658.99
+      "valor_causa": 57941838.99
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
@@ -1770,12 +1770,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 765,
+      "andamento": 764,
       "entradas_mes": 23,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 225596094.41,
+      "valor_causa": 224420274.41,
       "alerta_entrada": true
     },
     {
@@ -1810,12 +1810,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 352,
+      "andamento": 350,
       "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72923692.49,
+      "valor_causa": 72999810.44,
       "alerta_entrada": true
     },
     {
@@ -1850,12 +1850,12 @@
     },
     {
       "nome": "MAHLE METAL - SBC",
-      "andamento": 254,
+      "andamento": 253,
       "entradas_mes": 2,
       "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 23708480.3,
+      "valor_causa": 22965567.45,
       "alerta_entrada": false
     },
     {
@@ -3052,23 +3052,23 @@
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 350,
+      "andamento": 348,
       "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72327666.49,
+      "valor_causa": 72403784.44,
       "alerta_entrada": true
     },
     {
       "grupo": "Grupo E1",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 254,
+      "andamento": 253,
       "entradas_mes": 2,
       "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 23708480.3,
+      "valor_causa": 22965567.45,
       "alerta_entrada": false
     },
     {
@@ -3161,6 +3161,17 @@
     },
     {
       "grupo": "Grupo E1",
+      "cliente": "MAHLE METAL -FILTROS",
+      "andamento": 5,
+      "entradas_mes": 0,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 998528.95,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo E1",
       "cliente": "COLÉGIO VÉRTICE",
       "andamento": 4,
       "entradas_mes": 0,
@@ -3212,17 +3223,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 304140.54,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo E1",
-      "cliente": "MAHLE METAL -FILTROS",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 331734.05,
       "alerta_entrada": false
     },
     {
@@ -3305,12 +3305,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 763,
+      "andamento": 762,
       "entradas_mes": 22,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224283329.41,
+      "valor_causa": 223107509.41,
       "alerta_entrada": true
     },
     {
@@ -4612,12 +4612,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Yepez do Lago(RYL)",
-      "andamento": 422,
+      "andamento": 421,
       "entradas_mes": 13,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
-      "valor_causa": 58967658.99
+      "valor_causa": 57791838.99
     },
     {
       "grupo": "Grupo E2",
@@ -7024,22 +7024,22 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 426,
+      "andamento": 425,
       "entradas_mes": 13,
-      "saidas_mes": 11,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 106905247.15
+      "valor_causa": 105729427.15
     },
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
-      "andamento": 351,
+      "andamento": 349,
       "entradas_mes": 7,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 23,
-      "valor_causa": 72915996.36
+      "valor_causa": 72992114.31
     },
     {
       "estado": "SP",
@@ -7074,12 +7074,12 @@
     {
       "estado": "SP",
       "cliente": "MAHLE METAL - SBC",
-      "andamento": 254,
+      "andamento": 253,
       "entradas_mes": 2,
       "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 11,
-      "valor_causa": 23708480.3
+      "valor_causa": 22965567.45
     },
     {
       "estado": "SP",
@@ -7453,6 +7453,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "MAHLE METAL -FILTROS",
+      "andamento": 5,
+      "entradas_mes": 0,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 998528.95
+    },
+    {
+      "estado": "SP",
       "cliente": "AKAMAI TECNOLOGIAS",
       "andamento": 4,
       "entradas_mes": 0,
@@ -7730,16 +7740,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 600000.0
-    },
-    {
-      "estado": "SP",
-      "cliente": "MAHLE METAL -FILTROS",
-      "andamento": 2,
-      "entradas_mes": 0,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 331734.05
     },
     {
       "estado": "SP",
@@ -8425,12 +8425,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 765,
+      "andamento": 764,
       "entradas_mes": 23,
-      "saidas_mes": 17,
+      "saidas_mes": 18,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 225596094.41,
+      "valor_causa": 224420274.41,
       "alerta_entrada": true
     },
     {
@@ -8445,12 +8445,12 @@
     },
     {
       "nome": "MAHLE METAL - MOGI",
-      "andamento": 352,
+      "andamento": 350,
       "entradas_mes": 8,
       "saidas_mes": 5,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
-      "valor_causa": 72923692.49,
+      "valor_causa": 72999810.44,
       "alerta_entrada": true
     },
     {
