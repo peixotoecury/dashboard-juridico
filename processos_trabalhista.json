@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T13:30:21",
+  "atualizado_em": "2026-12-16T13:45:18",
   "kpis": {
     "total_andamento": 8045,
     "entradas_hoje": 0,
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 369,
-      "entradas_mes": 24,
+      "andamento": 371,
+      "entradas_mes": 26,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
-      "valor_causa": 206257593.4
+      "valor_causa": 206378793.41
     },
     {
       "nome": "Grupo C2",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 21,
-      "entradas_mes": 14,
+      "andamento": 19,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 7290393.14
+      "valor_causa": 7169193.13
     },
     {
       "nome": "Sócios",
@@ -1009,12 +1009,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 232,
-      "entradas_mes": 23,
+      "andamento": 234,
+      "entradas_mes": 25,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
-      "valor_causa": 127474181.47
+      "valor_causa": 127595381.48
     },
     {
       "fase": "Instrução",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 18,
-      "entradas_mes": 14,
+      "andamento": 16,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6313427.87
+      "valor_causa": 6192227.86
     },
     {
       "fase": "Instrução",
@@ -2579,12 +2579,12 @@
     {
       "grupo": "Grupo C1",
       "cliente": "COMPANHIA AIX",
-      "andamento": 143,
-      "entradas_mes": 10,
+      "andamento": 145,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 0,
-      "valor_causa": 26919199.17,
+      "valor_causa": 27040399.18,
       "alerta_entrada": false
     },
     {
@@ -3898,17 +3898,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "COMPANHIA AIX",
-      "andamento": 4,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 352280.01,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "INPASA SINOP",
       "andamento": 2,
       "entradas_mes": 2,
@@ -3916,6 +3905,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 980559.07,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "COMPANHIA AIX",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.0,
       "alerta_entrada": false
     },
     {
@@ -4330,12 +4330,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 138,
-      "entradas_mes": 10,
+      "andamento": 140,
+      "entradas_mes": 12,
       "saidas_mes": 0,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 0,
-      "valor_causa": 26257803.87
+      "valor_causa": 26379003.88
     },
     {
       "grupo": "Grupo C1",
@@ -4719,16 +4719,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 4,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 352280.01
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 4,
       "entradas_mes": 0,
@@ -4766,6 +4756,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 613097.2
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Natália Biondi Gaggini Robles(NBG)",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.0
     },
     {
       "grupo": "Sem grupo",
@@ -6481,16 +6481,6 @@
     },
     {
       "estado": "RJ",
-      "cliente": "MARJAN INDUSTRIA",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 111967.6
-    },
-    {
-      "estado": "RJ",
       "cliente": "EUROCHEM SALITRE",
       "andamento": 1,
       "entradas_mes": 0,
@@ -6518,6 +6508,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 100000.0
+    },
+    {
+      "estado": "RJ",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 111967.6
     },
     {
       "estado": "RJ",
@@ -8522,16 +8522,6 @@
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
-    },
-    {
-      "numero_processo": "1002390-49.2026.5.02.0707",
-      "cliente": "COMPANHIA AIX",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)"
-    },
-    {
-      "numero_processo": "1002149-98.2026.5.02.0085",
-      "cliente": "COMPANHIA AIX",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)"
     },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
