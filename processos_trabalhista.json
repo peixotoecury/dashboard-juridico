@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-16T15:30:29",
+  "atualizado_em": "2026-12-16T15:45:35",
   "kpis": {
-    "total_andamento": 8044,
+    "total_andamento": 8042,
     "entradas_hoje": 0,
-    "saidas_hoje": 5,
+    "saidas_hoje": 7,
     "entradas_ontem": 19,
     "saidas_ontem": 18,
     "entradas_mes": 265,
-    "saidas_mes": 121,
+    "saidas_mes": 123,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2012872569.66,
-    "saldo_mes": 144
+    "valor_causa_total": 2012641899.66,
+    "saldo_mes": 142
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-16",
       "entradas": 0,
-      "saidas": 5
+      "saidas": 7
     }
   ],
   "por_grupo": [
@@ -354,12 +354,12 @@
     },
     {
       "nome": "Grupo B2",
-      "andamento": 769,
+      "andamento": 767,
       "entradas_mes": 14,
-      "saidas_mes": 6,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
-      "valor_causa": 150979988.31
+      "valor_causa": 150749318.31
     },
     {
       "nome": "Grupo C1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6086,
+      "andamento": 6084,
       "entradas_mes": 176,
-      "saidas_mes": 92,
+      "saidas_mes": 94,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1579130687.77
+      "valor_causa": 1578900017.77
     },
     {
       "nome": "MG",
@@ -700,9 +700,9 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 463,
+      "andamento": 462,
       "entradas_mes": 34,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 64,
       "saidas_mes_anterior": 6,
       "valor_causa": 113320915.54
@@ -736,12 +736,12 @@
     },
     {
       "nome": "Execução",
-      "andamento": 927,
+      "andamento": 926,
       "entradas_mes": 6,
-      "saidas_mes": 34,
+      "saidas_mes": 35,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 55,
-      "valor_causa": 144071548.8
+      "valor_causa": 143840878.8
     }
   ],
   "por_fase_outras": 416,
@@ -769,9 +769,9 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo B2",
-      "andamento": 81,
+      "andamento": 80,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 1,
       "valor_causa": 10750367.18
@@ -899,12 +899,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo B2",
-      "andamento": 125,
+      "andamento": 124,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 22186803.79
+      "valor_causa": 21956133.79
     },
     {
       "fase": "Execução",
@@ -1451,15 +1451,6 @@
       "valor_causa": 65325640.84
     },
     {
-      "nome": "Bruna Cembranelli Fazenda (BCF)",
-      "andamento": 292,
-      "entradas_mes": 4,
-      "saidas_mes": 2,
-      "entradas_mes_anterior": 8,
-      "saidas_mes_anterior": 3,
-      "valor_causa": 49150651.04
-    },
-    {
       "nome": "Guilherme Silva Morimoto(GSM)",
       "andamento": 291,
       "entradas_mes": 4,
@@ -1467,6 +1458,15 @@
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 3,
       "valor_causa": 80564570.04
+    },
+    {
+      "nome": "Bruna Cembranelli Fazenda (BCF)",
+      "andamento": 291,
+      "entradas_mes": 4,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 8,
+      "saidas_mes_anterior": 3,
+      "valor_causa": 48919981.04
     },
     {
       "nome": "Rafael Camargo Felisbino(RCF)",
@@ -1587,9 +1587,9 @@
     },
     {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 199,
+      "andamento": 198,
       "entradas_mes": 2,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 16,
       "valor_causa": 32608806.6
@@ -1780,12 +1780,12 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 751,
+      "andamento": 749,
       "entradas_mes": 14,
-      "saidas_mes": 6,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 148914320.52,
+      "valor_causa": 148683650.52,
       "alerta_entrada": false
     },
     {
@@ -2403,12 +2403,12 @@
     {
       "grupo": "Grupo B2",
       "cliente": "EMBRAER",
-      "andamento": 746,
+      "andamento": 744,
       "entradas_mes": 14,
-      "saidas_mes": 6,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 2,
-      "valor_causa": 148914320.52,
+      "valor_causa": 148683650.52,
       "alerta_entrada": false
     },
     {
@@ -4220,12 +4220,12 @@
     {
       "grupo": "Grupo B2",
       "profissional": "Bruna Cembranelli Fazenda (BCF)",
-      "andamento": 223,
+      "andamento": 222,
       "entradas_mes": 3,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 7,
       "saidas_mes_anterior": 0,
-      "valor_causa": 28503767.19
+      "valor_causa": 28273097.19
     },
     {
       "grupo": "Grupo B2",
@@ -4240,9 +4240,9 @@
     {
       "grupo": "Grupo B2",
       "profissional": "Nicolau Rafael Guimarães Coelho(NRG)",
-      "andamento": 70,
+      "andamento": 69,
       "entradas_mes": 0,
-      "saidas_mes": 5,
+      "saidas_mes": 6,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 2,
       "valor_causa": 24875187.61
@@ -6031,16 +6031,6 @@
     },
     {
       "estado": "PE",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 132134.99
-    },
-    {
-      "estado": "PE",
       "cliente": "MARJAN INDUSTRIA",
       "andamento": 1,
       "entradas_mes": 1,
@@ -6048,6 +6038,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "PE",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 132134.99
     },
     {
       "estado": "PE",
@@ -6952,12 +6952,12 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 732,
+      "andamento": 730,
       "entradas_mes": 13,
-      "saidas_mes": 6,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 147033699.24
+      "valor_causa": 146803029.24
     },
     {
       "estado": "SP",
