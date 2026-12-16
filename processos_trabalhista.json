@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-16T16:30:24",
+  "atualizado_em": "2026-12-16T16:45:26",
   "kpis": {
-    "total_andamento": 8043,
-    "entradas_hoje": 0,
-    "saidas_hoje": 7,
+    "total_andamento": 8044,
+    "entradas_hoje": 3,
+    "saidas_hoje": 9,
     "entradas_ontem": 19,
     "saidas_ontem": 18,
-    "entradas_mes": 265,
-    "saidas_mes": 123,
+    "entradas_mes": 268,
+    "saidas_mes": 125,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2014657905.55,
-    "saldo_mes": 142
+    "valor_causa_total": 2016382368.53,
+    "saldo_mes": 143
   },
   "serie_diaria": [
     {
@@ -311,19 +311,19 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 0,
-      "saidas": 7
+      "entradas": 3,
+      "saidas": 9
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2265,
+      "andamento": 2263,
       "entradas_mes": 131,
-      "saidas_mes": 38,
+      "saidas_mes": 40,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 517172124.6
+      "valor_causa": 516982954.74
     },
     {
       "nome": "Grupo E1",
@@ -417,12 +417,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 13,
-      "entradas_mes": 5,
+      "andamento": 16,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6486439.83
+      "valor_causa": 8400072.67
     },
     {
       "nome": "Sócios",
@@ -455,21 +455,21 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6084,
-      "entradas_mes": 176,
-      "saidas_mes": 94,
+      "andamento": 6083,
+      "entradas_mes": 177,
+      "saidas_mes": 96,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1578900017.77
+      "valor_causa": 1578879480.28
     },
     {
       "nome": "MG",
-      "andamento": 565,
-      "entradas_mes": 24,
+      "andamento": 566,
+      "entradas_mes": 25,
       "saidas_mes": 11,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 142562903.07
+      "valor_causa": 144257903.54
     },
     {
       "nome": "PR",
@@ -482,12 +482,12 @@
     },
     {
       "nome": "RS",
-      "andamento": 244,
-      "entradas_mes": 4,
+      "andamento": 245,
+      "entradas_mes": 5,
       "saidas_mes": 4,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
-      "valor_causa": 61176189.6
+      "valor_causa": 61226189.6
     },
     {
       "nome": "MS",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3230,
-      "entradas_mes": 185,
-      "saidas_mes": 31,
+      "andamento": 3231,
+      "entradas_mes": 188,
+      "saidas_mes": 33,
       "entradas_mes_anterior": 407,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1007932335.71
+      "valor_causa": 1009656798.69
     },
     {
       "nome": "Sentença",
@@ -969,12 +969,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 946,
+      "andamento": 944,
       "entradas_mes": 67,
-      "saidas_mes": 10,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 203723047.97
+      "valor_causa": 203533878.11
     },
     {
       "fase": "Instrução",
@@ -1069,12 +1069,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 9,
-      "entradas_mes": 5,
+      "andamento": 12,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 4346709.56
+      "valor_causa": 6260342.4
     },
     {
       "fase": "Instrução",
@@ -1416,12 +1416,21 @@
     },
     {
       "nome": "Lucas Willott Pereira(LWP)",
-      "andamento": 351,
+      "andamento": 350,
       "entradas_mes": 8,
-      "saidas_mes": 9,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 12,
-      "valor_causa": 37426935.21
+      "valor_causa": 37350297.33
+    },
+    {
+      "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
+      "andamento": 314,
+      "entradas_mes": 20,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 8,
+      "saidas_mes_anterior": 6,
+      "valor_causa": 169376176.0
     },
     {
       "nome": "Joice Ramos Miranda(JRM)",
@@ -1431,15 +1440,6 @@
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 3,
       "valor_causa": 79130344.65
-    },
-    {
-      "nome": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
-      "andamento": 313,
-      "entradas_mes": 19,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 8,
-      "saidas_mes_anterior": 6,
-      "valor_causa": 167681175.53
     },
     {
       "nome": "Beatriz Santiago de Souza(BSO)",
@@ -1632,12 +1632,12 @@
     },
     {
       "nome": "Cassio Mortari(CMO)",
-      "andamento": 117,
-      "entradas_mes": 53,
-      "saidas_mes": 1,
+      "andamento": 118,
+      "entradas_mes": 55,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 21351974.91
+      "valor_causa": 21458075.3
     },
     {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
@@ -1770,12 +1770,12 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 772,
-      "entradas_mes": 22,
-      "saidas_mes": 10,
+      "andamento": 771,
+      "entradas_mes": 23,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224540556.33,
+      "valor_causa": 226046386.94,
       "alerta_entrada": true
     },
     {
@@ -3305,12 +3305,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "BP BIOENERGIA",
-      "andamento": 770,
+      "andamento": 768,
       "entradas_mes": 21,
-      "saidas_mes": 10,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 223227791.33,
+      "valor_causa": 223038621.47,
       "alerta_entrada": true
     },
     {
@@ -3888,12 +3888,23 @@
     {
       "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
-      "andamento": 2,
-      "entradas_mes": 1,
+      "andamento": 3,
+      "entradas_mes": 2,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1312765.0,
+      "valor_causa": 3007765.47,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 218632.37,
       "alerta_entrada": false
     },
     {
@@ -4610,12 +4621,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Lucas Willott Pereira(LWP)",
-      "andamento": 350,
+      "andamento": 349,
       "entradas_mes": 8,
-      "saidas_mes": 9,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 15,
       "saidas_mes_anterior": 12,
-      "valor_causa": 37248397.13
+      "valor_causa": 37171759.25
     },
     {
       "grupo": "Grupo E2",
@@ -4660,12 +4671,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Cassio Mortari(CMO)",
-      "andamento": 117,
+      "andamento": 116,
       "entradas_mes": 53,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 21351974.91
+      "valor_causa": 21239442.93
     },
     {
       "grupo": "Grupo E2",
@@ -4729,6 +4740,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Cassio Mortari(CMO)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 218632.37
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4766,6 +4787,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1162765.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1695000.47
     },
     {
       "grupo": "Sem grupo",
@@ -5462,12 +5493,12 @@
     {
       "estado": "MG",
       "cliente": "BP BIOENERGIA",
-      "andamento": 219,
-      "entradas_mes": 5,
+      "andamento": 220,
+      "entradas_mes": 6,
       "saidas_mes": 2,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 8,
-      "valor_causa": 82601759.63
+      "valor_causa": 84296760.1
     },
     {
       "estado": "MG",
@@ -6671,6 +6702,16 @@
     },
     {
       "estado": "RS",
+      "cliente": "MARJAN INDUSTRIA",
+      "andamento": 5,
+      "entradas_mes": 5,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1646239.66
+    },
+    {
+      "estado": "RS",
       "cliente": "FERRERO DO BRASIL",
       "andamento": 4,
       "entradas_mes": 0,
@@ -6678,16 +6719,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 379563.32
-    },
-    {
-      "estado": "RS",
-      "cliente": "MARJAN INDUSTRIA",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1596239.66
     },
     {
       "estado": "RS",
@@ -6982,12 +7013,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 430,
+      "andamento": 428,
       "entradas_mes": 13,
-      "saidas_mes": 7,
+      "saidas_mes": 9,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 107337499.02
+      "valor_causa": 107148329.16
     },
     {
       "estado": "SP",
@@ -7142,12 +7173,12 @@
     {
       "estado": "SP",
       "cliente": "MARJAN INDUSTRIA",
-      "andamento": 40,
-      "entradas_mes": 38,
+      "andamento": 41,
+      "entradas_mes": 39,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 11306174.27
+      "valor_causa": 11474806.64
     },
     {
       "estado": "SP",
@@ -8383,12 +8414,12 @@
   "clientes_com_alerta": [
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 772,
-      "entradas_mes": 22,
-      "saidas_mes": 10,
+      "andamento": 771,
+      "entradas_mes": 23,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224540556.33,
+      "valor_causa": 226046386.94,
       "alerta_entrada": true
     },
     {
@@ -8443,12 +8474,12 @@
     },
     {
       "nome": "MARJAN INDUSTRIA",
-      "andamento": 65,
-      "entradas_mes": 62,
+      "andamento": 67,
+      "entradas_mes": 64,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 22403949.52,
+      "valor_causa": 22622581.89,
       "alerta_entrada": true
     }
   ],
@@ -8462,6 +8493,11 @@
       "numero_processo": "0010641-63.2021.5.03.0176",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Camargo Felisbino(RCF)"
+    },
+    {
+      "numero_processo": "0011174-09.2026.5.03.0156",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Arthur Rodrigues Rios Toledo de Castro(ARC)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
@@ -8502,6 +8538,16 @@
       "numero_processo": "1000731-54.2021.5.02.0521",
       "cliente": "MAHLE THERMAL",
       "profissional": "Paloma da Silva Santos(PSI)"
+    },
+    {
+      "numero_processo": "1002374-07.2026.5.02.0704",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "0021180-70.2023.5.04.0021",
+      "cliente": "MARJAN INDUSTRIA",
+      "profissional": "Cassio Mortari(CMO)"
     },
     {
       "numero_processo": "0011291-78.2026.5.15.0119",
