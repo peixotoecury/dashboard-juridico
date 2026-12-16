@@ -1,24 +1,19 @@
 {
-  "atualizado_em": "2026-12-15T20:00:20",
+  "atualizado_em": "2026-12-16T08:00:26",
   "kpis": {
-    "total_andamento": 8040,
-    "entradas_hoje": 7,
-    "saidas_hoje": 12,
-    "entradas_ontem": 19,
-    "saidas_ontem": 7,
+    "total_andamento": 8033,
+    "entradas_hoje": 0,
+    "saidas_hoje": 2,
+    "entradas_ontem": 7,
+    "saidas_ontem": 18,
     "entradas_mes": 253,
-    "saidas_mes": 110,
+    "saidas_mes": 118,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2018239465.8,
-    "saldo_mes": 143
+    "valor_causa_total": 2017513838.36,
+    "saldo_mes": 135
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-17",
-      "entradas": 0,
-      "saidas": 0
-    },
     {
       "data": "2026-10-18",
       "entradas": 0,
@@ -312,24 +307,29 @@
     {
       "data": "2026-12-15",
       "entradas": 7,
-      "saidas": 12
+      "saidas": 18
+    },
+    {
+      "data": "2026-12-16",
+      "entradas": 0,
+      "saidas": 2
     }
   ],
   "por_grupo": [
     {
       "nome": "Grupo E2",
-      "andamento": 2266,
+      "andamento": 2263,
       "entradas_mes": 129,
-      "saidas_mes": 35,
+      "saidas_mes": 38,
       "entradas_mes_anterior": 94,
       "saidas_mes_anterior": 52,
-      "valor_causa": 516913082.65
+      "valor_causa": 516785442.06
     },
     {
       "nome": "Grupo E1",
       "andamento": 1754,
       "entradas_mes": 29,
-      "saidas_mes": 41,
+      "saidas_mes": 42,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
       "valor_causa": 311104108.55
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 866,
+      "andamento": 862,
       "entradas_mes": 24,
-      "saidas_mes": 5,
+      "saidas_mes": 9,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 12,
-      "valor_causa": 246867061.57
+      "valor_causa": 246269074.72
     },
     {
       "nome": "Grupo B2",
@@ -455,18 +455,18 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6082,
+      "andamento": 6076,
       "entradas_mes": 165,
-      "saidas_mes": 83,
+      "saidas_mes": 89,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1583737496.21
+      "valor_causa": 1583191151.58
     },
     {
       "nome": "MG",
       "andamento": 564,
       "entradas_mes": 24,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
       "valor_causa": 141400138.07
@@ -482,12 +482,12 @@
     },
     {
       "nome": "RS",
-      "andamento": 245,
+      "andamento": 244,
       "entradas_mes": 4,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
-      "valor_causa": 61355472.41
+      "valor_causa": 61176189.6
     },
     {
       "nome": "MS",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3234,
+      "andamento": 3232,
       "entradas_mes": 174,
-      "saidas_mes": 28,
+      "saidas_mes": 30,
       "entradas_mes_anterior": 414,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1015173929.35
+      "valor_causa": 1014979409.24
     },
     {
       "nome": "Sentença",
@@ -727,21 +727,21 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2973,
+      "andamento": 2970,
       "entradas_mes": 23,
-      "saidas_mes": 27,
+      "saidas_mes": 31,
       "entradas_mes_anterior": 41,
       "saidas_mes_anterior": 63,
-      "valor_causa": 704041073.93
+      "valor_causa": 703606641.67
     },
     {
       "nome": "Execução",
-      "andamento": 928,
+      "andamento": 926,
       "entradas_mes": 6,
-      "saidas_mes": 31,
+      "saidas_mes": 33,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 55,
-      "valor_causa": 144182598.49
+      "valor_causa": 144085923.42
     }
   ],
   "por_fase_outras": 416,
@@ -869,12 +869,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E2",
-      "andamento": 330,
+      "andamento": 328,
       "entradas_mes": 6,
-      "saidas_mes": 10,
+      "saidas_mes": 12,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 15,
-      "valor_causa": 52442267.24
+      "valor_causa": 52345592.17
     },
     {
       "fase": "Execução",
@@ -969,12 +969,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 945,
+      "andamento": 944,
       "entradas_mes": 65,
-      "saidas_mes": 9,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 203367330.95
+      "valor_causa": 203336365.43
     },
     {
       "fase": "Instrução",
@@ -989,12 +989,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 410,
+      "andamento": 409,
       "entradas_mes": 24,
-      "saidas_mes": 3,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 274,
       "saidas_mes_anterior": 2,
-      "valor_causa": 144780339.35
+      "valor_causa": 144616784.76
     },
     {
       "fase": "Instrução",
@@ -1221,7 +1221,7 @@
       "grupo": "Grupo E1",
       "andamento": 716,
       "entradas_mes": 0,
-      "saidas_mes": 8,
+      "saidas_mes": 9,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 31,
       "valor_causa": 108882349.45
@@ -1249,12 +1249,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B3",
-      "andamento": 287,
+      "andamento": 284,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 4,
       "entradas_mes_anterior": 35,
       "saidas_mes_anterior": 2,
-      "valor_causa": 81774312.37
+      "valor_causa": 81339880.11
     },
     {
       "fase": "Recurso",
@@ -1380,21 +1380,21 @@
   "por_profissional": [
     {
       "nome": "Rafael Yepez do Lago(RYL)",
-      "andamento": 425,
+      "andamento": 422,
       "entradas_mes": 13,
-      "saidas_mes": 7,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
-      "valor_causa": 59131053.04
+      "valor_causa": 59003412.45
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 416,
+      "andamento": 412,
       "entradas_mes": 20,
-      "saidas_mes": 3,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 79209008.48
+      "valor_causa": 78611021.63
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
@@ -1427,7 +1427,7 @@
       "nome": "Joice Ramos Miranda(JRM)",
       "andamento": 313,
       "entradas_mes": 4,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 3,
       "valor_causa": 79130344.65
@@ -1830,22 +1830,22 @@
     },
     {
       "nome": "VITERRA RIO VERMELHO",
-      "andamento": 323,
+      "andamento": 320,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 2,
-      "valor_causa": 44342692.49,
+      "valor_causa": 44215051.9,
       "alerta_entrada": false
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 307,
+      "andamento": 304,
       "entradas_mes": 21,
-      "saidas_mes": 2,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 45204244.69,
+      "valor_causa": 44785540.65,
       "alerta_entrada": false
     },
     {
@@ -1876,7 +1876,7 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 14974663.52,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "COMPANHIA AIX",
@@ -1902,7 +1902,7 @@
       "nome": "SYNGENTA SEEDS NIDER",
       "andamento": 149,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 7,
       "valor_causa": 25874816.14,
@@ -1910,12 +1910,12 @@
     },
     {
       "nome": "CBC MONTENEGRO",
-      "andamento": 137,
+      "andamento": 136,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
-      "valor_causa": 36230426.24,
+      "valor_causa": 36051143.43,
       "alerta_entrada": false
     },
     {
@@ -2425,12 +2425,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 301,
+      "andamento": 298,
       "entradas_mes": 18,
-      "saidas_mes": 2,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 44909139.27,
+      "valor_causa": 44490435.23,
       "alerta_entrada": false
     },
     {
@@ -2447,12 +2447,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC MONTENEGRO",
-      "andamento": 137,
+      "andamento": 136,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
-      "valor_causa": 36230426.24,
+      "valor_causa": 36051143.43,
       "alerta_entrada": false
     },
     {
@@ -3080,14 +3080,14 @@
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 14974663.52,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo E1",
       "cliente": "SYNGENTA SEEDS NIDER",
       "andamento": 143,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 7,
       "valor_causa": 25874816.14,
@@ -3327,12 +3327,12 @@
     {
       "grupo": "Grupo E2",
       "cliente": "VITERRA RIO VERMELHO",
-      "andamento": 323,
+      "andamento": 320,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 2,
-      "valor_causa": 44342692.49,
+      "valor_causa": 44215051.9,
       "alerta_entrada": false
     },
     {
@@ -4261,12 +4261,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 413,
+      "andamento": 409,
       "entradas_mes": 17,
-      "saidas_mes": 3,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 78913903.06
+      "valor_causa": 78315916.21
     },
     {
       "grupo": "Grupo B3",
@@ -4463,7 +4463,7 @@
       "profissional": "Joice Ramos Miranda(JRM)",
       "andamento": 313,
       "entradas_mes": 4,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 3,
       "valor_causa": 79130344.65
@@ -4601,12 +4601,12 @@
     {
       "grupo": "Grupo E2",
       "profissional": "Rafael Yepez do Lago(RYL)",
-      "andamento": 424,
+      "andamento": 421,
       "entradas_mes": 12,
-      "saidas_mes": 7,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
-      "valor_causa": 58981053.04
+      "valor_causa": 58853412.45
     },
     {
       "grupo": "Grupo E2",
@@ -5495,7 +5495,7 @@
       "cliente": "SYNGENTA SEEDS NIDER",
       "andamento": 41,
       "entradas_mes": 0,
-      "saidas_mes": 1,
+      "saidas_mes": 2,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 1,
       "valor_causa": 6665679.67
@@ -6623,12 +6623,12 @@
     {
       "estado": "RS",
       "cliente": "CBC MONTENEGRO",
-      "andamento": 120,
+      "andamento": 119,
       "entradas_mes": 0,
-      "saidas_mes": 2,
+      "saidas_mes": 3,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 2,
-      "valor_causa": 32310531.64
+      "valor_causa": 32131248.83
     },
     {
       "estado": "RS",
@@ -7013,22 +7013,22 @@
     {
       "estado": "SP",
       "cliente": "VITERRA RIO VERMELHO",
-      "andamento": 303,
+      "andamento": 300,
       "entradas_mes": 1,
-      "saidas_mes": 2,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 2,
-      "valor_causa": 42884816.18
+      "valor_causa": 42757175.59
     },
     {
       "estado": "SP",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 297,
+      "andamento": 294,
       "entradas_mes": 21,
-      "saidas_mes": 2,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 5,
-      "valor_causa": 43918750.75
+      "valor_causa": 43500046.71
     },
     {
       "estado": "SP",
@@ -8430,16 +8430,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
       "valor_causa": 48929298.9,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "ROBERT BOSCH",
-      "andamento": 187,
-      "entradas_mes": 3,
-      "saidas_mes": 5,
-      "entradas_mes_anterior": 4,
-      "saidas_mes_anterior": 2,
-      "valor_causa": 14974663.52,
       "alerta_entrada": true
     },
     {
