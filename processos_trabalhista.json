@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-16T20:00:18",
+  "atualizado_em": "2026-12-17T08:00:28",
   "kpis": {
     "total_andamento": 8036,
-    "entradas_hoje": 6,
-    "saidas_hoje": 19,
-    "entradas_ontem": 19,
-    "saidas_ontem": 18,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 6,
+    "saidas_ontem": 19,
     "entradas_mes": 271,
     "saidas_mes": 135,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 136
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-18",
-      "entradas": 0,
-      "saidas": 0
-    },
     {
       "data": "2026-10-19",
       "entradas": 13,
@@ -313,6 +308,11 @@
       "data": "2026-12-16",
       "entradas": 6,
       "saidas": 19
+    },
+    {
+      "data": "2026-12-17",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -700,21 +700,21 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 463,
+      "andamento": 464,
       "entradas_mes": 35,
       "saidas_mes": 8,
       "entradas_mes_anterior": 64,
       "saidas_mes_anterior": 6,
-      "valor_causa": 113877970.68
+      "valor_causa": 113972756.55
     },
     {
       "nome": "Instrução",
-      "andamento": 3227,
-      "entradas_mes": 190,
+      "andamento": 3217,
+      "entradas_mes": 189,
       "saidas_mes": 39,
-      "entradas_mes_anterior": 407,
+      "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1006540317.18
+      "valor_causa": 1004412183.75
     },
     {
       "nome": "Sentença",
@@ -727,21 +727,21 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2977,
+      "andamento": 2985,
       "entradas_mes": 23,
       "saidas_mes": 35,
-      "entradas_mes_anterior": 47,
-      "saidas_mes_anterior": 63,
-      "valor_causa": 706452688.62
+      "entradas_mes_anterior": 51,
+      "saidas_mes_anterior": 62,
+      "valor_causa": 708482216.16
     },
     {
       "nome": "Execução",
-      "andamento": 927,
-      "entradas_mes": 6,
+      "andamento": 928,
+      "entradas_mes": 7,
       "saidas_mes": 35,
       "entradas_mes_anterior": 11,
-      "saidas_mes_anterior": 55,
-      "valor_causa": 145003643.8
+      "saidas_mes_anterior": 56,
+      "valor_causa": 145007463.82
     }
   ],
   "por_fase_outras": 415,
@@ -759,12 +759,12 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E1",
-      "andamento": 90,
+      "andamento": 91,
       "entradas_mes": 14,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 1,
-      "valor_causa": 21928321.97
+      "valor_causa": 22023107.84
     },
     {
       "fase": "Ajuizamento",
@@ -869,12 +869,12 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E2",
-      "andamento": 328,
-      "entradas_mes": 6,
+      "andamento": 329,
+      "entradas_mes": 7,
       "saidas_mes": 12,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 15,
-      "valor_causa": 52345592.17
+      "valor_causa": 52349412.19
     },
     {
       "fase": "Execução",
@@ -883,7 +883,7 @@
       "entradas_mes": 0,
       "saidas_mes": 12,
       "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 17,
+      "saidas_mes_anterior": 18,
       "valor_causa": 21560971.93
     },
     {
@@ -969,32 +969,32 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 943,
-      "entradas_mes": 69,
+      "andamento": 942,
+      "entradas_mes": 68,
       "saidas_mes": 15,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 204165085.7
+      "valor_causa": 204161265.68
     },
     {
       "fase": "Instrução",
       "grupo": "Grupo E1",
-      "andamento": 708,
+      "andamento": 703,
       "entradas_mes": 13,
       "saidas_mes": 13,
       "entradas_mes_anterior": 23,
       "saidas_mes_anterior": 27,
-      "valor_causa": 156098446.31
+      "valor_causa": 155613311.9
     },
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 406,
+      "andamento": 402,
       "entradas_mes": 28,
       "saidas_mes": 4,
-      "entradas_mes_anterior": 267,
+      "entradas_mes_anterior": 263,
       "saidas_mes_anterior": 2,
-      "valor_causa": 142127414.57
+      "valor_causa": 140488235.57
     },
     {
       "fase": "Instrução",
@@ -1219,12 +1219,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E1",
-      "andamento": 717,
+      "andamento": 721,
       "entradas_mes": 0,
       "saidas_mes": 10,
       "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 31,
-      "valor_causa": 109287614.5
+      "saidas_mes_anterior": 30,
+      "valor_causa": 109677963.04
     },
     {
       "fase": "Recurso",
@@ -1249,12 +1249,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B3",
-      "andamento": 290,
+      "andamento": 294,
       "entradas_mes": 0,
       "saidas_mes": 4,
-      "entradas_mes_anterior": 41,
+      "entradas_mes_anterior": 45,
       "saidas_mes_anterior": 2,
-      "valor_causa": 83728643.96
+      "valor_causa": 85367822.96
     },
     {
       "fase": "Recurso",
@@ -1876,7 +1876,7 @@
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 1,
       "valor_causa": 40771893.65,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "ROBERT BOSCH",
@@ -8461,16 +8461,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
       "valor_causa": 48929298.9,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "COMPANHIA AIX",
-      "andamento": 190,
-      "entradas_mes": 14,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 17,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 40771893.65,
       "alerta_entrada": true
     },
     {
