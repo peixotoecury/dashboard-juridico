@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T15:15:22",
+  "atualizado_em": "2026-12-17T15:30:20",
   "kpis": {
-    "total_andamento": 8049,
-    "entradas_hoje": 3,
+    "total_andamento": 8052,
+    "entradas_hoje": 6,
     "saidas_hoje": 5,
     "entradas_ontem": 21,
     "saidas_ontem": 19,
-    "entradas_mes": 289,
+    "entradas_mes": 292,
     "saidas_mes": 140,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2017302407.97,
-    "saldo_mes": 149
+    "valor_causa_total": 2017640867.55,
+    "saldo_mes": 152
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-17",
-      "entradas": 3,
+      "entradas": 6,
       "saidas": 5
     }
   ],
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Grupo C1",
-      "andamento": 372,
-      "entradas_mes": 27,
+      "andamento": 373,
+      "entradas_mes": 28,
       "saidas_mes": 0,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 0,
-      "valor_causa": 208173641.69
+      "valor_causa": 208312326.66
     },
     {
       "nome": "Grupo C2",
@@ -408,12 +408,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 26,
-      "entradas_mes": 18,
+      "andamento": 28,
+      "entradas_mes": 20,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 8489551.76
+      "valor_causa": 8689326.37
     },
     {
       "nome": "Grupo A2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6090,
-      "entradas_mes": 194,
+      "andamento": 6093,
+      "entradas_mes": 197,
       "saidas_mes": 106,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1579974214.44
+      "valor_causa": 1580312674.02
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3234,
-      "entradas_mes": 207,
+      "andamento": 3237,
+      "entradas_mes": 210,
       "saidas_mes": 39,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1008575032.87
+      "valor_causa": 1008913492.45
     },
     {
       "nome": "Sentença",
@@ -1009,12 +1009,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo C1",
-      "andamento": 235,
-      "entradas_mes": 26,
+      "andamento": 236,
+      "entradas_mes": 27,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
-      "valor_causa": 129390229.76
+      "valor_causa": 129528914.73
     },
     {
       "fase": "Instrução",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 22,
-      "entradas_mes": 18,
+      "andamento": 24,
+      "entradas_mes": 20,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6349821.49
+      "valor_causa": 6549596.1
     },
     {
       "fase": "Instrução",
@@ -1389,12 +1389,12 @@
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 420,
-      "entradas_mes": 28,
+      "andamento": 423,
+      "entradas_mes": 31,
       "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 79494151.49
+      "valor_causa": 79832611.07
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
@@ -1849,12 +1849,12 @@
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 312,
-      "entradas_mes": 29,
+      "andamento": 315,
+      "entradas_mes": 32,
       "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 45668670.51,
+      "valor_causa": 46007130.09,
       "alerta_entrada": false
     },
     {
@@ -2334,17 +2334,6 @@
     },
     {
       "grupo": "Grupo A3",
-      "cliente": "AZEVEDO & TRAVASSOS",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 58557.62,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo A3",
       "cliente": "INCOM INDUSTRIAL",
       "andamento": 1,
       "entradas_mes": 0,
@@ -2374,6 +2363,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo A3",
+      "cliente": "AZEVEDO & TRAVASSOS",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 58557.62,
       "alerta_entrada": false
     },
     {
@@ -2588,12 +2588,12 @@
     {
       "grupo": "Grupo C1",
       "cliente": "COMPANHIA AIX",
-      "andamento": 145,
-      "entradas_mes": 12,
+      "andamento": 146,
+      "entradas_mes": 13,
       "saidas_mes": 0,
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 0,
-      "valor_causa": 27040399.18,
+      "valor_causa": 27179084.15,
       "alerta_entrada": false
     },
     {
@@ -3896,6 +3896,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 7,
+      "entradas_mes": 7,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 725687.0,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BRIDGESTONE",
       "andamento": 5,
       "entradas_mes": 5,
@@ -3903,17 +3914,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 769012.06,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 387227.42,
       "alerta_entrada": true
     },
     {
@@ -3929,17 +3929,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "COMPANHIA AIX",
-      "andamento": 3,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 369764.97,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3947,6 +3936,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1312765.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "COMPANHIA AIX",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.0,
       "alerta_entrada": false
     },
     {
@@ -4372,12 +4372,12 @@
     {
       "grupo": "Grupo C1",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 140,
-      "entradas_mes": 12,
+      "andamento": 141,
+      "entradas_mes": 13,
       "saidas_mes": 0,
       "entradas_mes_anterior": 16,
       "saidas_mes_anterior": 0,
-      "valor_causa": 26379003.88
+      "valor_causa": 26517688.85
     },
     {
       "grupo": "Grupo C1",
@@ -4752,12 +4752,12 @@
     {
       "grupo": "Sem grupo",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 4,
-      "entradas_mes": 4,
+      "andamento": 7,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 387227.42
+      "valor_causa": 725687.0
     },
     {
       "grupo": "Sem grupo",
@@ -4781,16 +4781,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)",
-      "andamento": 3,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 369764.97
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Rafael Yepez do Lago(RYL)",
       "andamento": 2,
       "entradas_mes": 2,
@@ -4808,6 +4798,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 198384.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Natália Biondi Gaggini Robles(NBG)",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 231080.0
     },
     {
       "grupo": "Sem grupo",
@@ -7074,12 +7074,12 @@
     {
       "estado": "SP",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 302,
-      "entradas_mes": 29,
+      "andamento": 305,
+      "entradas_mes": 32,
       "saidas_mes": 5,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 5,
-      "valor_causa": 44383176.57
+      "valor_causa": 44721636.15
     },
     {
       "estado": "SP",
@@ -7953,16 +7953,6 @@
     },
     {
       "estado": "SP",
-      "cliente": "AZEVEDO & TRAVASSOS",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 58557.62
-    },
-    {
-      "estado": "SP",
       "cliente": "FEDERAL-MOGUL",
       "andamento": 1,
       "entradas_mes": 0,
@@ -8060,6 +8050,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1000000.0
+    },
+    {
+      "estado": "SP",
+      "cliente": "AZEVEDO & TRAVASSOS",
+      "andamento": 1,
+      "entradas_mes": 0,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 58557.62
     },
     {
       "estado": "SP",
@@ -8596,12 +8596,12 @@
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
-      "numero_processo": "1001948-98.2026.5.02.0411",
+      "numero_processo": "1001960-15.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
-      "numero_processo": "1001957-60.2026.5.02.0411",
+      "numero_processo": "1001948-98.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
@@ -8611,9 +8611,19 @@
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
-      "numero_processo": "0001978-69.2026.5.07.0005",
-      "cliente": "COMPANHIA AIX",
-      "profissional": "Natália Biondi Gaggini Robles(NBG)"
+      "numero_processo": "1001957-60.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001959-30.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001947-16.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
       "numero_processo": "0001683-94.2026.5.09.0128",
