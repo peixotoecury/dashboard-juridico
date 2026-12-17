@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T11:15:18",
+  "atualizado_em": "2026-12-17T11:30:21",
   "kpis": {
-    "total_andamento": 8045,
+    "total_andamento": 8047,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
-    "entradas_ontem": 15,
+    "entradas_ontem": 17,
     "saidas_ontem": 19,
-    "entradas_mes": 280,
+    "entradas_mes": 282,
     "saidas_mes": 135,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2014563745.91,
-    "saldo_mes": 145
+    "valor_causa_total": 2014725129.91,
+    "saldo_mes": 147
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 15,
+      "entradas": 17,
       "saidas": 19
     },
     {
@@ -408,12 +408,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 24,
-      "entradas_mes": 16,
+      "andamento": 26,
+      "entradas_mes": 18,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 7991866.98
+      "valor_causa": 8153250.98
     },
     {
       "nome": "Grupo A2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6085,
-      "entradas_mes": 186,
+      "andamento": 6087,
+      "entradas_mes": 188,
       "saidas_mes": 103,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1577137021.85
+      "valor_causa": 1577298405.85
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3226,
-      "entradas_mes": 198,
+      "andamento": 3228,
+      "entradas_mes": 200,
       "saidas_mes": 39,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1005658642.38
+      "valor_causa": 1005820026.38
     },
     {
       "nome": "Sentença",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 20,
-      "entradas_mes": 16,
+      "andamento": 22,
+      "entradas_mes": 18,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5852136.71
+      "valor_causa": 6013520.71
     },
     {
       "fase": "Instrução",
@@ -1578,12 +1578,12 @@
     },
     {
       "nome": "Cassio Mortari(CMO)",
-      "andamento": 214,
-      "entradas_mes": 55,
+      "andamento": 215,
+      "entradas_mes": 56,
       "saidas_mes": 3,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 36269871.61
+      "valor_causa": 36418255.61
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
@@ -1721,6 +1721,15 @@
       "valor_causa": 0.0
     },
     {
+      "nome": "Luiz Vicente de Carvalho(LVC)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 13000.0
+    },
+    {
       "nome": "Vinicius da Silva Cerqueira(VSI) ; Antonio Carlos Aguiar(ACA)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -1760,12 +1769,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1402,
-      "entradas_mes": 30,
+      "andamento": 1404,
+      "entradas_mes": 32,
       "saidas_mes": 22,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 348251197.8,
+      "valor_causa": 348412581.8,
       "alerta_entrada": false
     },
     {
@@ -3942,6 +3951,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 718915.38,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "MAHLE METAL - MOGI",
       "andamento": 2,
       "entradas_mes": 0,
@@ -4004,17 +4024,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 557531.38,
       "alerta_entrada": false
     },
     {
@@ -4792,6 +4801,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Cassio Mortari(CMO)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 198384.0
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
       "andamento": 2,
       "entradas_mes": 2,
@@ -4812,16 +4831,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Cassio Mortari(CMO)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 50000.0
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Tamires Lins Costa(TLI)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4829,6 +4838,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 147816.97
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Luiz Vicente de Carvalho(LVC)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 13000.0
     },
     {
       "grupo": "Sem grupo",
@@ -7005,12 +7024,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1378,
-      "entradas_mes": 30,
+      "andamento": 1380,
+      "entradas_mes": 32,
       "saidas_mes": 21,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 336658174.69
+      "valor_causa": 336819558.69
     },
     {
       "estado": "SP",
@@ -8540,6 +8559,16 @@
       "numero_processo": "0011768-09.2015.5.03.0156",
       "cliente": "BP BIOENERGIA",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
+      "numero_processo": "1002464-55.2026.5.02.0432",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Cassio Mortari(CMO)"
+    },
+    {
+      "numero_processo": "1002515-69.2026.5.02.0431",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Luiz Vicente de Carvalho(LVC)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
