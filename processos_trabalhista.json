@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T11:30:21",
+  "atualizado_em": "2026-12-17T11:45:18",
   "kpis": {
-    "total_andamento": 8047,
+    "total_andamento": 8049,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
-    "entradas_ontem": 17,
+    "entradas_ontem": 19,
     "saidas_ontem": 19,
-    "entradas_mes": 282,
+    "entradas_mes": 284,
     "saidas_mes": 135,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2014725129.91,
-    "saldo_mes": 147
+    "valor_causa_total": 2014942533.82,
+    "saldo_mes": 149
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 17,
+      "entradas": 19,
       "saidas": 19
     },
     {
@@ -408,12 +408,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 26,
-      "entradas_mes": 18,
+      "andamento": 28,
+      "entradas_mes": 20,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 8153250.98
+      "valor_causa": 8370654.89
     },
     {
       "nome": "Grupo A2",
@@ -455,21 +455,21 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6087,
-      "entradas_mes": 188,
+      "andamento": 6088,
+      "entradas_mes": 189,
       "saidas_mes": 103,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1577298405.85
+      "valor_causa": 1577478713.08
     },
     {
       "nome": "MG",
-      "andamento": 565,
-      "entradas_mes": 26,
+      "andamento": 566,
+      "entradas_mes": 27,
       "saidas_mes": 12,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 144202352.6
+      "valor_causa": 144239449.28
     },
     {
       "nome": "PR",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3228,
-      "entradas_mes": 200,
+      "andamento": 3230,
+      "entradas_mes": 202,
       "saidas_mes": 39,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1005820026.38
+      "valor_causa": 1006037430.29
     },
     {
       "nome": "Sentença",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 22,
-      "entradas_mes": 18,
+      "andamento": 24,
+      "entradas_mes": 20,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6013520.71
+      "valor_causa": 6230924.62
     },
     {
       "fase": "Instrução",
@@ -1389,16 +1389,16 @@
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 416,
-      "entradas_mes": 24,
+      "andamento": 417,
+      "entradas_mes": 25,
       "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 79106924.07
+      "valor_causa": 79287231.3
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
-      "andamento": 398,
+      "andamento": 399,
       "entradas_mes": 7,
       "saidas_mes": 13,
       "entradas_mes_anterior": 11,
@@ -1434,7 +1434,7 @@
     },
     {
       "nome": "Joice Ramos Miranda(JRM)",
-      "andamento": 313,
+      "andamento": 312,
       "entradas_mes": 4,
       "saidas_mes": 7,
       "entradas_mes_anterior": 11,
@@ -1488,12 +1488,12 @@
     },
     {
       "nome": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 280,
-      "entradas_mes": 7,
+      "andamento": 281,
+      "entradas_mes": 8,
       "saidas_mes": 8,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 15,
-      "valor_causa": 99557165.07
+      "valor_causa": 99594261.75
     },
     {
       "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
@@ -1769,12 +1769,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1404,
-      "entradas_mes": 32,
+      "andamento": 1405,
+      "entradas_mes": 33,
       "saidas_mes": 22,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 348412581.8,
+      "valor_causa": 348449678.48,
       "alerta_entrada": false
     },
     {
@@ -1849,12 +1849,12 @@
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 308,
-      "entradas_mes": 25,
+      "andamento": 309,
+      "entradas_mes": 26,
       "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 45281443.09,
+      "valor_causa": 45461750.32,
       "alerta_entrada": false
     },
     {
@@ -3907,6 +3907,28 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 589318.73,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 756012.06,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 3,
       "entradas_mes": 2,
@@ -3915,17 +3937,6 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 1341819.31,
       "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 409011.5,
-      "alerta_entrada": true
     },
     {
       "grupo": "Sem grupo",
@@ -3948,17 +3959,6 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 369764.97,
       "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 718915.38,
-      "alerta_entrada": true
     },
     {
       "grupo": "Sem grupo",
@@ -4482,7 +4482,7 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Giulia Vendramini Milani(GVM)",
-      "andamento": 397,
+      "andamento": 398,
       "entradas_mes": 7,
       "saidas_mes": 13,
       "entradas_mes_anterior": 10,
@@ -4492,7 +4492,7 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Joice Ramos Miranda(JRM)",
-      "andamento": 313,
+      "andamento": 312,
       "entradas_mes": 4,
       "saidas_mes": 7,
       "entradas_mes_anterior": 11,
@@ -4761,6 +4761,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 589318.73
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 4,
       "entradas_mes": 0,
@@ -4768,16 +4778,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 976965.27
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 409011.5
     },
     {
       "grupo": "Sem grupo",
@@ -4848,6 +4848,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 13000.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Rafael Rocha Ferreira(RFE)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 37096.68
     },
     {
       "grupo": "Sem grupo",
@@ -5653,6 +5663,16 @@
     },
     {
       "estado": "MG",
+      "cliente": "BRIDGESTONE",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 333668.53
+    },
+    {
+      "estado": "MG",
       "cliente": "T4F ENTRETENIMENTO",
       "andamento": 2,
       "entradas_mes": 0,
@@ -5670,16 +5690,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 132785.9
-    },
-    {
-      "estado": "MG",
-      "cliente": "BRIDGESTONE",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 296571.85
     },
     {
       "estado": "MG",
@@ -7084,12 +7094,12 @@
     {
       "estado": "SP",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 298,
-      "entradas_mes": 25,
+      "andamento": 299,
+      "entradas_mes": 26,
       "saidas_mes": 5,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 5,
-      "valor_causa": 43995949.15
+      "valor_causa": 44176256.38
     },
     {
       "estado": "SP",
@@ -8561,14 +8571,19 @@
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
     {
+      "numero_processo": "1002515-69.2026.5.02.0431",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Luiz Vicente de Carvalho(LVC)"
+    },
+    {
       "numero_processo": "1002464-55.2026.5.02.0432",
       "cliente": "BRIDGESTONE",
       "profissional": "Cassio Mortari(CMO)"
     },
     {
-      "numero_processo": "1002515-69.2026.5.02.0431",
+      "numero_processo": "0011322-20.2026.5.03.0059",
       "cliente": "BRIDGESTONE",
-      "profissional": "Luiz Vicente de Carvalho(LVC)"
+      "profissional": "Rafael Rocha Ferreira(RFE)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
@@ -8587,6 +8602,11 @@
     },
     {
       "numero_processo": "1001946-31.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001928-10.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
