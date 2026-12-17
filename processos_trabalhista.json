@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T11:45:18",
+  "atualizado_em": "2026-12-17T12:00:27",
   "kpis": {
-    "total_andamento": 8049,
+    "total_andamento": 8051,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
-    "entradas_ontem": 19,
+    "entradas_ontem": 21,
     "saidas_ontem": 19,
-    "entradas_mes": 284,
+    "entradas_mes": 286,
     "saidas_mes": 135,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2014942533.82,
-    "saldo_mes": 149
+    "valor_causa_total": 2015515667.93,
+    "saldo_mes": 151
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 19,
+      "entradas": 21,
       "saidas": 19
     },
     {
@@ -398,6 +398,15 @@
       "valor_causa": 135075103.84
     },
     {
+      "nome": "Sem grupo",
+      "andamento": 30,
+      "entradas_mes": 22,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 8943789.0
+    },
+    {
       "nome": "Grupo A1",
       "andamento": 29,
       "entradas_mes": 0,
@@ -405,15 +414,6 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
-    },
-    {
-      "nome": "Sem grupo",
-      "andamento": 28,
-      "entradas_mes": 20,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 8370654.89
     },
     {
       "nome": "Grupo A2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6088,
-      "entradas_mes": 189,
+      "andamento": 6090,
+      "entradas_mes": 191,
       "saidas_mes": 103,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1577478713.08
+      "valor_causa": 1578051847.19
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3230,
-      "entradas_mes": 202,
+      "andamento": 3231,
+      "entradas_mes": 204,
       "saidas_mes": 39,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1006037430.29
+      "valor_causa": 1006573264.4
     },
     {
       "nome": "Sentença",
@@ -727,12 +727,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2985,
+      "andamento": 2986,
       "entradas_mes": 23,
       "saidas_mes": 35,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 62,
-      "valor_causa": 708370248.56
+      "valor_causa": 708407548.56
     },
     {
       "nome": "Execução",
@@ -969,12 +969,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo E2",
-      "andamento": 942,
+      "andamento": 941,
       "entradas_mes": 68,
       "saidas_mes": 15,
       "entradas_mes_anterior": 49,
       "saidas_mes_anterior": 20,
-      "valor_causa": 204161265.68
+      "valor_causa": 204123965.68
     },
     {
       "fase": "Instrução",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 24,
-      "entradas_mes": 20,
+      "andamento": 26,
+      "entradas_mes": 22,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6230924.62
+      "valor_causa": 6804058.73
     },
     {
       "fase": "Instrução",
@@ -1229,12 +1229,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo E2",
-      "andamento": 623,
+      "andamento": 624,
       "entradas_mes": 23,
       "saidas_mes": 10,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 6,
-      "valor_causa": 195958695.75
+      "valor_causa": 195995995.75
     },
     {
       "fase": "Recurso",
@@ -1380,12 +1380,12 @@
   "por_profissional": [
     {
       "nome": "Rafael Yepez do Lago(RYL)",
-      "andamento": 423,
-      "entradas_mes": 15,
+      "andamento": 424,
+      "entradas_mes": 16,
       "saidas_mes": 11,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 6,
-      "valor_causa": 58017113.64
+      "valor_causa": 58577247.75
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
@@ -1443,12 +1443,12 @@
     },
     {
       "nome": "Beatriz Santiago de Souza(BSO)",
-      "andamento": 306,
-      "entradas_mes": 9,
+      "andamento": 307,
+      "entradas_mes": 10,
       "saidas_mes": 1,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 9,
-      "valor_causa": 65325640.84
+      "valor_causa": 65338640.84
     },
     {
       "nome": "Bruna Cembranelli Fazenda (BCF)",
@@ -1769,13 +1769,13 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1405,
-      "entradas_mes": 33,
+      "andamento": 1406,
+      "entradas_mes": 34,
       "saidas_mes": 22,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 348449678.48,
-      "alerta_entrada": false
+      "valor_causa": 348462678.48,
+      "alerta_entrada": true
     },
     {
       "nome": "BP BIOENERGIA",
@@ -1839,12 +1839,12 @@
     },
     {
       "nome": "VITERRA RIO VERMELHO",
-      "andamento": 321,
-      "entradas_mes": 2,
+      "andamento": 322,
+      "entradas_mes": 3,
       "saidas_mes": 5,
       "entradas_mes_anterior": 10,
       "saidas_mes_anterior": 2,
-      "valor_causa": 44329298.44,
+      "valor_causa": 44889432.55,
       "alerta_entrada": false
     },
     {
@@ -3896,6 +3896,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 5,
+      "entradas_mes": 5,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 769012.06,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "TELEFONICA BRASIL",
       "andamento": 4,
       "entradas_mes": 4,
@@ -3914,17 +3925,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 589318.73,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 756012.06,
       "alerta_entrada": true
     },
     {
@@ -3991,6 +3991,17 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 75274.65,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "VITERRA RIO VERMELHO",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 560134.11,
       "alerta_entrada": false
     },
     {
@@ -4781,6 +4792,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Rafael Yepez do Lago(RYL)",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 785408.76
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 3,
       "entradas_mes": 2,
@@ -4788,16 +4809,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 369764.97
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Rafael Yepez do Lago(RYL)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 225274.65
     },
     {
       "grupo": "Sem grupo",
@@ -4858,6 +4869,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 37096.68
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Beatriz Santiago de Souza(BSO)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 13000.0
     },
     {
       "grupo": "Sem grupo",
@@ -7034,12 +7055,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1380,
-      "entradas_mes": 32,
+      "andamento": 1381,
+      "entradas_mes": 33,
       "saidas_mes": 21,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 336819558.69
+      "valor_causa": 336832558.69
     },
     {
       "estado": "SP",
@@ -7084,12 +7105,12 @@
     {
       "estado": "SP",
       "cliente": "VITERRA RIO VERMELHO",
-      "andamento": 301,
-      "entradas_mes": 2,
+      "andamento": 302,
+      "entradas_mes": 3,
       "saidas_mes": 5,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 2,
-      "valor_causa": 42871422.13
+      "valor_causa": 43431556.24
     },
     {
       "estado": "SP",
@@ -8464,6 +8485,16 @@
   ],
   "clientes_com_alerta": [
     {
+      "nome": "BRIDGESTONE",
+      "andamento": 1406,
+      "entradas_mes": 34,
+      "saidas_mes": 22,
+      "entradas_mes_anterior": 39,
+      "saidas_mes_anterior": 59,
+      "valor_causa": 348462678.48,
+      "alerta_entrada": true
+    },
+    {
       "nome": "BP BIOENERGIA",
       "andamento": 765,
       "entradas_mes": 24,
@@ -8586,6 +8617,11 @@
       "profissional": "Rafael Rocha Ferreira(RFE)"
     },
     {
+      "numero_processo": "1002513-96.2026.5.02.0432",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Beatriz Santiago de Souza(BSO)"
+    },
+    {
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
@@ -8694,6 +8730,11 @@
       "numero_processo": "1002181-40.2026.5.02.0009",
       "cliente": "TELEFONICA BRASIL",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011571-97.2026.5.15.0103",
+      "cliente": "VITERRA RIO VERMELHO",
+      "profissional": "Rafael Yepez do Lago(RYL)"
     }
   ]
 }
