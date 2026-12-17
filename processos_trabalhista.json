@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T15:00:28",
+  "atualizado_em": "2026-12-17T15:15:22",
   "kpis": {
-    "total_andamento": 8046,
-    "entradas_hoje": 0,
+    "total_andamento": 8049,
+    "entradas_hoje": 3,
     "saidas_hoje": 5,
     "entradas_ontem": 21,
     "saidas_ontem": 19,
-    "entradas_mes": 286,
+    "entradas_mes": 289,
     "saidas_mes": 140,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2017095487.78,
-    "saldo_mes": 146
+    "valor_causa_total": 2017302407.97,
+    "saldo_mes": 149
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-17",
-      "entradas": 0,
+      "entradas": 3,
       "saidas": 5
     }
   ],
@@ -408,12 +408,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 23,
-      "entradas_mes": 15,
+      "andamento": 26,
+      "entradas_mes": 18,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 8282631.57
+      "valor_causa": 8489551.76
     },
     {
       "nome": "Grupo A2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6087,
-      "entradas_mes": 191,
+      "andamento": 6090,
+      "entradas_mes": 194,
       "saidas_mes": 106,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1579767294.25
+      "valor_causa": 1579974214.44
     },
     {
       "nome": "MG",
@@ -709,12 +709,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3231,
-      "entradas_mes": 204,
+      "andamento": 3234,
+      "entradas_mes": 207,
       "saidas_mes": 39,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1008368112.68
+      "valor_causa": 1008575032.87
     },
     {
       "nome": "Sentença",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 19,
-      "entradas_mes": 15,
+      "andamento": 22,
+      "entradas_mes": 18,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6142901.3
+      "valor_causa": 6349821.49
     },
     {
       "fase": "Instrução",
@@ -1389,12 +1389,12 @@
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 417,
-      "entradas_mes": 25,
+      "andamento": 420,
+      "entradas_mes": 28,
       "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 79287231.3
+      "valor_causa": 79494151.49
     },
     {
       "nome": "Giulia Vendramini Milani(GVM)",
@@ -1849,12 +1849,12 @@
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 309,
-      "entradas_mes": 26,
+      "andamento": 312,
+      "entradas_mes": 29,
       "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 45461750.32,
+      "valor_causa": 45668670.51,
       "alerta_entrada": false
     },
     {
@@ -3907,6 +3907,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 387227.42,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "TELEFONICA BRASIL",
       "andamento": 3,
       "entradas_mes": 3,
@@ -3969,17 +3980,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 50000.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 180307.23,
       "alerta_entrada": false
     },
     {
@@ -4751,6 +4751,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 387227.42
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 4,
       "entradas_mes": 0,
@@ -4818,16 +4828,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 13000.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 180307.23
     },
     {
       "grupo": "Sem grupo",
@@ -7073,6 +7073,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 302,
+      "entradas_mes": 29,
+      "saidas_mes": 5,
+      "entradas_mes_anterior": 51,
+      "saidas_mes_anterior": 5,
+      "valor_causa": 44383176.57
+    },
+    {
+      "estado": "SP",
       "cliente": "VITERRA RIO VERMELHO",
       "andamento": 302,
       "entradas_mes": 3,
@@ -7080,16 +7090,6 @@
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 2,
       "valor_causa": 43431556.24
-    },
-    {
-      "estado": "SP",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 299,
-      "entradas_mes": 26,
-      "saidas_mes": 5,
-      "entradas_mes_anterior": 51,
-      "saidas_mes_anterior": 5,
-      "valor_causa": 44176256.38
     },
     {
       "estado": "SP",
@@ -8592,6 +8592,21 @@
     },
     {
       "numero_processo": "1001928-10.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001948-98.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001957-60.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001958-45.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
