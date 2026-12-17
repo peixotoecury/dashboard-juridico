@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T12:30:28",
+  "atualizado_em": "2026-12-17T12:45:18",
   "kpis": {
-    "total_andamento": 8050,
+    "total_andamento": 8049,
     "entradas_hoje": 0,
-    "saidas_hoje": 1,
+    "saidas_hoje": 2,
     "entradas_ontem": 21,
     "saidas_ontem": 19,
     "entradas_mes": 286,
-    "saidas_mes": 136,
+    "saidas_mes": 137,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
     "valor_causa_total": 2015515667.93,
-    "saldo_mes": 150
+    "saldo_mes": 149
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-17",
       "entradas": 0,
-      "saidas": 1
+      "saidas": 2
     }
   ],
   "por_grupo": [
@@ -327,9 +327,9 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1749,
+      "andamento": 1748,
       "entradas_mes": 29,
-      "saidas_mes": 48,
+      "saidas_mes": 49,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
       "valor_causa": 309460275.52
@@ -345,12 +345,12 @@
     },
     {
       "nome": "Grupo B3",
-      "andamento": 866,
-      "entradas_mes": 28,
+      "andamento": 867,
+      "entradas_mes": 29,
       "saidas_mes": 9,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 12,
-      "valor_causa": 246233635.47
+      "valor_causa": 246442603.99
     },
     {
       "nome": "Grupo B2",
@@ -398,15 +398,6 @@
       "valor_causa": 135075103.84
     },
     {
-      "nome": "Sem grupo",
-      "andamento": 30,
-      "entradas_mes": 22,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 8943789.0
-    },
-    {
       "nome": "Grupo A1",
       "andamento": 29,
       "entradas_mes": 0,
@@ -414,6 +405,15 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "nome": "Sem grupo",
+      "andamento": 29,
+      "entradas_mes": 21,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 8734820.48
     },
     {
       "nome": "Grupo A2",
@@ -455,9 +455,9 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6089,
+      "andamento": 6088,
       "entradas_mes": 191,
-      "saidas_mes": 104,
+      "saidas_mes": 105,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
       "valor_causa": 1578051847.19
@@ -736,9 +736,9 @@
     },
     {
       "nome": "Execução",
-      "andamento": 928,
+      "andamento": 927,
       "entradas_mes": 7,
-      "saidas_mes": 34,
+      "saidas_mes": 35,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 56,
       "valor_causa": 145007463.82
@@ -879,9 +879,9 @@
     {
       "fase": "Execução",
       "grupo": "Grupo E1",
-      "andamento": 184,
+      "andamento": 183,
       "entradas_mes": 0,
-      "saidas_mes": 12,
+      "saidas_mes": 13,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 18,
       "valor_causa": 21560971.93
@@ -989,12 +989,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B3",
-      "andamento": 402,
-      "entradas_mes": 28,
+      "andamento": 403,
+      "entradas_mes": 29,
       "saidas_mes": 4,
       "entradas_mes_anterior": 263,
       "saidas_mes_anterior": 2,
-      "valor_causa": 140488235.57
+      "valor_causa": 140697204.09
     },
     {
       "fase": "Instrução",
@@ -1059,12 +1059,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 26,
-      "entradas_mes": 22,
+      "andamento": 25,
+      "entradas_mes": 21,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6804058.73
+      "valor_causa": 6595090.21
     },
     {
       "fase": "Instrução",
@@ -1506,9 +1506,9 @@
     },
     {
       "nome": "Júlia Priego Lopes da Silva(JPL)",
-      "andamento": 268,
+      "andamento": 267,
       "entradas_mes": 0,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
       "valor_causa": 26228474.78
@@ -1889,9 +1889,9 @@
     },
     {
       "nome": "ROBERT BOSCH",
-      "andamento": 185,
+      "andamento": 184,
       "entradas_mes": 3,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 14974663.52,
@@ -2434,12 +2434,12 @@
     {
       "grupo": "Grupo B3",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 302,
-      "entradas_mes": 22,
+      "andamento": 303,
+      "entradas_mes": 23,
       "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
-      "valor_causa": 44872431.59,
+      "valor_causa": 45081400.11,
       "alerta_entrada": false
     },
     {
@@ -3083,9 +3083,9 @@
     {
       "grupo": "Grupo E1",
       "cliente": "ROBERT BOSCH",
-      "andamento": 185,
+      "andamento": 184,
       "entradas_mes": 3,
-      "saidas_mes": 7,
+      "saidas_mes": 8,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 2,
       "valor_causa": 14974663.52,
@@ -3918,17 +3918,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 589318.73,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "BP BIOENERGIA",
       "andamento": 3,
       "entradas_mes": 2,
@@ -3937,6 +3926,17 @@
       "saidas_mes_anterior": 0,
       "valor_causa": 1341819.31,
       "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 380350.21,
+      "alerta_entrada": true
     },
     {
       "grupo": "Sem grupo",
@@ -4303,12 +4303,12 @@
     {
       "grupo": "Grupo B3",
       "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 413,
-      "entradas_mes": 21,
+      "andamento": 414,
+      "entradas_mes": 22,
       "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
-      "valor_causa": 78697912.57
+      "valor_causa": 78906881.09
     },
     {
       "grupo": "Grupo B3",
@@ -4513,9 +4513,9 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Júlia Priego Lopes da Silva(JPL)",
-      "andamento": 268,
+      "andamento": 267,
       "entradas_mes": 0,
-      "saidas_mes": 10,
+      "saidas_mes": 11,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 9,
       "valor_causa": 26228474.78
@@ -4772,16 +4772,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 4,
-      "entradas_mes": 4,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 589318.73
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 4,
       "entradas_mes": 0,
@@ -4799,6 +4789,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 785408.76
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 380350.21
     },
     {
       "grupo": "Sem grupo",
@@ -7155,9 +7155,9 @@
     {
       "estado": "SP",
       "cliente": "ROBERT BOSCH",
-      "andamento": 181,
+      "andamento": 180,
       "entradas_mes": 3,
-      "saidas_mes": 6,
+      "saidas_mes": 7,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 2,
       "valor_causa": 14974663.52
@@ -8625,11 +8625,6 @@
       "numero_processo": "1002397-81.2026.5.02.0435",
       "cliente": "BRIDGESTONE",
       "profissional": "Guilherme Silva Morimoto(GSM)"
-    },
-    {
-      "numero_processo": "1001936-84.2026.5.02.0411",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
       "numero_processo": "1001949-83.2026.5.02.0411",
