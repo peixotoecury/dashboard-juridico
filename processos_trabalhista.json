@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-17T10:00:23",
+  "atualizado_em": "2026-12-17T10:15:18",
   "kpis": {
-    "total_andamento": 8036,
+    "total_andamento": 8037,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
-    "entradas_ontem": 6,
+    "entradas_ontem": 7,
     "saidas_ontem": 19,
-    "entradas_mes": 271,
+    "entradas_mes": 272,
     "saidas_mes": 135,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
     "valor_causa_total": 2013429254.88,
-    "saldo_mes": 136
+    "saldo_mes": 137
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 6,
+      "entradas": 7,
       "saidas": 19
     },
     {
@@ -417,8 +417,8 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 15,
-      "entradas_mes": 7,
+      "andamento": 16,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
@@ -455,8 +455,8 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6079,
-      "entradas_mes": 180,
+      "andamento": 6080,
+      "entradas_mes": 181,
       "saidas_mes": 103,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
@@ -709,8 +709,8 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3217,
-      "entradas_mes": 189,
+      "andamento": 3218,
+      "entradas_mes": 190,
       "saidas_mes": 39,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
@@ -1069,8 +1069,8 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 11,
-      "entradas_mes": 7,
+      "andamento": 12,
+      "entradas_mes": 8,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
@@ -1389,8 +1389,8 @@
     },
     {
       "nome": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 414,
-      "entradas_mes": 22,
+      "andamento": 415,
+      "entradas_mes": 23,
       "saidas_mes": 7,
       "entradas_mes_anterior": 47,
       "saidas_mes_anterior": 7,
@@ -1840,8 +1840,8 @@
     },
     {
       "nome": "CBC CARTUCHOS BRASIL",
-      "andamento": 306,
-      "entradas_mes": 23,
+      "andamento": 307,
+      "entradas_mes": 24,
       "saidas_mes": 5,
       "entradas_mes_anterior": 52,
       "saidas_mes_anterior": 5,
@@ -3898,6 +3898,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 208968.52,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 2,
       "entradas_mes": 1,
@@ -3949,17 +3960,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 50000.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 208968.52,
       "alerta_entrada": false
     },
     {
@@ -4751,6 +4751,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Letícia Meneghini Fontes (LMI)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 208968.52
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Natália Biondi Gaggini Robles(NBG)",
       "andamento": 2,
       "entradas_mes": 1,
@@ -4798,16 +4808,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 50000.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Letícia Meneghini Fontes (LMI)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 208968.52
     },
     {
       "grupo": "Sem grupo",
@@ -7054,8 +7054,8 @@
     {
       "estado": "SP",
       "cliente": "CBC CARTUCHOS BRASIL",
-      "andamento": 296,
-      "entradas_mes": 23,
+      "andamento": 297,
+      "entradas_mes": 24,
       "saidas_mes": 5,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 5,
@@ -8512,6 +8512,11 @@
     },
     {
       "numero_processo": "1001936-84.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
+      "numero_processo": "1001949-83.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
