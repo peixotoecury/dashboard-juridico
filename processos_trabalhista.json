@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-18T10:00:23",
+  "atualizado_em": "2026-12-18T10:15:20",
   "kpis": {
-    "total_andamento": 8052,
+    "total_andamento": 8051,
     "entradas_hoje": 0,
-    "saidas_hoje": 0,
+    "saidas_hoje": 1,
     "entradas_ontem": 8,
     "saidas_ontem": 7,
     "entradas_mes": 294,
-    "saidas_mes": 142,
+    "saidas_mes": 143,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2017812934.4,
-    "saldo_mes": 152
+    "valor_causa_total": 2018229370.01,
+    "saldo_mes": 151
   },
   "serie_diaria": [
     {
@@ -312,7 +312,7 @@
     {
       "data": "2026-12-18",
       "entradas": 0,
-      "saidas": 0
+      "saidas": 1
     }
   ],
   "por_grupo": [
@@ -336,12 +336,12 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1403,
+      "andamento": 1402,
       "entradas_mes": 32,
-      "saidas_mes": 23,
+      "saidas_mes": 24,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 347854353.02
+      "valor_causa": 347853353.02
     },
     {
       "nome": "Grupo B3",
@@ -350,7 +350,7 @@
       "saidas_mes": 9,
       "entradas_mes_anterior": 311,
       "saidas_mes_anterior": 12,
-      "valor_causa": 246822954.2
+      "valor_causa": 247240389.81
     },
     {
       "nome": "Grupo B2",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6092,
+      "andamento": 6091,
       "entradas_mes": 198,
-      "saidas_mes": 108,
+      "saidas_mes": 109,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1580245592.72
+      "valor_causa": 1580662028.33
     },
     {
       "nome": "MG",
@@ -714,7 +714,7 @@
       "saidas_mes": 41,
       "entradas_mes_anterior": 403,
       "saidas_mes_anterior": 72,
-      "valor_causa": 1009059436.65
+      "valor_causa": 1009476872.26
     },
     {
       "nome": "Sentença",
@@ -727,12 +727,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 2987,
+      "andamento": 2986,
       "entradas_mes": 23,
-      "saidas_mes": 36,
+      "saidas_mes": 37,
       "entradas_mes_anterior": 51,
       "saidas_mes_anterior": 62,
-      "valor_causa": 708433671.21
+      "valor_causa": 708432671.21
     },
     {
       "nome": "Execução",
@@ -994,7 +994,7 @@
       "saidas_mes": 4,
       "entradas_mes_anterior": 263,
       "saidas_mes_anterior": 2,
-      "valor_causa": 141077554.3
+      "valor_causa": 141494989.91
     },
     {
       "fase": "Instrução",
@@ -1209,12 +1209,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 841,
+      "andamento": 840,
       "entradas_mes": 0,
-      "saidas_mes": 9,
+      "saidas_mes": 10,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 23,
-      "valor_causa": 178286152.34
+      "valor_causa": 178285152.34
     },
     {
       "fase": "Recurso",
@@ -1514,15 +1514,6 @@
       "valor_causa": 26049336.0
     },
     {
-      "nome": "Aline Menendes Aponte Moraes(AEM)",
-      "andamento": 261,
-      "entradas_mes": 2,
-      "saidas_mes": 4,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 15,
-      "valor_causa": 68097975.31
-    },
-    {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
       "andamento": 260,
       "entradas_mes": 15,
@@ -1530,6 +1521,15 @@
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 15,
       "valor_causa": 48657678.43
+    },
+    {
+      "nome": "Aline Menendes Aponte Moraes(AEM)",
+      "andamento": 260,
+      "entradas_mes": 2,
+      "saidas_mes": 5,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 15,
+      "valor_causa": 68096975.31
     },
     {
       "nome": "Erik Mota Coppi(ECO)",
@@ -1565,7 +1565,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116611589.88
+      "valor_causa": 117029025.49
     },
     {
       "nome": "Vinícius Ronchi Arruda(VRO)",
@@ -1760,12 +1760,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1406,
+      "andamento": 1405,
       "entradas_mes": 35,
-      "saidas_mes": 23,
+      "saidas_mes": 24,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 348493120.46,
+      "valor_causa": 348492120.46,
       "alerta_entrada": false
     },
     {
@@ -1865,7 +1865,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116611589.88,
+      "valor_causa": 117029025.49,
       "alerta_entrada": false
     },
     {
@@ -2392,12 +2392,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1403,
+      "andamento": 1402,
       "entradas_mes": 32,
-      "saidas_mes": 23,
+      "saidas_mes": 24,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 347854353.02,
+      "valor_causa": 347853353.02,
       "alerta_entrada": false
     },
     {
@@ -2441,7 +2441,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116611589.88,
+      "valor_causa": 117029025.49,
       "alerta_entrada": false
     },
     {
@@ -4162,12 +4162,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Aline Menendes Aponte Moraes(AEM)",
-      "andamento": 261,
+      "andamento": 260,
       "entradas_mes": 2,
-      "saidas_mes": 4,
+      "saidas_mes": 5,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 15,
-      "valor_causa": 68097975.31
+      "valor_causa": 68096975.31
     },
     {
       "grupo": "Grupo B1",
@@ -4287,7 +4287,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116611589.88
+      "valor_causa": 117029025.49
     },
     {
       "grupo": "Grupo B3",
@@ -6994,12 +6994,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1381,
+      "andamento": 1380,
       "entradas_mes": 34,
-      "saidas_mes": 22,
+      "saidas_mes": 23,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 336863000.67
+      "valor_causa": 336862000.67
     },
     {
       "estado": "SP",
@@ -7089,7 +7089,7 @@
       "saidas_mes": 1,
       "entradas_mes_anterior": 252,
       "saidas_mes_anterior": 1,
-      "valor_causa": 116611589.88
+      "valor_causa": 117029025.49
     },
     {
       "estado": "SP",
