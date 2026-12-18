@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-18T17:30:21",
+  "atualizado_em": "2026-12-18T17:45:21",
   "kpis": {
-    "total_andamento": 8433,
-    "entradas_hoje": 4,
+    "total_andamento": 8434,
+    "entradas_hoje": 5,
     "saidas_hoje": 7,
     "entradas_ontem": 14,
     "saidas_ontem": 7,
-    "entradas_mes": 681,
+    "entradas_mes": 682,
     "saidas_mes": 149,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
     "valor_causa_total": 2274707116.04,
-    "saldo_mes": 532
+    "saldo_mes": 533
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-18",
-      "entradas": 4,
+      "entradas": 5,
       "saidas": 7
     }
   ],
@@ -327,8 +327,8 @@
     },
     {
       "nome": "Grupo E1",
-      "andamento": 1748,
-      "entradas_mes": 31,
+      "andamento": 1749,
+      "entradas_mes": 32,
       "saidas_mes": 52,
       "entradas_mes_anterior": 48,
       "saidas_mes_anterior": 87,
@@ -455,8 +455,8 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6223,
-      "entradas_mes": 335,
+      "andamento": 6224,
+      "entradas_mes": 336,
       "saidas_mes": 115,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
@@ -745,8 +745,8 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 691,
-      "entradas_mes": 264,
+      "andamento": 692,
+      "entradas_mes": 265,
       "saidas_mes": 9,
       "entradas_mes_anterior": 64,
       "saidas_mes_anterior": 6,
@@ -814,8 +814,8 @@
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E1",
-      "andamento": 91,
-      "entradas_mes": 14,
+      "andamento": 92,
+      "entradas_mes": 15,
       "saidas_mes": 0,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 1,
@@ -1732,8 +1732,8 @@
     },
     {
       "nome": "Juliana Pereira Nascimento(JPA)",
-      "andamento": 6,
-      "entradas_mes": 0,
+      "andamento": 7,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
@@ -3247,6 +3247,17 @@
     },
     {
       "grupo": "Grupo E1",
+      "cliente": "MAHLE METAL - SSC",
+      "andamento": 4,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 905667.83,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Grupo E1",
       "cliente": "MAHLE METAL- ITAJUBÁ",
       "andamento": 4,
       "entradas_mes": 1,
@@ -3254,17 +3265,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 298567.7,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Grupo E1",
-      "cliente": "MAHLE METAL - SSC",
-      "andamento": 3,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 905667.83,
       "alerta_entrada": false
     },
     {
@@ -4605,8 +4605,8 @@
     {
       "grupo": "Grupo E1",
       "profissional": "Juliana Pereira Nascimento(JPA)",
-      "andamento": 6,
-      "entradas_mes": 0,
+      "andamento": 7,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
@@ -7686,6 +7686,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "MAHLE METAL - SSC",
+      "andamento": 4,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 905667.83
+    },
+    {
+      "estado": "SP",
       "cliente": "EDUARDO RUDGE",
       "andamento": 4,
       "entradas_mes": 0,
@@ -7743,16 +7753,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1939470.07
-    },
-    {
-      "estado": "SP",
-      "cliente": "MAHLE METAL - SSC",
-      "andamento": 3,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 905667.83
     },
     {
       "estado": "SP",
