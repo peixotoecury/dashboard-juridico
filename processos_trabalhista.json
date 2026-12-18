@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-17T20:00:19",
+  "atualizado_em": "2026-12-18T08:00:26",
   "kpis": {
     "total_andamento": 8052,
-    "entradas_hoje": 8,
-    "saidas_hoje": 7,
-    "entradas_ontem": 21,
-    "saidas_ontem": 19,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 8,
+    "saidas_ontem": 7,
     "entradas_mes": 294,
     "saidas_mes": 142,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 152
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-19",
-      "entradas": 13,
-      "saidas": 10
-    },
     {
       "data": "2026-10-20",
       "entradas": 19,
@@ -313,6 +308,11 @@
       "data": "2026-12-17",
       "entradas": 8,
       "saidas": 7
+    },
+    {
+      "data": "2026-12-18",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -1766,7 +1766,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 348493120.46,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "BP BIOENERGIA",
@@ -1816,7 +1816,7 @@
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 24,
       "valor_causa": 72999810.44,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "HERINGER",
@@ -8424,16 +8424,6 @@
   ],
   "clientes_com_alerta": [
     {
-      "nome": "BRIDGESTONE",
-      "andamento": 1406,
-      "entradas_mes": 35,
-      "saidas_mes": 23,
-      "entradas_mes_anterior": 39,
-      "saidas_mes_anterior": 59,
-      "valor_causa": 348493120.46,
-      "alerta_entrada": true
-    },
-    {
       "nome": "BP BIOENERGIA",
       "andamento": 765,
       "entradas_mes": 24,
@@ -8451,16 +8441,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
       "valor_causa": 226391251.09,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "MAHLE METAL - MOGI",
-      "andamento": 350,
-      "entradas_mes": 8,
-      "saidas_mes": 5,
-      "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 24,
-      "valor_causa": 72999810.44,
       "alerta_entrada": true
     },
     {
@@ -8546,6 +8526,11 @@
       "profissional": "Guilherme Silva Morimoto(GSM)"
     },
     {
+      "numero_processo": "1001958-45.2026.5.02.0411",
+      "cliente": "CBC CARTUCHOS BRASIL",
+      "profissional": "Letícia Meneghini Fontes (LMI)"
+    },
+    {
       "numero_processo": "1001960-15.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
@@ -8556,22 +8541,17 @@
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
-      "numero_processo": "1001958-45.2026.5.02.0411",
-      "cliente": "CBC CARTUCHOS BRASIL",
-      "profissional": "Letícia Meneghini Fontes (LMI)"
-    },
-    {
       "numero_processo": "1001957-60.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
-      "numero_processo": "1001959-30.2026.5.02.0411",
+      "numero_processo": "1001947-16.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
     {
-      "numero_processo": "1001947-16.2026.5.02.0411",
+      "numero_processo": "1001959-30.2026.5.02.0411",
       "cliente": "CBC CARTUCHOS BRASIL",
       "profissional": "Letícia Meneghini Fontes (LMI)"
     },
