@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-18T12:15:29",
+  "atualizado_em": "2026-12-18T12:30:28",
   "kpis": {
-    "total_andamento": 8051,
+    "total_andamento": 8428,
     "entradas_hoje": 0,
     "saidas_hoje": 1,
     "entradas_ontem": 8,
     "saidas_ontem": 7,
-    "entradas_mes": 294,
+    "entradas_mes": 671,
     "saidas_mes": 143,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2018229370.01,
-    "saldo_mes": 151
+    "valor_causa_total": 2274552329.16,
+    "saldo_mes": 528
   },
   "serie_diaria": [
     {
@@ -301,7 +301,7 @@
     },
     {
       "data": "2026-12-16",
-      "entradas": 21,
+      "entradas": 398,
       "saidas": 19
     },
     {
@@ -362,6 +362,15 @@
       "valor_causa": 150749318.31
     },
     {
+      "nome": "Sem grupo",
+      "andamento": 393,
+      "entradas_mes": 385,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 263179783.19
+    },
+    {
       "nome": "Grupo C1",
       "andamento": 375,
       "entradas_mes": 30,
@@ -416,15 +425,6 @@
       "valor_causa": 10695821.76
     },
     {
-      "nome": "Sem grupo",
-      "andamento": 16,
-      "entradas_mes": 8,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 6856824.04
-    },
-    {
       "nome": "Sócios",
       "andamento": 2,
       "entradas_mes": 0,
@@ -455,66 +455,66 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6091,
-      "entradas_mes": 198,
+      "andamento": 6221,
+      "entradas_mes": 328,
       "saidas_mes": 109,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1580662028.33
+      "valor_causa": 1673679460.09
     },
     {
       "nome": "MG",
-      "andamento": 566,
-      "entradas_mes": 27,
+      "andamento": 580,
+      "entradas_mes": 41,
       "saidas_mes": 12,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 144239449.28
-    },
-    {
-      "nome": "PR",
-      "andamento": 260,
-      "entradas_mes": 8,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 7,
-      "saidas_mes_anterior": 6,
-      "valor_causa": 54520332.98
+      "valor_causa": 151007461.78
     },
     {
       "nome": "RS",
-      "andamento": 245,
-      "entradas_mes": 5,
+      "andamento": 299,
+      "entradas_mes": 59,
       "saidas_mes": 4,
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 3,
-      "valor_causa": 61226189.6
+      "valor_causa": 109338375.82
     },
     {
-      "nome": "MS",
-      "andamento": 124,
-      "entradas_mes": 6,
-      "saidas_mes": 2,
-      "entradas_mes_anterior": 5,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 23893712.93
+      "nome": "PR",
+      "andamento": 278,
+      "entradas_mes": 26,
+      "saidas_mes": 3,
+      "entradas_mes_anterior": 7,
+      "saidas_mes_anterior": 6,
+      "valor_causa": 74465310.98
     },
     {
       "nome": "RJ",
-      "andamento": 118,
-      "entradas_mes": 4,
+      "andamento": 171,
+      "entradas_mes": 57,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 9721727.25
+      "valor_causa": 39881371.58
+    },
+    {
+      "nome": "MS",
+      "andamento": 125,
+      "entradas_mes": 7,
+      "saidas_mes": 2,
+      "entradas_mes_anterior": 5,
+      "saidas_mes_anterior": 1,
+      "valor_causa": 23965472.65
     },
     {
       "nome": "GO",
-      "andamento": 105,
-      "entradas_mes": 10,
+      "andamento": 106,
+      "entradas_mes": 11,
       "saidas_mes": 3,
       "entradas_mes_anterior": 12,
       "saidas_mes_anterior": 5,
-      "valor_causa": 18352866.82
+      "valor_causa": 19191709.28
     },
     {
       "nome": "BA",
@@ -527,39 +527,48 @@
     },
     {
       "nome": "MT",
-      "andamento": 73,
-      "entradas_mes": 8,
+      "andamento": 74,
+      "entradas_mes": 9,
       "saidas_mes": 3,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
-      "valor_causa": 13511777.57
+      "valor_causa": 13535237.57
     },
     {
       "nome": "—",
-      "andamento": 63,
-      "entradas_mes": 2,
+      "andamento": 71,
+      "entradas_mes": 10,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 1,
-      "valor_causa": 9541490.97
+      "valor_causa": 9607766.85
     },
     {
       "nome": "CE",
-      "andamento": 57,
-      "entradas_mes": 6,
+      "andamento": 69,
+      "entradas_mes": 18,
       "saidas_mes": 0,
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 1,
-      "valor_causa": 8620961.63
+      "valor_causa": 14403319.54
     },
     {
       "nome": "SC",
-      "andamento": 43,
-      "entradas_mes": 2,
+      "andamento": 57,
+      "entradas_mes": 16,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 15099346.1
+      "valor_causa": 29234766.58
+    },
+    {
+      "nome": "ES",
+      "andamento": 56,
+      "entradas_mes": 26,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 24418228.87
     },
     {
       "nome": "TO",
@@ -580,15 +589,6 @@
       "valor_causa": 18141316.08
     },
     {
-      "nome": "ES",
-      "andamento": 31,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5131688.09
-    },
-    {
       "nome": "MA",
       "andamento": 25,
       "entradas_mes": 2,
@@ -598,13 +598,31 @@
       "valor_causa": 1642637.37
     },
     {
+      "nome": "Bahia",
+      "andamento": 24,
+      "entradas_mes": 24,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 7257000.0
+    },
+    {
       "nome": "AL",
-      "andamento": 18,
-      "entradas_mes": 3,
+      "andamento": 22,
+      "entradas_mes": 7,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 1426875.7
+      "valor_causa": 3276447.67
+    },
+    {
+      "nome": "PE",
+      "andamento": 16,
+      "entradas_mes": 7,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5857733.29
     },
     {
       "nome": "PA",
@@ -616,13 +634,13 @@
       "valor_causa": 7882434.41
     },
     {
-      "nome": "PE",
-      "andamento": 10,
-      "entradas_mes": 1,
+      "nome": "SE",
+      "andamento": 13,
+      "entradas_mes": 4,
       "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
+      "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 3763353.21
+      "valor_causa": 2230382.72
     },
     {
       "nome": "PI",
@@ -634,22 +652,13 @@
       "valor_causa": 174135.47
     },
     {
-      "nome": "SE",
-      "andamento": 9,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1030222.54
-    },
-    {
       "nome": "RN",
-      "andamento": 5,
-      "entradas_mes": 0,
+      "andamento": 6,
+      "entradas_mes": 1,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5709789.41
+      "valor_causa": 7634347.16
     },
     {
       "nome": "RO",
@@ -670,6 +679,15 @@
       "valor_causa": 500000.0
     },
     {
+      "nome": "DF/TO",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1800085.96
+    },
+    {
       "nome": "AM",
       "andamento": 2,
       "entradas_mes": 0,
@@ -679,6 +697,15 @@
       "valor_causa": 0.0
     },
     {
+      "nome": "Amazonas",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 640000.0
+    },
+    {
       "nome": "Paulina",
       "andamento": 1,
       "entradas_mes": 1,
@@ -686,6 +713,24 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1640180.68
+    },
+    {
+      "nome": "RO/AC",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 803219.23
+    },
+    {
+      "nome": "PA/AP",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 547073.94
     },
     {
       "nome": "PB",
@@ -700,12 +745,12 @@
   "por_fase": [
     {
       "nome": "Ajuizamento",
-      "andamento": 463,
-      "entradas_mes": 35,
+      "andamento": 692,
+      "entradas_mes": 264,
       "saidas_mes": 9,
       "entradas_mes_anterior": 64,
       "saidas_mes_anterior": 6,
-      "valor_causa": 113936866.9
+      "valor_causa": 286702101.31
     },
     {
       "nome": "Instrução",
@@ -736,16 +781,26 @@
     },
     {
       "nome": "Execução",
-      "andamento": 936,
-      "entradas_mes": 7,
+      "andamento": 1019,
+      "entradas_mes": 90,
       "saidas_mes": 34,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 50,
-      "valor_causa": 146745457.59
+      "valor_causa": 192792508.22
     }
   ],
-  "por_fase_outras": 415,
+  "por_fase_outras": 480,
   "por_fase_grupo": [
+    {
+      "fase": "Ajuizamento",
+      "grupo": "Sem grupo",
+      "andamento": 230,
+      "entradas_mes": 229,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 1,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 173361260.41
+    },
     {
       "fase": "Ajuizamento",
       "grupo": "Grupo E2",
@@ -857,16 +912,6 @@
       "valor_causa": 1454217.0
     },
     {
-      "fase": "Ajuizamento",
-      "grupo": "Sem grupo",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 1,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 596026.0
-    },
-    {
       "fase": "Execução",
       "grupo": "Grupo E2",
       "andamento": 329,
@@ -918,6 +963,16 @@
     },
     {
       "fase": "Execução",
+      "grupo": "Sem grupo",
+      "andamento": 86,
+      "entradas_mes": 83,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 47590754.9
+    },
+    {
+      "fase": "Execução",
       "grupo": "Grupo C2",
       "andamento": 18,
       "entradas_mes": 0,
@@ -935,16 +990,6 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
       "valor_causa": 373141.59
-    },
-    {
-      "fase": "Execução",
-      "grupo": "Sem grupo",
-      "andamento": 3,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1543704.27
     },
     {
       "fase": "Execução",
@@ -1115,6 +1160,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 93000.0
+    },
+    {
+      "fase": "Outras",
+      "grupo": "Sem grupo",
+      "andamento": 65,
+      "entradas_mes": 65,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 37510674.11
     },
     {
       "fase": "Outras",
@@ -1379,6 +1434,15 @@
   ],
   "por_profissional": [
     {
+      "nome": "Thiago Frid Figueiredo Rossi(TFR)",
+      "andamento": 577,
+      "entradas_mes": 386,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 3,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 395607717.76
+    },
+    {
       "nome": "Rafael Yepez do Lago(RYL)",
       "andamento": 424,
       "entradas_mes": 16,
@@ -1595,15 +1659,6 @@
       "valor_causa": 32719099.38
     },
     {
-      "nome": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 200,
-      "entradas_mes": 9,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 3,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 139284758.61
-    },
-    {
       "nome": "Nicolau Rafael Guimarães Coelho(NRG)",
       "andamento": 198,
       "entradas_mes": 2,
@@ -1779,6 +1834,16 @@
       "alerta_entrada": true
     },
     {
+      "nome": "TELEFONICA BRASIL",
+      "andamento": 765,
+      "entradas_mes": 392,
+      "saidas_mes": 2,
+      "entradas_mes_anterior": 5,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 482714210.24,
+      "alerta_entrada": true
+    },
+    {
       "nome": "EMBRAER",
       "andamento": 750,
       "entradas_mes": 15,
@@ -1797,16 +1862,6 @@
       "saidas_mes_anterior": 32,
       "valor_causa": 142975470.94,
       "alerta_entrada": false
-    },
-    {
-      "nome": "TELEFONICA BRASIL",
-      "andamento": 388,
-      "entradas_mes": 15,
-      "saidas_mes": 2,
-      "entradas_mes_anterior": 5,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 226391251.09,
-      "alerta_entrada": true
     },
     {
       "nome": "MAHLE METAL - MOGI",
@@ -3887,6 +3942,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 378,
+      "entradas_mes": 378,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 258947436.15,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 3,
       "entradas_mes": 2,
@@ -3938,17 +4004,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 380939.27,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2624477.0,
       "alerta_entrada": false
     },
     {
@@ -4720,6 +4775,16 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
+      "andamento": 378,
+      "entradas_mes": 378,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 258947436.15
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Paloma da Silva Santos(PSI)",
       "andamento": 4,
       "entradas_mes": 0,
@@ -4737,16 +4802,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 470228.15
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Thiago Frid Figueiredo Rossi(TFR)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 2624477.0
     },
     {
       "grupo": "Sem grupo",
@@ -4882,6 +4937,16 @@
     },
     {
       "estado": "AL",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1849571.97
+    },
+    {
+      "estado": "AL",
       "cliente": "BP BIOENERGIA",
       "andamento": 3,
       "entradas_mes": 0,
@@ -4919,6 +4984,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
+    },
+    {
+      "estado": "Amazonas",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 640000.0
     },
     {
       "estado": "BA",
@@ -5061,6 +5136,16 @@
       "valor_causa": 0.0
     },
     {
+      "estado": "Bahia",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 24,
+      "entradas_mes": 24,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 7257000.0
+    },
+    {
       "estado": "CE",
       "cliente": "COMPANHIA AIX",
       "andamento": 52,
@@ -5069,6 +5154,16 @@
       "entradas_mes_anterior": 11,
       "saidas_mes_anterior": 0,
       "valor_causa": 8615143.71
+    },
+    {
+      "estado": "CE",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 13,
+      "entradas_mes": 12,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 5782357.91
     },
     {
       "estado": "CE",
@@ -5088,16 +5183,6 @@
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
-      "valor_causa": 0.0
-    },
-    {
-      "estado": "CE",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
       "valor_causa": 0.0
     },
     {
@@ -5261,6 +5346,26 @@
       "valor_causa": 0.0
     },
     {
+      "estado": "DF/TO",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1800085.96
+    },
+    {
+      "estado": "ES",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 28,
+      "entradas_mes": 25,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 19286540.78
+    },
+    {
       "estado": "ES",
       "cliente": "HERINGER",
       "andamento": 23,
@@ -5269,16 +5374,6 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
       "valor_causa": 4295999.21
-    },
-    {
-      "estado": "ES",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 3,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
     },
     {
       "estado": "ES",
@@ -5432,6 +5527,16 @@
     },
     {
       "estado": "GO",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 838842.46
+    },
+    {
+      "estado": "GO",
       "cliente": "EMBRAER",
       "andamento": 1,
       "entradas_mes": 0,
@@ -5549,6 +5654,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 1427179.92
+    },
+    {
+      "estado": "MG",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 15,
+      "entradas_mes": 14,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 6988465.7
     },
     {
       "estado": "MG",
@@ -5772,16 +5887,6 @@
     },
     {
       "estado": "MG",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 220453.2
-    },
-    {
-      "estado": "MG",
       "cliente": "GDM SEMENTES Matriz",
       "andamento": 1,
       "entradas_mes": 0,
@@ -5872,6 +5977,16 @@
     },
     {
       "estado": "MS",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 71759.72
+    },
+    {
+      "estado": "MS",
       "cliente": "SYNGENTA SEEDS NIDER",
       "andamento": 1,
       "entradas_mes": 0,
@@ -5939,6 +6054,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 77154.49
+    },
+    {
+      "estado": "MT",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 23460.0
     },
     {
       "estado": "MT",
@@ -6031,6 +6156,16 @@
       "valor_causa": 1.0
     },
     {
+      "estado": "PA/AP",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 547073.94
+    },
+    {
       "estado": "PB",
       "cliente": "UHE SÃO SIMÃO",
       "andamento": 1,
@@ -6039,6 +6174,16 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 33065.9
+    },
+    {
+      "estado": "PE",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 6,
+      "entradas_mes": 6,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 2094380.08
     },
     {
       "estado": "PE",
@@ -6172,6 +6317,16 @@
     },
     {
       "estado": "PR",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 34,
+      "entradas_mes": 18,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 27623813.31
+    },
+    {
+      "estado": "PR",
       "cliente": "SYNGENTA SEEDS NIDER",
       "andamento": 17,
       "entradas_mes": 0,
@@ -6189,16 +6344,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 3515292.0
-    },
-    {
-      "estado": "PR",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 16,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 7678835.31
     },
     {
       "estado": "PR",
@@ -6343,12 +6488,12 @@
     {
       "estado": "RJ",
       "cliente": "TELEFONICA BRASIL",
-      "andamento": 44,
-      "entradas_mes": 0,
+      "andamento": 97,
+      "entradas_mes": 53,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 612049.11
+      "valor_causa": 30771693.44
     },
     {
       "estado": "RJ",
@@ -6562,6 +6707,16 @@
     },
     {
       "estado": "RN",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 2,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 6924557.75
+    },
+    {
+      "estado": "RN",
       "cliente": "SYNGENTA SEEDS NIDER",
       "andamento": 2,
       "entradas_mes": 0,
@@ -6569,16 +6724,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
-    },
-    {
-      "estado": "RN",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 1,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 5000000.0
     },
     {
       "estado": "RN",
@@ -6631,6 +6776,16 @@
       "valor_causa": 0.0
     },
     {
+      "estado": "RO/AC",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 803219.23
+    },
+    {
       "estado": "RS",
       "cliente": "CBC MONTENEGRO",
       "andamento": 119,
@@ -6642,6 +6797,16 @@
     },
     {
       "estado": "RS",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 77,
+      "entradas_mes": 54,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 52852465.41
+    },
+    {
+      "estado": "RS",
       "cliente": "HERINGER",
       "andamento": 49,
       "entradas_mes": 0,
@@ -6649,16 +6814,6 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 11353965.31
-    },
-    {
-      "estado": "RS",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 23,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4740279.19
     },
     {
       "estado": "RS",
@@ -6812,6 +6967,16 @@
     },
     {
       "estado": "SC",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 18,
+      "entradas_mes": 14,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 14135420.48
+    },
+    {
+      "estado": "SC",
       "cliente": "WHIRLPOOL S.A.",
       "andamento": 18,
       "entradas_mes": 0,
@@ -6819,16 +6984,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 8326155.25
-    },
-    {
-      "estado": "SC",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 4,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 0.0
     },
     {
       "estado": "SC",
@@ -6952,6 +7107,16 @@
     },
     {
       "estado": "SE",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1200160.18
+    },
+    {
+      "estado": "SE",
       "cliente": "LOCALIZA RENT A CAR",
       "andamento": 1,
       "entradas_mes": 0,
@@ -7012,6 +7177,16 @@
     },
     {
       "estado": "SP",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 411,
+      "entradas_mes": 145,
+      "saidas_mes": 1,
+      "entradas_mes_anterior": 4,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 288147173.53
+    },
+    {
+      "estado": "SP",
       "cliente": "MAHLE METAL - MOGI",
       "andamento": 349,
       "entradas_mes": 7,
@@ -7039,16 +7214,6 @@
       "entradas_mes_anterior": 8,
       "saidas_mes_anterior": 2,
       "valor_causa": 43431556.24
-    },
-    {
-      "estado": "SP",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 281,
-      "entradas_mes": 15,
-      "saidas_mes": 1,
-      "entradas_mes_anterior": 4,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 195129741.77
     },
     {
       "estado": "SP",
@@ -8202,6 +8367,16 @@
     },
     {
       "estado": "—",
+      "cliente": "TELEFONICA BRASIL",
+      "andamento": 14,
+      "entradas_mes": 8,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 9607766.85
+    },
+    {
+      "estado": "—",
       "cliente": "EMBRAER",
       "andamento": 13,
       "entradas_mes": 0,
@@ -8229,16 +8404,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 0.0
-    },
-    {
-      "estado": "—",
-      "cliente": "TELEFONICA BRASIL",
-      "andamento": 6,
-      "entradas_mes": 0,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 9541490.97
     },
     {
       "estado": "—",
@@ -8414,12 +8579,12 @@
     },
     {
       "nome": "TELEFONICA BRASIL",
-      "andamento": 388,
-      "entradas_mes": 15,
+      "andamento": 765,
+      "entradas_mes": 392,
       "saidas_mes": 2,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 0,
-      "valor_causa": 226391251.09,
+      "valor_causa": 482714210.24,
       "alerta_entrada": true
     },
     {
@@ -8561,6 +8726,1891 @@
     },
     {
       "numero_processo": "1002002-86.2026.5.02.0048",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0002060-64.2025.5.17.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000976-94.2026.5.05.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001924-74.2025.5.09.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000268-50.2025.5.14.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000333-10.2025.5.07.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021101-11.2024.5.04.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001160-85.2023.5.12.0037",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021119-61.2026.5.04.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020281-40.2025.5.04.0203",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011196-91.2024.5.03.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000458-60.2024.5.09.0661",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000415-86.2022.5.21.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000702-06.2021.5.17.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000870-61.2019.5.17.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001318-49.2026.5.09.0028",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000994-64.2026.5.06.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000763-05.2019.5.17.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000675-61.2019.5.17.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001045-31.2026.5.12.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000905-56.2026.5.06.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000685-61.2026.5.05.0024",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020314-78.2026.5.04.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000235-21.2026.5.05.0024",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020181-29.2026.5.04.0663",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000184-55.2026.5.09.0652",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020097-32.2026.5.04.0015",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000554-44.2026.5.05.0038",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000629-02.2026.5.12.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001059-13.2026.5.12.0047",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000099-15.2026.5.09.0088",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020531-54.2026.5.04.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010979-57.2026.5.03.0145",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000679-28.2026.5.09.0029",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000783-30.2026.5.12.0031",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000383-05.2026.5.05.0033",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000289-42.2026.5.05.0038",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021433-87.2025.5.04.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021325-61.2025.5.04.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001252-38.2025.5.07.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001534-19.2025.5.09.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001044-84.2025.5.05.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001737-38.2025.5.17.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020911-60.2025.5.04.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000598-33.2025.5.05.0027",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001290-11.2025.5.07.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000547-91.2025.5.05.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020582-39.2025.5.04.0024",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000437-71.2025.5.05.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020382-89.2025.5.04.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000457-34.2025.5.12.0022",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000226-18.2025.5.09.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020502-87.2025.5.04.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000367-72.2025.5.05.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001808-68.2024.5.12.0057",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001168-98.2024.5.06.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001397-87.2024.5.09.0128",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001075-11.2024.5.17.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000925-24.2024.5.17.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020116-30.2024.5.04.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020742-08.2024.5.04.0733",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000122-59.2024.5.17.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010091-81.2024.5.03.0073",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000694-03.2024.5.05.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020702-85.2024.5.04.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000877-29.2023.5.05.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000959-08.2023.5.05.0193",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000645-35.2023.5.09.0651",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000518-79.2023.5.06.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000657-62.2023.5.07.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000795-40.2023.5.12.0034",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000241-45.2023.5.12.0054",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020204-66.2023.5.04.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000153-83.2023.5.07.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020099-28.2023.5.04.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000008-15.2023.5.07.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011190-29.2022.5.18.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020784-30.2022.5.04.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000798-55.2022.5.09.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020639-74.2022.5.04.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000591-98.2022.5.20.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000643-88.2022.5.09.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020537-25.2022.5.04.0029",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020469-29.2022.5.04.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000378-16.2022.5.07.0017",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020267-55.2022.5.04.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020114-16.2022.5.04.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001260-17.2021.5.12.0035",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020657-71.2021.5.04.0007",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020424-74.2021.5.04.0007",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020411-21.2021.5.04.0025",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010785-47.2021.5.03.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020364-95.2021.5.04.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020210-23.2021.5.04.0027",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020202-21.2021.5.04.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020918-67.2020.5.04.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000700-95.2020.5.19.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010663-62.2020.5.03.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020672-74.2020.5.04.0007",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020792-96.2020.5.04.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020444-20.2020.5.04.0001",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000105-63.2020.5.09.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021839-77.2017.5.04.0025",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020193-36.2020.5.04.0022",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010001-26.2019.5.03.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010862-46.2018.5.03.0113",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021300-50.2017.5.04.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000678-11.2025.5.02.0076",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001183-74.2024.5.02.0031",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000459-42.2025.5.20.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000366-72.2025.5.06.0001",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000361-44.2025.5.17.0001",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001177-30.2026.5.02.0053",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021402-50.2023.5.04.0405",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000736-88.2026.5.10.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001606-82.2025.5.10.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011016-02.2025.5.03.0022",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001082-81.2025.5.17.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001345-59.2025.5.19.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001170-22.2025.5.17.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001168-71.2024.5.17.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010531-44.2024.5.03.0181",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011195-45.2022.5.03.0149",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000204-77.2021.5.17.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000780-98.2020.5.17.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100085-75.2026.5.01.0051",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100972-72.2025.5.01.0058",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101474-57.2024.5.01.0054",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101383-66.2024.5.01.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101369-82.2024.5.01.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100628-04.2024.5.01.0066",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100272-56.2024.5.01.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101215-29.2023.5.01.0044",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101209-41.2023.5.01.0070",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100993-63.2023.5.01.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100762-32.2023.5.01.0077",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100758-46.2023.5.01.0060",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100686-16.2023.5.01.0042",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100201-70.2022.5.01.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100675-67.2023.5.01.0080",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100329-96.2023.5.01.0022",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100033-17.2023.5.01.0041",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100820-02.2022.5.01.0067",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100840-96.2022.5.01.0065",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100432-73.2022.5.01.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100193-25.2022.5.01.0058",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100139-41.2022.5.01.0064",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100948-16.2021.5.01.0048",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100831-46.2021.5.01.0041",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100119-85.2022.5.01.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100101-55.2022.5.01.0023",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100779-70.2021.5.01.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100717-16.2021.5.01.0039",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100577-50.2021.5.01.0081",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100496-22.2021.5.01.0075",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100363-64.2021.5.01.0047",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100187-36.2021.5.01.0031",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100033-66.2021.5.01.0015",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100549-41.2020.5.01.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100380-55.2020.5.01.0041",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101036-27.2020.5.01.0036",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100929-72.2020.5.01.0071",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100565-33.2020.5.01.0061",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100074-32.2020.5.01.0059",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100021-98.2020.5.01.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101394-56.2019.5.01.0026",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100981-98.2019.5.01.0040",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101328-13.2019.5.01.0047",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101246-31.2019.5.01.0063",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100263-04.2019.5.01.0040",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100115-26.2019.5.01.0029",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100044-92.2019.5.01.0071",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100011-52.2019.5.01.0023",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101128-64.2018.5.01.0039",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101000-13.2018.5.01.0017",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101034-65.2018.5.01.0056",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0101435-73.2017.5.01.0032",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000595-54.2026.5.02.0045",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000283-86.2025.5.02.0086",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001517-27.2024.5.02.0058",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000804-72.2024.5.02.0019",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001586-24.2023.5.02.0081",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000209-80.2025.5.12.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000060-31.2025.5.02.0023",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001516-57.2024.5.02.0053",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001320-81.2024.5.02.0055",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000365-12.2024.5.02.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001130-43.2024.5.12.0028",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020407-88.2024.5.04.0021",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000518-23.2024.5.02.0075",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000874-43.2023.5.12.0026",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000637-33.2023.5.12.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000087-61.2023.5.09.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020693-87.2019.5.04.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1002144-47.2026.5.02.0030",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011865-71.2026.5.15.0129",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000542-37.2026.5.02.0057",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000367-33.2026.5.02.0028",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000291-51.2026.5.02.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1002120-53.2025.5.02.0030",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001269-17.2025.5.02.0708",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001006-93.2025.5.02.0090",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011127-11.2025.5.15.0132",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000626-09.2025.5.02.0078",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000568-97.2025.5.02.0080",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000062-63.2025.5.02.0067",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0012460-21.2024.5.15.0071",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001813-85.2024.5.02.0046",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001112-91.2024.5.02.0445",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000844-81.2024.5.02.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000523-61.2024.5.02.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001936-07.2023.5.02.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001217-71.2023.5.02.0035",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001180-57.2023.5.02.0063",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001803-77.2022.5.02.0089",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000954-57.2022.5.02.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010992-55.2022.5.15.0115",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000473-59.2022.5.02.0052",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000503-27.2022.5.02.0042",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000469-07.2022.5.02.0057",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000074-11.2022.5.02.0026",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011780-95.2021.5.15.0053",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001529-97.2021.5.02.0041",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0008676-65.2018.5.15.0000",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001324-57.2021.5.02.0077",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011293-39.2021.5.15.0017",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001142-27.2021.5.02.0027",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000136-07.2021.5.02.0052",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001273-03.2020.5.02.0038",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000053-97.2020.5.02.0028",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001380-53.2019.5.02.0015",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011584-93.2018.5.15.0130",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011545-13.2019.5.15.0114",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001411-35.2019.5.02.0060",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011452-41.2018.5.15.0096",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000193-89.2019.5.02.0603",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011227-67.2018.5.15.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000933-57.2018.5.02.0029",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000372-60.2025.5.02.0070",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000455-54.2023.5.17.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000150-28.2023.5.07.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001921-38.2024.5.02.0039",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010520-29.2026.5.03.0186",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000917-63.2023.5.07.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000773-86.2023.5.07.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010648-57.2023.5.03.0185",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010407-17.2023.5.03.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000009-90.2023.5.05.0195",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000001-59.2023.5.05.0019",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000616-08.2022.5.20.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000329-75.2022.5.06.0413",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000970-36.2021.5.17.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000223-52.2022.5.05.0022",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000238-44.2022.5.05.0661",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000967-42.2021.5.19.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000596-11.2021.5.05.0025",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011218-16.2021.5.03.0055",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000825-96.2021.5.10.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0017550-98.2021.5.16.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0016927-31.2021.5.16.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000791-93.2021.5.17.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000750-44.2021.5.17.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000341-22.2021.5.05.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000018-33.2021.5.05.0030",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000895-89.2020.5.19.0006",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000742-67.2020.5.05.0193",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000772-36.2020.5.17.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000882-29.2020.5.07.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000396-89.2020.5.05.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001316-28.2019.5.07.0013",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000882-07.2019.5.23.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000901-97.2019.5.08.0019",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000642-31.2019.5.05.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000997-17.2019.5.17.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000753-64.2019.5.17.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0024127-41.2019.5.24.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010059-55.2019.5.03.0072",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000874-38.2018.5.17.0007",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000725-67.2018.5.20.0004",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000551-39.2018.5.17.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000564-44.2018.5.17.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0100599-40.2025.5.01.0026",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001792-50.2026.5.02.0043",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001523-40.2026.5.02.0001",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000804-46.2026.5.02.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000538-72.2026.5.02.0033",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010617-18.2026.5.15.0114",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000257-64.2026.5.02.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000217-16.2026.5.02.0719",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001602-82.2025.5.02.0056",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000427-46.2025.5.02.0026",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001647-34.2024.5.02.0020",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001423-76.2024.5.02.0059",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001376-68.2024.5.02.0038",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001378-14.2024.5.02.0046",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000782-78.2024.5.02.0030",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000376-06.2024.5.02.0047",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001864-40.2023.5.02.0076",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001090-30.2023.5.02.0037",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000374-34.2023.5.02.0447",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000566-32.2023.5.02.0005",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010655-22.2023.5.15.0086",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000278-72.2023.5.02.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000266-28.2023.5.02.0019",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001351-10.2022.5.02.0011",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010998-68.2022.5.15.0113",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000377-98.2022.5.02.0034",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010451-14.2022.5.15.0053",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000257-34.2022.5.02.0041",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001314-78.2021.5.02.0023",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001255-26.2021.5.02.0012",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0012394-02.2020.5.15.0097",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011252-72.2021.5.15.0114",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001160-12.2020.5.02.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001042-60.2020.5.02.0204",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000884-36.2021.5.02.0053",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000612-84.2021.5.02.0039",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010606-28.2021.5.15.0093",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011927-48.2019.5.15.0003",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000553-84.2020.5.02.0022",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000102-60.2020.5.02.0054",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001394-44.2019.5.02.0045",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000909-26.2019.5.02.0051",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000379-74.2019.5.02.0066",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000527-30.2019.5.02.0052",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0012083-68.2018.5.15.0133",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001482-06.2019.5.02.0038",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001421-40.2019.5.02.0073",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000154-34.2019.5.02.0008",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001791-48.2017.5.02.0086",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001886-56.2023.5.02.0090",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001295-50.2023.5.09.0015",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020510-86.2022.5.04.0661",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020969-22.2021.5.04.0662",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0001182-85.2021.5.09.0009",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021190-14.2018.5.04.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021237-85.2018.5.04.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021444-33.2017.5.04.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000874-70.2021.5.09.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0000944-33.2020.5.09.0872",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020608-77.2019.5.04.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020009-70.2017.5.04.0027",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020008-21.2017.5.04.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020466-20.2016.5.04.0001",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020068-25.2016.5.04.0017",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020074-62.2016.5.04.0007",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020517-38.2015.5.04.0010",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0021356-79.2014.5.04.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0012001-19.2026.5.15.0016",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0020314-34.2015.5.04.0024",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000475-09.2026.5.02.0078",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001554-47.2025.5.02.0049",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001363-21.2025.5.02.0075",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001369-17.2025.5.02.0014",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000265-33.2025.5.02.0032",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001438-31.2023.5.02.0075",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000592-19.2023.5.02.0041",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001630-89.2022.5.02.0077",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001602-55.2022.5.02.0002",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001469-63.2022.5.02.0050",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000532-95.2022.5.02.0036",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000353-19.2022.5.02.0051",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000211-37.2022.5.02.0076",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011448-55.2021.5.15.0045",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000332-79.2021.5.02.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0010211-25.2021.5.15.0032",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000530-53.2020.5.02.0018",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000416-27.2020.5.02.0047",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000509-65.2020.5.02.0604",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000094-65.2020.5.02.0060",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001481-83.2019.5.02.0082",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000967-27.2019.5.02.0084",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000573-89.2019.5.02.0061",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011686-32.2018.5.15.0093",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1000103-39.2019.5.02.0035",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "1001618-23.2018.5.02.0075",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0011073-89.2018.5.15.0132",
+      "cliente": "TELEFONICA BRASIL",
+      "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
+    },
+    {
+      "numero_processo": "0012357-23.2017.5.15.0115",
       "cliente": "TELEFONICA BRASIL",
       "profissional": "Thiago Frid Figueiredo Rossi(TFR)"
     }
