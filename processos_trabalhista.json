@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-18T14:45:24",
+  "atualizado_em": "2026-12-18T15:00:25",
   "kpis": {
-    "total_andamento": 8430,
+    "total_andamento": 8434,
     "entradas_hoje": 1,
     "saidas_hoje": 3,
-    "entradas_ontem": 10,
+    "entradas_ontem": 14,
     "saidas_ontem": 7,
-    "entradas_mes": 674,
+    "entradas_mes": 678,
     "saidas_mes": 145,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2274252168.1,
-    "saldo_mes": 529
+    "valor_causa_total": 2274580682.02,
+    "saldo_mes": 533
   },
   "serie_diaria": [
     {
@@ -306,7 +306,7 @@
     },
     {
       "data": "2026-12-17",
-      "entradas": 10,
+      "entradas": 14,
       "saidas": 7
     },
     {
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 393,
-      "entradas_mes": 385,
+      "andamento": 397,
+      "entradas_mes": 389,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 263122568.9
+      "valor_causa": 263451082.82
     },
     {
       "nome": "Grupo C1",
@@ -455,21 +455,21 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6222,
-      "entradas_mes": 330,
+      "andamento": 6225,
+      "entradas_mes": 333,
       "saidas_mes": 111,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1673379299.03
+      "valor_causa": 1673667156.22
     },
     {
       "nome": "MG",
-      "andamento": 580,
-      "entradas_mes": 41,
+      "andamento": 581,
+      "entradas_mes": 42,
       "saidas_mes": 12,
       "entradas_mes_anterior": 29,
       "saidas_mes_anterior": 20,
-      "valor_causa": 151007461.78
+      "valor_causa": 151048118.51
     },
     {
       "nome": "RS",
@@ -754,12 +754,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3203,
-      "entradas_mes": 215,
+      "andamento": 3204,
+      "entradas_mes": 219,
       "saidas_mes": 42,
       "entradas_mes_anterior": 402,
       "saidas_mes_anterior": 62,
-      "valor_causa": 1000642854.22
+      "valor_causa": 1000757260.64
     },
     {
       "nome": "Sentença",
@@ -772,12 +772,12 @@
     },
     {
       "nome": "Recurso",
-      "andamento": 3003,
+      "andamento": 3006,
       "entradas_mes": 23,
       "saidas_mes": 32,
       "entradas_mes_anterior": 53,
       "saidas_mes_anterior": 49,
-      "valor_causa": 713819757.88
+      "valor_causa": 714033865.38
     },
     {
       "nome": "Execução",
@@ -1044,12 +1044,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 397,
+      "andamento": 395,
       "entradas_mes": 33,
       "saidas_mes": 5,
       "entradas_mes_anterior": 35,
       "saidas_mes_anterior": 19,
-      "valor_causa": 144786112.39
+      "valor_causa": 144673203.72
     },
     {
       "fase": "Instrução",
@@ -1064,12 +1064,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B2",
-      "andamento": 175,
+      "andamento": 174,
       "entradas_mes": 15,
       "saidas_mes": 2,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 1,
-      "valor_causa": 51644375.28
+      "valor_causa": 51543176.45
     },
     {
       "fase": "Instrução",
@@ -1103,6 +1103,16 @@
     },
     {
       "fase": "Instrução",
+      "grupo": "Sem grupo",
+      "andamento": 16,
+      "entradas_mes": 12,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 2,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 4988393.4
+    },
+    {
+      "fase": "Instrução",
       "grupo": "Grupo A2",
       "andamento": 12,
       "entradas_mes": 0,
@@ -1110,16 +1120,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 1,
       "valor_causa": 7695462.66
-    },
-    {
-      "fase": "Instrução",
-      "grupo": "Sem grupo",
-      "andamento": 12,
-      "entradas_mes": 8,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 4659879.48
     },
     {
       "fase": "Instrução",
@@ -1264,12 +1264,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B1",
-      "andamento": 841,
+      "andamento": 843,
       "entradas_mes": 0,
       "saidas_mes": 10,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 23,
-      "valor_causa": 178285152.34
+      "valor_causa": 178398061.01
     },
     {
       "fase": "Recurso",
@@ -1294,12 +1294,12 @@
     {
       "fase": "Recurso",
       "grupo": "Grupo B2",
-      "andamento": 356,
+      "andamento": 357,
       "entradas_mes": 0,
       "saidas_mes": 2,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 63030031.58
+      "valor_causa": 63131230.41
     },
     {
       "fase": "Recurso",
@@ -1471,12 +1471,12 @@
     },
     {
       "nome": "Bianca Bolanhi Camacho(BBO)",
-      "andamento": 356,
-      "entradas_mes": 4,
+      "andamento": 357,
+      "entradas_mes": 5,
       "saidas_mes": 5,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 5,
-      "valor_causa": 41930482.69
+      "valor_causa": 41947079.98
     },
     {
       "nome": "Lucas Willott Pereira(LWP)",
@@ -1543,12 +1543,12 @@
     },
     {
       "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
-      "andamento": 286,
-      "entradas_mes": 5,
+      "andamento": 287,
+      "entradas_mes": 6,
       "saidas_mes": 0,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
-      "valor_causa": 49440538.46
+      "valor_causa": 49646798.36
     },
     {
       "nome": "Rafael Rocha Ferreira(RFE)",
@@ -1579,12 +1579,12 @@
     },
     {
       "nome": "Camila Alves Magalhães de Paula(CAL)",
-      "andamento": 260,
-      "entradas_mes": 15,
+      "andamento": 261,
+      "entradas_mes": 16,
       "saidas_mes": 8,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 15,
-      "valor_causa": 48657678.43
+      "valor_causa": 48698335.16
     },
     {
       "nome": "Aline Menendes Aponte Moraes(AEM)",
@@ -1678,12 +1678,12 @@
     },
     {
       "nome": "Sofia Freire(SOF)",
-      "andamento": 121,
-      "entradas_mes": 3,
+      "andamento": 122,
+      "entradas_mes": 4,
       "saidas_mes": 2,
       "entradas_mes_anterior": 4,
       "saidas_mes_anterior": 0,
-      "valor_causa": 133818596.62
+      "valor_causa": 133883596.62
     },
     {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
@@ -1854,12 +1854,12 @@
     },
     {
       "nome": "EMBRAER",
-      "andamento": 750,
-      "entradas_mes": 15,
+      "andamento": 751,
+      "entradas_mes": 16,
       "saidas_mes": 8,
       "entradas_mes_anterior": 21,
       "saidas_mes_anterior": 2,
-      "valor_causa": 148683650.52,
+      "valor_causa": 148889910.42,
       "alerta_entrada": false
     },
     {
@@ -1884,12 +1884,12 @@
     },
     {
       "nome": "HERINGER",
-      "andamento": 339,
-      "entradas_mes": 5,
+      "andamento": 340,
+      "entradas_mes": 6,
       "saidas_mes": 6,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
-      "valor_causa": 48831775.62,
+      "valor_causa": 48848372.91,
       "alerta_entrada": true
     },
     {
@@ -1954,12 +1954,12 @@
     },
     {
       "nome": "EUROCHEM SALITRE",
-      "andamento": 179,
-      "entradas_mes": 11,
+      "andamento": 180,
+      "entradas_mes": 12,
       "saidas_mes": 3,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 7,
-      "valor_causa": 41319675.17,
+      "valor_causa": 41360331.9,
       "alerta_entrada": false
     },
     {
@@ -2014,12 +2014,12 @@
     },
     {
       "nome": "WHIRLPOOL S.A.",
-      "andamento": 95,
-      "entradas_mes": 3,
+      "andamento": 96,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 116251681.29,
+      "valor_causa": 116316681.29,
       "alerta_entrada": true
     }
   ],
@@ -4039,6 +4039,50 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "EUROCHEM SALITRE",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 40656.73,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "HERINGER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 16597.29,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "WHIRLPOOL S.A.",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 65000.0,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "EMBRAER",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 206259.9,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "PILKINGTON (NSG)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -4875,6 +4919,46 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 40656.73
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Bianca Bolanhi Camacho(BBO)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 16597.29
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Sofia Freire(SOF)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 65000.0
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Vanessa de Cassia Castrequini Rosa(VCR)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 206259.9
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Bruno Tanganelli Farah(BTF)",
       "andamento": 1,
       "entradas_mes": 0,
@@ -5618,12 +5702,12 @@
     {
       "estado": "MG",
       "cliente": "EUROCHEM SALITRE",
-      "andamento": 128,
-      "entradas_mes": 11,
+      "andamento": 129,
+      "entradas_mes": 12,
       "saidas_mes": 1,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 7,
-      "valor_causa": 27973967.56
+      "valor_causa": 28014624.29
     },
     {
       "estado": "MG",
@@ -7168,12 +7252,12 @@
     {
       "estado": "SP",
       "cliente": "EMBRAER",
-      "andamento": 731,
-      "entradas_mes": 14,
+      "andamento": 732,
+      "entradas_mes": 15,
       "saidas_mes": 8,
       "entradas_mes_anterior": 20,
       "saidas_mes_anterior": 1,
-      "valor_causa": 146803029.24
+      "valor_causa": 147009289.14
     },
     {
       "estado": "SP",
@@ -7268,12 +7352,12 @@
     {
       "estado": "SP",
       "cliente": "HERINGER",
-      "andamento": 107,
-      "entradas_mes": 2,
+      "andamento": 108,
+      "entradas_mes": 3,
       "saidas_mes": 1,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 3,
-      "valor_causa": 13595963.94
+      "valor_causa": 13612561.23
     },
     {
       "estado": "SP",
@@ -7308,12 +7392,12 @@
     {
       "estado": "SP",
       "cliente": "WHIRLPOOL S.A.",
-      "andamento": 55,
-      "entradas_mes": 3,
+      "andamento": 56,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
-      "valor_causa": 107698462.03
+      "valor_causa": 107763462.03
     },
     {
       "estado": "SP",
@@ -8619,12 +8703,12 @@
     },
     {
       "nome": "HERINGER",
-      "andamento": 339,
-      "entradas_mes": 5,
+      "andamento": 340,
+      "entradas_mes": 6,
       "saidas_mes": 6,
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
-      "valor_causa": 48831775.62,
+      "valor_causa": 48848372.91,
       "alerta_entrada": true
     },
     {
@@ -8649,12 +8733,12 @@
     },
     {
       "nome": "WHIRLPOOL S.A.",
-      "andamento": 95,
-      "entradas_mes": 3,
+      "andamento": 96,
+      "entradas_mes": 4,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 116251681.29,
+      "valor_causa": 116316681.29,
       "alerta_entrada": true
     },
     {
@@ -8708,6 +8792,21 @@
       "numero_processo": "0001818-53.2026.5.07.0002",
       "cliente": "COMPANHIA AIX",
       "profissional": "Natália Biondi Gaggini Robles(NBG)"
+    },
+    {
+      "numero_processo": "0014797-89.2026.5.15.0013",
+      "cliente": "EMBRAER",
+      "profissional": "Vanessa de Cassia Castrequini Rosa(VCR)"
+    },
+    {
+      "numero_processo": "0011651-66.2026.5.03.0080",
+      "cliente": "EUROCHEM SALITRE",
+      "profissional": "Camila Alves Magalhães de Paula(CAL)"
+    },
+    {
+      "numero_processo": "0011889-31.2026.5.15.0087",
+      "cliente": "HERINGER",
+      "profissional": "Bianca Bolanhi Camacho(BBO)"
     },
     {
       "numero_processo": "0001361-63.2026.5.23.0038",
@@ -10643,6 +10742,11 @@
       "numero_processo": "0011588-98.2026.5.15.0050",
       "cliente": "VITERRA RIO VERMELHO",
       "profissional": "Rafael Yepez do Lago(RYL)"
+    },
+    {
+      "numero_processo": "0013643-45.2026.5.15.0010",
+      "cliente": "WHIRLPOOL S.A.",
+      "profissional": "Sofia Freire(SOF)"
     }
   ]
 }
