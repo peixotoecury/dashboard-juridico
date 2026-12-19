@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-18T20:00:20",
+  "atualizado_em": "2026-12-19T08:00:26",
   "kpis": {
     "total_andamento": 8434,
-    "entradas_hoje": 5,
-    "saidas_hoje": 7,
-    "entradas_ontem": 14,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 5,
     "saidas_ontem": 7,
     "entradas_mes": 682,
     "saidas_mes": 149,
@@ -14,11 +14,6 @@
     "saldo_mes": 533
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-20",
-      "entradas": 19,
-      "saidas": 14
-    },
     {
       "data": "2026-10-21",
       "entradas": 14,
@@ -313,6 +308,11 @@
       "data": "2026-12-18",
       "entradas": 5,
       "saidas": 7
+    },
+    {
+      "data": "2026-12-19",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -1830,7 +1830,7 @@
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
       "valor_causa": 348406081.21,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "BP BIOENERGIA",
@@ -1940,7 +1940,7 @@
       "entradas_mes_anterior": 17,
       "saidas_mes_anterior": 1,
       "valor_causa": 41149726.77,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "ROBERT BOSCH",
@@ -8577,16 +8577,6 @@
   ],
   "clientes_com_alerta": [
     {
-      "nome": "BRIDGESTONE",
-      "andamento": 1401,
-      "entradas_mes": 36,
-      "saidas_mes": 29,
-      "entradas_mes_anterior": 39,
-      "saidas_mes_anterior": 59,
-      "valor_causa": 348406081.21,
-      "alerta_entrada": true
-    },
-    {
       "nome": "BP BIOENERGIA",
       "andamento": 767,
       "entradas_mes": 26,
@@ -8614,16 +8604,6 @@
       "entradas_mes_anterior": 5,
       "saidas_mes_anterior": 6,
       "valor_causa": 48848372.91,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "COMPANHIA AIX",
-      "andamento": 192,
-      "entradas_mes": 16,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 17,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 41149726.77,
       "alerta_entrada": true
     },
     {
