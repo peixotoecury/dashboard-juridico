@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T14:45:23",
+  "atualizado_em": "2026-12-21T15:00:25",
   "kpis": {
     "total_andamento": 8450,
     "entradas_hoje": 17,
@@ -336,12 +336,12 @@
     },
     {
       "nome": "Grupo B1",
-      "andamento": 1401,
-      "entradas_mes": 36,
+      "andamento": 1403,
+      "entradas_mes": 38,
       "saidas_mes": 29,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 347995985.58
+      "valor_causa": 348035582.26
     },
     {
       "nome": "Grupo B3",
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 398,
-      "entradas_mes": 390,
+      "andamento": 396,
+      "entradas_mes": 388,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 264024159.65
+      "valor_causa": 263984562.97
     },
     {
       "nome": "Grupo C1",
@@ -1044,12 +1044,12 @@
     {
       "fase": "Instrução",
       "grupo": "Grupo B1",
-      "andamento": 397,
-      "entradas_mes": 36,
+      "andamento": 399,
+      "entradas_mes": 38,
       "saidas_mes": 6,
       "entradas_mes_anterior": 35,
       "saidas_mes_anterior": 19,
-      "valor_causa": 144910724.47
+      "valor_causa": 144950321.15
     },
     {
       "fase": "Instrução",
@@ -1104,12 +1104,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 17,
-      "entradas_mes": 13,
+      "andamento": 15,
+      "entradas_mes": 11,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 5561470.23
+      "valor_causa": 5521873.55
     },
     {
       "fase": "Instrução",
@@ -2456,12 +2456,12 @@
     {
       "grupo": "Grupo B1",
       "cliente": "BRIDGESTONE",
-      "andamento": 1401,
-      "entradas_mes": 36,
+      "andamento": 1403,
+      "entradas_mes": 38,
       "saidas_mes": 29,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 347995985.58,
+      "valor_causa": 348035582.26,
       "alerta_entrada": false
     },
     {
@@ -3973,17 +3973,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 597128.06,
-      "alerta_entrada": true
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "INPASA SINOP",
       "andamento": 3,
       "entradas_mes": 3,
@@ -4079,6 +4068,17 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 557531.38,
       "alerta_entrada": false
     },
     {
@@ -4247,12 +4247,12 @@
     {
       "grupo": "Grupo B1",
       "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 241,
-      "entradas_mes": 4,
+      "andamento": 243,
+      "entradas_mes": 6,
       "saidas_mes": 6,
       "entradas_mes_anterior": 9,
       "saidas_mes_anterior": 0,
-      "valor_causa": 58942983.68
+      "valor_causa": 58982580.36
     },
     {
       "grupo": "Grupo B1",
@@ -4836,16 +4836,6 @@
     },
     {
       "grupo": "Sem grupo",
-      "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 3,
-      "entradas_mes": 3,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 597128.06
-    },
-    {
-      "grupo": "Sem grupo",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
       "andamento": 3,
       "entradas_mes": 3,
@@ -4933,6 +4923,16 @@
       "entradas_mes_anterior": 1,
       "saidas_mes_anterior": 0,
       "valor_causa": 46077.6
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Guilherme Silva Morimoto(GSM)",
+      "andamento": 1,
+      "entradas_mes": 1,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 557531.38
     },
     {
       "grupo": "Sócios",
@@ -8704,16 +8704,6 @@
       "numero_processo": "1002299-26.2026.5.02.0717",
       "cliente": "BP BIOENERGIA",
       "profissional": "Cassio Mortari(CMO)"
-    },
-    {
-      "numero_processo": "1002558-03.2026.5.02.0432",
-      "cliente": "BRIDGESTONE",
-      "profissional": "Guilherme Silva Morimoto(GSM)"
-    },
-    {
-      "numero_processo": "1002452-53.2026.5.02.0719",
-      "cliente": "BRIDGESTONE",
-      "profissional": "Guilherme Silva Morimoto(GSM)"
     },
     {
       "numero_processo": "1002397-81.2026.5.02.0435",
