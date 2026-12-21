@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-21T11:45:23",
+  "atualizado_em": "2026-12-21T12:00:32",
   "kpis": {
-    "total_andamento": 8448,
-    "entradas_hoje": 15,
+    "total_andamento": 8450,
+    "entradas_hoje": 17,
     "saidas_hoje": 1,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 697,
+    "entradas_mes": 699,
     "saidas_mes": 150,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2277285386.91,
-    "saldo_mes": 547
+    "valor_causa_total": 2277672378.33,
+    "saldo_mes": 549
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-21",
-      "entradas": 15,
+      "entradas": 17,
       "saidas": 1
     }
   ],
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 406,
-      "entradas_mes": 398,
+      "andamento": 408,
+      "entradas_mes": 400,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 265438669.85
+      "valor_causa": 265825661.27
     },
     {
       "nome": "Grupo C1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6235,
-      "entradas_mes": 348,
+      "andamento": 6236,
+      "entradas_mes": 349,
       "saidas_mes": 116,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1675708312.63
+      "valor_causa": 1675796443.89
     },
     {
       "nome": "MG",
@@ -527,12 +527,12 @@
     },
     {
       "nome": "MT",
-      "andamento": 75,
-      "entradas_mes": 10,
+      "andamento": 76,
+      "entradas_mes": 11,
       "saidas_mes": 3,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
-      "valor_causa": 13667095.3
+      "valor_causa": 13965955.46
     },
     {
       "nome": "—",
@@ -754,12 +754,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3222,
-      "entradas_mes": 239,
+      "andamento": 3224,
+      "entradas_mes": 241,
       "saidas_mes": 44,
       "entradas_mes_anterior": 402,
       "saidas_mes_anterior": 62,
-      "valor_causa": 1003612156.76
+      "valor_causa": 1003999148.18
     },
     {
       "nome": "Sentença",
@@ -1104,12 +1104,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 25,
-      "entradas_mes": 21,
+      "andamento": 27,
+      "entradas_mes": 23,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6975980.43
+      "valor_causa": 7362971.85
     },
     {
       "fase": "Instrução",
@@ -1642,12 +1642,12 @@
     },
     {
       "nome": "Cassio Mortari(CMO)",
-      "andamento": 214,
-      "entradas_mes": 55,
+      "andamento": 215,
+      "entradas_mes": 56,
       "saidas_mes": 3,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 36269871.61
+      "valor_causa": 36358002.87
     },
     {
       "nome": "Thais Amaral Rocca(TAR)",
@@ -1687,12 +1687,12 @@
     },
     {
       "nome": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 115,
-      "entradas_mes": 15,
+      "andamento": 116,
+      "entradas_mes": 16,
       "saidas_mes": 1,
       "entradas_mes_anterior": 14,
       "saidas_mes_anterior": 7,
-      "valor_causa": 15779778.42
+      "valor_causa": 16078638.58
     },
     {
       "nome": "Vinicius da Silva Cerqueira(VSI)",
@@ -1834,13 +1834,13 @@
     },
     {
       "nome": "BP BIOENERGIA",
-      "andamento": 767,
-      "entradas_mes": 26,
+      "andamento": 768,
+      "entradas_mes": 27,
       "saidas_mes": 18,
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
-      "valor_causa": 224657233.72,
-      "alerta_entrada": false
+      "valor_causa": 224745364.98,
+      "alerta_entrada": true
     },
     {
       "nome": "TELEFONICA BRASIL",
@@ -2004,12 +2004,12 @@
     },
     {
       "nome": "INPASA SINOP",
-      "andamento": 101,
-      "entradas_mes": 18,
+      "andamento": 102,
+      "entradas_mes": 19,
       "saidas_mes": 2,
       "entradas_mes_anterior": 24,
       "saidas_mes_anterior": 0,
-      "valor_causa": 18969514.57,
+      "valor_causa": 19268374.73,
       "alerta_entrada": false
     },
     {
@@ -3984,6 +3984,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BP BIOENERGIA",
+      "andamento": 3,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1400896.26,
+      "alerta_entrada": false
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 3,
       "entradas_mes": 2,
@@ -3995,25 +4006,14 @@
     },
     {
       "grupo": "Sem grupo",
-      "cliente": "BP BIOENERGIA",
-      "andamento": 2,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 1312765.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
       "cliente": "INPASA SINOP",
-      "andamento": 2,
-      "entradas_mes": 2,
+      "andamento": 3,
+      "entradas_mes": 3,
       "saidas_mes": 0,
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
-      "valor_causa": 839980.8,
-      "alerta_entrada": false
+      "valor_causa": 1138840.96,
+      "alerta_entrada": true
     },
     {
       "grupo": "Sem grupo",
@@ -4888,6 +4888,26 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
+      "andamento": 3,
+      "entradas_mes": 3,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 1138840.96
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Cassio Mortari(CMO)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 138131.26
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Rafael Rocha Ferreira(RFE)",
       "andamento": 2,
       "entradas_mes": 2,
@@ -4895,16 +4915,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 147435.75
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Mariana Borges de Menezes Fávaro(MBF)",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 839980.8
     },
     {
       "grupo": "Sem grupo",
@@ -4925,16 +4935,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1162765.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Cassio Mortari(CMO)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 50000.0
     },
     {
       "grupo": "Sem grupo",
@@ -6111,12 +6111,12 @@
     {
       "estado": "MT",
       "cliente": "INPASA SINOP",
-      "andamento": 48,
-      "entradas_mes": 5,
+      "andamento": 49,
+      "entradas_mes": 6,
       "saidas_mes": 1,
       "entradas_mes_anterior": 6,
       "saidas_mes_anterior": 0,
-      "valor_causa": 9859185.26
+      "valor_causa": 10158045.42
     },
     {
       "estado": "MT",
@@ -7271,12 +7271,12 @@
     {
       "estado": "SP",
       "cliente": "BP BIOENERGIA",
-      "andamento": 426,
-      "entradas_mes": 14,
+      "andamento": 427,
+      "entradas_mes": 15,
       "saidas_mes": 12,
       "entradas_mes_anterior": 18,
       "saidas_mes_anterior": 16,
-      "valor_causa": 105836507.15
+      "valor_causa": 105924638.41
     },
     {
       "estado": "SP",
@@ -8671,6 +8671,16 @@
   ],
   "clientes_com_alerta": [
     {
+      "nome": "BP BIOENERGIA",
+      "andamento": 768,
+      "entradas_mes": 27,
+      "saidas_mes": 18,
+      "entradas_mes_anterior": 25,
+      "saidas_mes_anterior": 26,
+      "valor_causa": 224745364.98,
+      "alerta_entrada": true
+    },
+    {
       "nome": "TELEFONICA BRASIL",
       "andamento": 765,
       "entradas_mes": 392,
@@ -8741,6 +8751,11 @@
       "numero_processo": "0010641-63.2021.5.03.0176",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Camargo Felisbino(RCF)"
+    },
+    {
+      "numero_processo": "1002299-26.2026.5.02.0717",
+      "cliente": "BP BIOENERGIA",
+      "profissional": "Cassio Mortari(CMO)"
     },
     {
       "numero_processo": "1002622-16.2026.5.02.0431",
@@ -8829,6 +8844,11 @@
     },
     {
       "numero_processo": "0001727-47.2026.5.23.0121",
+      "cliente": "INPASA SINOP",
+      "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
+    },
+    {
+      "numero_processo": "0001413-59.2026.5.23.0038",
       "cliente": "INPASA SINOP",
       "profissional": "Mariana Borges de Menezes Fávaro(MBF)"
     },
