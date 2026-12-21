@@ -1,17 +1,17 @@
 {
-  "atualizado_em": "2026-12-21T10:45:24",
+  "atualizado_em": "2026-12-21T11:00:25",
   "kpis": {
-    "total_andamento": 8442,
-    "entradas_hoje": 9,
+    "total_andamento": 8444,
+    "entradas_hoje": 11,
     "saidas_hoje": 1,
     "entradas_ontem": 0,
     "saidas_ontem": 0,
-    "entradas_mes": 691,
+    "entradas_mes": 693,
     "saidas_mes": 150,
     "entradas_mes_anterior": 547,
     "saidas_mes_anterior": 217,
-    "valor_causa_total": 2276425405.57,
-    "saldo_mes": 541
+    "valor_causa_total": 2276510117.66,
+    "saldo_mes": 543
   },
   "serie_diaria": [
     {
@@ -311,7 +311,7 @@
     },
     {
       "data": "2026-12-21",
-      "entradas": 9,
+      "entradas": 11,
       "saidas": 1
     }
   ],
@@ -363,12 +363,12 @@
     },
     {
       "nome": "Sem grupo",
-      "andamento": 400,
-      "entradas_mes": 392,
+      "andamento": 402,
+      "entradas_mes": 394,
       "saidas_mes": 0,
       "entradas_mes_anterior": 3,
       "saidas_mes_anterior": 0,
-      "valor_causa": 264578688.51
+      "valor_causa": 264663400.6
     },
     {
       "nome": "Grupo C1",
@@ -455,12 +455,12 @@
   "por_estado": [
     {
       "nome": "SP",
-      "andamento": 6231,
-      "entradas_mes": 344,
+      "andamento": 6233,
+      "entradas_mes": 346,
       "saidas_mes": 116,
       "entradas_mes_anterior": 450,
       "saidas_mes_anterior": 173,
-      "valor_causa": 1675227188.65
+      "valor_causa": 1675311900.74
     },
     {
       "nome": "MG",
@@ -754,12 +754,12 @@
     },
     {
       "nome": "Instrução",
-      "andamento": 3216,
-      "entradas_mes": 233,
+      "andamento": 3218,
+      "entradas_mes": 235,
       "saidas_mes": 44,
       "entradas_mes_anterior": 402,
       "saidas_mes_anterior": 62,
-      "valor_causa": 1002752175.42
+      "valor_causa": 1002836887.51
     },
     {
       "nome": "Sentença",
@@ -1104,12 +1104,12 @@
     {
       "fase": "Instrução",
       "grupo": "Sem grupo",
-      "andamento": 19,
-      "entradas_mes": 15,
+      "andamento": 21,
+      "entradas_mes": 17,
       "saidas_mes": 0,
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 0,
-      "valor_causa": 6115999.09
+      "valor_causa": 6200711.18
     },
     {
       "fase": "Instrução",
@@ -1515,6 +1515,15 @@
       "valor_causa": 65347300.56
     },
     {
+      "nome": "Guilherme Silva Morimoto(GSM)",
+      "andamento": 292,
+      "entradas_mes": 6,
+      "saidas_mes": 6,
+      "entradas_mes_anterior": 9,
+      "saidas_mes_anterior": 3,
+      "valor_causa": 80606360.96
+    },
+    {
       "nome": "Bruna Cembranelli Fazenda (BCF)",
       "andamento": 292,
       "entradas_mes": 5,
@@ -1533,15 +1542,6 @@
       "valor_causa": 113115861.59
     },
     {
-      "nome": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 291,
-      "entradas_mes": 5,
-      "saidas_mes": 6,
-      "entradas_mes_anterior": 9,
-      "saidas_mes_anterior": 3,
-      "valor_causa": 80603860.96
-    },
-    {
       "nome": "Vanessa de Cassia Castrequini Rosa(VCR)",
       "andamento": 287,
       "entradas_mes": 6,
@@ -1552,12 +1552,12 @@
     },
     {
       "nome": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 281,
-      "entradas_mes": 9,
+      "andamento": 282,
+      "entradas_mes": 10,
       "saidas_mes": 8,
       "entradas_mes_anterior": 13,
       "saidas_mes_anterior": 15,
-      "valor_causa": 99650825.69
+      "valor_causa": 99733037.78
     },
     {
       "nome": "Anna Carolina Balbino Gatti Baani(ANB)",
@@ -1824,12 +1824,12 @@
   "por_cliente": [
     {
       "nome": "BRIDGESTONE",
-      "andamento": 1402,
-      "entradas_mes": 37,
+      "andamento": 1404,
+      "entradas_mes": 39,
       "saidas_mes": 29,
       "entradas_mes_anterior": 39,
       "saidas_mes_anterior": 59,
-      "valor_causa": 348471304.87,
+      "valor_causa": 348556016.96,
       "alerta_entrada": false
     },
     {
@@ -3973,6 +3973,17 @@
     },
     {
       "grupo": "Sem grupo",
+      "cliente": "BRIDGESTONE",
+      "andamento": 4,
+      "entradas_mes": 4,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 707467.13,
+      "alerta_entrada": true
+    },
+    {
+      "grupo": "Sem grupo",
       "cliente": "COMPANHIA AIX",
       "andamento": 3,
       "entradas_mes": 2,
@@ -3991,17 +4002,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 1312765.0,
-      "alerta_entrada": false
-    },
-    {
-      "grupo": "Sem grupo",
-      "cliente": "BRIDGESTONE",
-      "andamento": 2,
-      "entradas_mes": 2,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 622755.04,
       "alerta_entrada": false
     },
     {
@@ -4856,6 +4856,26 @@
     },
     {
       "grupo": "Sem grupo",
+      "profissional": "Rafael Rocha Ferreira(RFE)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 147435.75
+    },
+    {
+      "grupo": "Sem grupo",
+      "profissional": "Guilherme Silva Morimoto(GSM)",
+      "andamento": 2,
+      "entradas_mes": 2,
+      "saidas_mes": 0,
+      "entradas_mes_anterior": 0,
+      "saidas_mes_anterior": 0,
+      "valor_causa": 560031.38
+    },
+    {
+      "grupo": "Sem grupo",
       "profissional": "Rafael Yepez do Lago(RYL)",
       "andamento": 1,
       "entradas_mes": 1,
@@ -4883,16 +4903,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 50000.0
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Rafael Rocha Ferreira(RFE)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 65223.66
     },
     {
       "grupo": "Sem grupo",
@@ -4933,16 +4943,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 708123.07
-    },
-    {
-      "grupo": "Sem grupo",
-      "profissional": "Guilherme Silva Morimoto(GSM)",
-      "andamento": 1,
-      "entradas_mes": 1,
-      "saidas_mes": 0,
-      "entradas_mes_anterior": 0,
-      "saidas_mes_anterior": 0,
-      "valor_causa": 557531.38
     },
     {
       "grupo": "Sócios",
@@ -7199,12 +7199,12 @@
     {
       "estado": "SP",
       "cliente": "BRIDGESTONE",
-      "andamento": 1377,
-      "entradas_mes": 36,
+      "andamento": 1379,
+      "entradas_mes": 38,
       "saidas_mes": 28,
       "entradas_mes_anterior": 38,
       "saidas_mes_anterior": 58,
-      "valor_causa": 336841185.08
+      "valor_causa": 336925897.17
     },
     {
       "estado": "SP",
@@ -8699,6 +8699,16 @@
       "numero_processo": "0010641-63.2021.5.03.0176",
       "cliente": "BP BIOENERGIA",
       "profissional": "Rafael Camargo Felisbino(RCF)"
+    },
+    {
+      "numero_processo": "1002622-16.2026.5.02.0431",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Rafael Rocha Ferreira(RFE)"
+    },
+    {
+      "numero_processo": "1002558-03.2026.5.02.0432",
+      "cliente": "BRIDGESTONE",
+      "profissional": "Guilherme Silva Morimoto(GSM)"
     },
     {
       "numero_processo": "1002544-19.2026.5.02.0432",
