@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-21T20:00:19",
+  "atualizado_em": "2026-12-22T08:00:26",
   "kpis": {
     "total_andamento": 8450,
-    "entradas_hoje": 17,
-    "saidas_hoje": 1,
-    "entradas_ontem": 0,
-    "saidas_ontem": 0,
+    "entradas_hoje": 0,
+    "saidas_hoje": 0,
+    "entradas_ontem": 17,
+    "saidas_ontem": 1,
     "entradas_mes": 699,
     "saidas_mes": 150,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 549
   },
   "serie_diaria": [
-    {
-      "data": "2026-10-23",
-      "entradas": 11,
-      "saidas": 28
-    },
     {
       "data": "2026-10-24",
       "entradas": 0,
@@ -313,6 +308,11 @@
       "data": "2026-12-21",
       "entradas": 17,
       "saidas": 1
+    },
+    {
+      "data": "2026-12-22",
+      "entradas": 0,
+      "saidas": 0
     }
   ],
   "por_grupo": [
@@ -1840,7 +1840,7 @@
       "entradas_mes_anterior": 25,
       "saidas_mes_anterior": 26,
       "valor_causa": 224745364.98,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "nome": "TELEFONICA BRASIL",
@@ -8576,16 +8576,6 @@
     }
   ],
   "clientes_com_alerta": [
-    {
-      "nome": "BP BIOENERGIA",
-      "andamento": 768,
-      "entradas_mes": 27,
-      "saidas_mes": 18,
-      "entradas_mes_anterior": 25,
-      "saidas_mes_anterior": 26,
-      "valor_causa": 224745364.98,
-      "alerta_entrada": true
-    },
     {
       "nome": "TELEFONICA BRASIL",
       "andamento": 765,
