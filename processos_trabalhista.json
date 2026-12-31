@@ -1,11 +1,11 @@
 {
-  "atualizado_em": "2026-12-30T20:00:18",
+  "atualizado_em": "2026-12-31T08:00:27",
   "kpis": {
     "total_andamento": 8451,
     "entradas_hoje": 0,
     "saidas_hoje": 0,
     "entradas_ontem": 0,
-    "saidas_ontem": 1,
+    "saidas_ontem": 0,
     "entradas_mes": 701,
     "saidas_mes": 151,
     "entradas_mes_anterior": 547,
@@ -14,11 +14,6 @@
     "saldo_mes": 550
   },
   "serie_diaria": [
-    {
-      "data": "2026-11-01",
-      "entradas": 0,
-      "saidas": 0
-    },
     {
       "data": "2026-11-02",
       "entradas": 0,
@@ -311,6 +306,11 @@
     },
     {
       "data": "2026-12-30",
+      "entradas": 0,
+      "saidas": 0
+    },
+    {
+      "data": "2026-12-31",
       "entradas": 0,
       "saidas": 0
     }
@@ -3463,7 +3463,7 @@
       "entradas_mes_anterior": 2,
       "saidas_mes_anterior": 1,
       "valor_causa": 2884084.77,
-      "alerta_entrada": true
+      "alerta_entrada": false
     },
     {
       "grupo": "Grupo E2",
@@ -8614,16 +8614,6 @@
       "entradas_mes_anterior": 0,
       "saidas_mes_anterior": 0,
       "valor_causa": 22510614.29,
-      "alerta_entrada": true
-    },
-    {
-      "nome": "SISTENGE",
-      "andamento": 53,
-      "entradas_mes": 3,
-      "saidas_mes": 3,
-      "entradas_mes_anterior": 2,
-      "saidas_mes_anterior": 1,
-      "valor_causa": 2884084.77,
       "alerta_entrada": true
     }
   ],
